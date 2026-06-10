@@ -1,7 +1,65 @@
 import { Link } from 'react-router-dom'
-import { useApi, pct, FOLLOW_KEY } from '../api.js'
+import { useApi, usePoll, pct, FOLLOW_KEY } from '../api.js'
 import { Flag, HBar, ProbBar, Skeleton, ErrorNote } from '../components/ui.jsx'
 import { Pitch, DangerGrid } from '../components/Pitch.jsx'
+
+function LiveStrip() {
+  const { data } = usePoll('/api/live', 60000)
+  if (!data?.matches?.length) return null
+  const anyLive = data.matches.some((m) => m.state === 'in')
+  const meta = data.sim_meta
+  return (
+    <div className="fade-in" style={{ margin: '0 0 22px' }}>
+      <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', alignItems: 'stretch' }}>
+        {data.matches.map((m) => {
+          const probs = m.state === 'in' && m.live ? m.live : m.pre
+          return (
+            <Link key={m.id} to="/live" className="card hoverable"
+              style={{ padding: '12px 16px', minWidth: 250, flex: '1 1 250px' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
+                <span style={{ fontSize: 10.5, letterSpacing: '0.1em', color: 'var(--text-faint)', fontWeight: 700 }}>
+                  {m.group ? `GROUP ${m.group}` : 'KNOCKOUT'}
+                </span>
+                {m.state === 'in' ? (
+                  <span className="chip accent" style={{ fontSize: 10, padding: '1px 8px', gap: 5 }}>
+                    <span style={{ width: 6, height: 6, borderRadius: '50%', background: 'currentColor', animation: 'pulse 1.2s infinite' }} />
+                    {m.display_clock}
+                  </span>
+                ) : m.state === 'post' ? (
+                  <span className="chip" style={{ fontSize: 10, padding: '1px 8px' }}>FT</span>
+                ) : (
+                  <span className="chip cyan" style={{ fontSize: 10, padding: '1px 8px' }}>
+                    {new Date(m.date).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })}
+                  </span>
+                )}
+              </div>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 8 }}>
+                <span style={{ display: 'flex', gap: 7, alignItems: 'center', fontWeight: 650, fontSize: 13.5 }}>
+                  <Flag team={m.home} size={17} />{m.home}
+                </span>
+                <span className="num" style={{ fontWeight: 700, fontSize: 15 }}>
+                  {m.state === 'pre' ? 'v' : `${m.score_home}–${m.score_away}`}
+                </span>
+                <span style={{ display: 'flex', gap: 7, alignItems: 'center', fontWeight: 650, fontSize: 13.5 }}>
+                  {m.away}<Flag team={m.away} size={17} />
+                </span>
+              </div>
+              {probs && <ProbBar h={probs.p_home} d={probs.p_draw} a={probs.p_away} height={5} />}
+            </Link>
+          )
+        })}
+      </div>
+      {(meta?.conditioned_matches > 0 || anyLive || data.resim_running) && (
+        <div style={{ display: 'flex', gap: 8, marginTop: 10 }}>
+          {meta?.conditioned_matches > 0 && (
+            <span className="chip">{meta.conditioned_matches} results baked into the model</span>
+          )}
+          {data.resim_running && <span className="chip accent">re-simulating…</span>}
+        </div>
+      )}
+    </div>
+  )
+}
 
 const KICKOFF = new Date('2026-06-11T19:00:00Z')
 
@@ -198,6 +256,7 @@ export default function Dashboard() {
   return (
     <>
       <Hero />
+      <LiveStrip />
       <div className="bento bento-12">
         {teams.data ? <ChampionCard teams={teams.data} /> : <Skeleton h={420} />}
         {scorers.data ? <ScorersCard scorers={scorers.data} /> : <Skeleton h={420} />}

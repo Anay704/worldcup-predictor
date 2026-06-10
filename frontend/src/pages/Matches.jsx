@@ -21,7 +21,7 @@ function FixtureRow({ f }) {
             {fav === f.away && <span className="chip accent" style={{ fontSize: 10, padding: '1px 6px' }}>FAV</span>}
           </Link>
           <div style={{ fontSize: 11.5, color: 'var(--text-faint)', marginTop: 7 }}>
-            Group {f.group} · {f.venue}
+            {f.group ? `Group ${f.group}` : 'Knockout'} · {f.venue}
           </div>
         </div>
         <div>
@@ -32,9 +32,10 @@ function FixtureRow({ f }) {
           </div>
           <ProbBar h={f.p_home} d={f.p_draw} a={f.p_away} />
           <div style={{ display: 'flex', gap: 8, marginTop: 9, flexWrap: 'wrap' }}>
+            {f.final && <span className="chip accent">FT {f.score}</span>}
             <span className="chip">odds {f.odds_home} · {f.odds_draw} · {f.odds_away}</span>
             <span className="chip cyan">xG {f.xg_home} – {f.xg_away}</span>
-            <span className="chip">likely {f.top_scores[0].score}</span>
+            {!f.final && <span className="chip">likely {f.top_scores[0].score}</span>}
             {f.motm && (
               <span className="chip" title="goal-involvement heuristic, not a trained model">
                 MOTM pick · {f.motm.player}

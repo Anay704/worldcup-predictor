@@ -7,6 +7,7 @@ bookmaker odds) plug in once the key is configured via WC_API_FOOTBALL_KEY.
 """
 
 import json
+import threading
 import xml.etree.ElementTree as ET
 from functools import lru_cache
 from pathlib import Path
@@ -15,6 +16,8 @@ import pandas as pd
 import requests
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+
+from backend.api import live as live_mod
 
 ROOT = Path(__file__).resolve().parents[2]
 PROC = ROOT / "data" / "processed"
@@ -61,6 +64,25 @@ def squads():
 @lru_cache(maxsize=1)
 def features_df():
     return pd.read_csv(PROC / "match_features.csv", parse_dates=["date"])
+
+
+def _clear_caches():
+    sim.cache_clear()
+    features_df.cache_clear()
+
+
+live_mod.on_resim_done = _clear_caches
+
+
+@app.on_event("startup")
+def _startup_staleness_check():
+    threading.Thread(target=live_mod.check_stale_on_startup,
+                     daemon=True).start()
+
+
+@app.get("/api/live")
+def live():
+    return live_mod.get_live()
 
 
 @app.get("/api/teams")

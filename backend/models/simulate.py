@@ -15,6 +15,7 @@ Output: data/processed/simulation.json
 
 import json
 from collections import defaultdict
+from datetime import datetime, timezone
 from pathlib import Path
 
 import joblib
@@ -36,6 +37,16 @@ state = json.load(open(PROC / "current_state.json"))
 wc = json.load(open(ROOT / "data" / "wc2026.json"))
 clf_pack = joblib.load(ART / "outcome_gbm.joblib")
 reg_pack = joblib.load(ART / "goals_gbm.joblib")
+
+# real tournament results: completed matches are taken as fact, only the
+# remainder is simulated
+_results_path = ROOT / "data" / "results_2026.json"
+if _results_path.exists():
+    _res = json.load(open(_results_path))
+    COMPLETED = {int(k): v for k, v in _res["completed"].items()}
+    KNOWN_KNOCKOUT = _res["known_knockout"]
+else:
+    COMPLETED, KNOWN_KNOCKOUT = {}, []
 
 TEAMS = sorted({t for g in wc["groups"].values() for t in g})
 GROUP_OF = {t: g for g, teams in wc["groups"].items() for t in teams}
@@ -199,6 +210,50 @@ POSITION_PRIOR = {
 }
 
 
+def _match_keys(squad):
+    """Lookup keys per squad player: full name, 'f. surname', surname."""
+    keys = {}
+    for p in squad:
+        n = _norm(p["name"])
+        parts = n.replace(".", "").split()
+        keys.setdefault(n, []).append(p)
+        if len(parts) >= 2:
+            keys.setdefault(f"{parts[0][0]} {parts[-1]}", []).append(p)
+            keys.setdefault(parts[-1], []).append(p)
+    return keys
+
+
+def _match_player(keys, scorer):
+    sn = _norm(scorer)
+    parts = sn.split()
+    cands = (keys.get(sn)
+             or (keys.get(f"{parts[0][0]} {parts[-1]}") if parts else None)
+             or (keys.get(parts[-1]) if parts else None))
+    if not cands:
+        return None
+    return max(cands, key=lambda p: POSITION_PRIOR.get(p.get("position"), 0.1))
+
+
+def load_actual_goals(keymaps):
+    """Per-player goals already scored at this World Cup (squad-name keyed)."""
+    gs = pd.read_csv(ROOT / "data" / "raw" / "goalscorers.csv",
+                     parse_dates=["date"])
+    # tournament window, WC participants on both sides (no column for
+    # tournament in this dataset)
+    wc_teams = set(TEAMS)
+    gs = gs[(gs.date >= "2026-06-11") & (gs.own_goal != True)  # noqa: E712
+            & gs.home_team.isin(wc_teams) & gs.away_team.isin(wc_teams)]
+    by_player, by_team = defaultdict(float), defaultdict(float)
+    for r in gs.itertuples():
+        if r.team not in keymaps:
+            continue
+        p = _match_player(keymaps[r.team], r.scorer)
+        name = p["name"] if p else r.scorer
+        by_player[(name, r.team)] += 1
+        by_team[r.team] += 1
+    return by_player, by_team
+
+
 def load_scorer_shares():
     """Goal shares over the actual 26-man squads.
 
@@ -213,7 +268,7 @@ def load_scorer_shares():
     squads_path = ROOT / "data" / "raw" / "squads.json"
     squads = json.load(open(squads_path)) if squads_path.exists() else {}
 
-    shares, photos = {}, {}
+    shares, photos, keymaps = {}, {}, {}
     for team in TEAMS:
         counts = gs[gs.team == team].scorer.value_counts()
         squad = squads.get(team, {}).get("players", [])
@@ -227,27 +282,13 @@ def load_scorer_shares():
             shares[team] = (names, vals / vals.sum())
             continue
 
-        # match keys for each squad player: full name, "f. surname", surname
-        keys = {}
-        for p in squad:
-            n = _norm(p["name"])
-            parts = n.replace(".", "").split()
-            keys.setdefault(n, []).append(p)
-            if len(parts) >= 2:
-                keys.setdefault(f"{parts[0][0]} {parts[-1]}", []).append(p)
-                keys.setdefault(parts[-1], []).append(p)
+        keys = _match_keys(squad)
+        keymaps[team] = keys
 
         goals = {p["name"]: 0.0 for p in squad}
         for scorer, n_goals in counts.items():
-            sn = _norm(scorer)
-            parts = sn.split()
-            cands = (keys.get(sn)
-                     or (keys.get(f"{parts[0][0]} {parts[-1]}") if parts else None)
-                     or (keys.get(parts[-1]) if parts else None))
-            if cands:
-                # ambiguous surnames: prefer the more attacking player
-                best = max(cands, key=lambda p: POSITION_PRIOR.get(
-                    p.get("position"), 0.1))
+            best = _match_player(keys, scorer)
+            if best:
                 goals[best["name"]] += float(n_goals)
 
         names, vals = [], []
@@ -260,7 +301,7 @@ def load_scorer_shares():
                     f"https://media.api-sports.io/football/players/{p['id']}.png")
         vals = np.array(vals)
         shares[team] = (names, vals / vals.sum())
-    return shares, photos
+    return shares, photos, keymaps
 
 
 def main():
@@ -276,7 +317,8 @@ def main():
         for m in wc["r32"] if m["away_slot"].startswith("3")
     ]
 
-    shares, photos = load_scorer_shares()
+    shares, photos, keymaps = load_scorer_shares()
+    actual_player, actual_team = load_actual_goals(keymaps)
     counters = {t: defaultdict(int) for t in TEAMS}
     exp_pts = defaultdict(float)
     player_goals = defaultdict(list)  # (player, team) -> per-sim totals
@@ -286,10 +328,14 @@ def main():
     for sim in range(N_SIMS):
         team_goals = defaultdict(int)
 
-        # --- group stage ---
+        # --- group stage (played matches fixed to actual scores) ---
         results_by_group = defaultdict(dict)
         for f, entry in group_entries.values():
-            _, gh, ga = pairs.sample_score(entry)
+            res = COMPLETED.get(f["match"])
+            if res:
+                gh, ga = res["home_goals"], res["away_goals"]
+            else:
+                _, gh, ga = pairs.sample_score(entry)
             results_by_group[f["group"]][(f["home"], f["away"])] = (gh, ga)
             team_goals[f["home"]] += gh
             team_goals[f["away"]] += ga
@@ -333,11 +379,23 @@ def main():
             return slot_team[code]
 
         for m in wc["r32"] + wc["knockout"]:
-            home = resolve(m["home_slot"], m["match"])
-            away = resolve(m["away_slot"], m["match"])
-            w, goals = knockout_winner(home, away)
-            for t, gl in goals:
-                team_goals[t] += gl
+            res = COMPLETED.get(m["match"])
+            if res:
+                # real knockout result: teams and winner are facts
+                home, away = res["home"], res["away"]
+                gh, ga = res["home_goals"], res["away_goals"]
+                team_goals[home] += gh
+                team_goals[away] += ga
+                w = res["winner"] or (home if gh > ga else
+                                      away if ga > gh else None)
+                if w is None:  # drawn, shootout winner not in feed yet
+                    w, _ = knockout_winner(home, away)
+            else:
+                home = resolve(m["home_slot"], m["match"])
+                away = resolve(m["away_slot"], m["match"])
+                w, goals = knockout_winner(home, away)
+                for t, gl in goals:
+                    team_goals[t] += gl
             winners[m["match"]] = w
             losers[m["match"]] = home if w == away else away
 
@@ -359,12 +417,13 @@ def main():
         for g in best8:
             counters[standings[g][2]]["r32"] += 1
 
-        # --- top scorer ---
+        # --- top scorer: actual goals are fixed, allocate only the rest ---
         for t, total in team_goals.items():
-            if total == 0:
+            remaining = int(total - actual_team.get(t, 0))
+            if remaining <= 0:
                 continue
             names, p = shares[t]
-            alloc = rng.multinomial(total, p)
+            alloc = rng.multinomial(remaining, p)
             for name, k in zip(names, alloc):
                 if k and name != "(squad)":
                     player_goals[(name, t)].append((sim, k))
@@ -396,14 +455,27 @@ def main():
                 "photo": photos.get((names[i], fav))}
 
     fixtures_out = []
-    for f, entry in sorted(group_entries.values(), key=lambda x: x[0]["match"]):
+    knockout_pairs = [
+        {**k, "group": None}
+        for k in KNOWN_KNOCKOUT
+        if k["home"] in state and k["away"] in state
+    ]
+    all_fixture_rows = (
+        [f for f, _ in sorted(group_entries.values(),
+                              key=lambda x: x[0]["match"])]
+        + sorted(knockout_pairs, key=lambda k: k["match"])
+    )
+    for f in all_fixture_rows:
+        entry = (group_entries[f["match"]][1] if f["match"] in group_entries
+                 else pairs.get(f["home"], f["away"], neutral=True))
         b = entry["blend"]
         m = entry["matrix"]
         top_idx = np.argsort(m.flatten())[::-1][:3]
-        fixtures_out.append({
+        row = {
             "motm": motm_pick(f, b),
-            **{k: f[k] for k in ("match", "date", "group", "home", "away",
-                                 "venue")},
+            **{k: f.get(k) for k in ("match", "date", "group", "home", "away",
+                                     "venue")},
+            "knockout": f["match"] not in group_entries,
             "p_home": round(float(b[0]), 4),
             "p_draw": round(float(b[1]), 4),
             "p_away": round(float(b[2]), 4),
@@ -417,16 +489,22 @@ def main():
                  "p": round(float(m.flatten()[i]), 4)}
                 for i in top_idx
             ],
-        })
+        }
+        res = COMPLETED.get(f["match"])
+        if res:
+            row["final"] = True
+            row["score"] = f"{res['home_goals']}-{res['away_goals']}"
+        fixtures_out.append(row)
 
     # top scorer table: P(outright top scorer) needs per-sim max
     sim_max = np.zeros(N_SIMS, dtype=int)
     per_player = {}
-    for (name, team), entries in player_goals.items():
+    for key in set(player_goals) | set(actual_player):
         arr = np.zeros(N_SIMS, dtype=int)
-        for s, k in entries:
+        for s, k in player_goals.get(key, ()):
             arr[s] = k
-        per_player[(name, team)] = arr
+        arr += int(actual_player.get(key, 0))
+        per_player[key] = arr
         sim_max = np.maximum(sim_max, arr)
     scorers = []
     for (name, team), arr in per_player.items():
@@ -437,13 +515,18 @@ def main():
         scorers.append({"player": name, "team": team,
                         "exp_goals": round(exp_g, 2),
                         "p_top_scorer": round(p_top, 4),
+                        "goals_so_far": int(actual_player.get((name, team), 0)),
                         "photo": photos.get((name, team))})
     scorers.sort(key=lambda s: -s["p_top_scorer"])
 
     out = {
-        "meta": {"n_sims": N_SIMS, "generated": "2026-06-10",
+        "meta": {"n_sims": N_SIMS,
+                 "generated": datetime.now(timezone.utc).isoformat(
+                     timespec="seconds"),
+                 "conditioned_matches": len(COMPLETED),
                  "model": "blend(gbm_classifier, poisson_goals)",
-                 "note": "scorer odds over confirmed 26-man squads; "
+                 "note": "played matches fixed to actual results; "
+                         "scorer odds over confirmed 26-man squads; "
                          "MOTM is a goal-involvement heuristic"},
         "teams": teams_out,
         "fixtures": fixtures_out,

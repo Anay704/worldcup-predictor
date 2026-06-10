@@ -1,9 +1,10 @@
 {
  "meta": {
   "n_sims": 10000,
-  "generated": "2026-06-10",
+  "generated": "2026-06-10T07:13:20+00:00",
+  "conditioned_matches": 0,
   "model": "blend(gbm_classifier, poisson_goals)",
-  "note": "scorer odds over confirmed 26-man squads; MOTM is a goal-involvement heuristic"
+  "note": "played matches fixed to actual results; scorer odds over confirmed 26-man squads; MOTM is a goal-involvement heuristic"
  },
  "teams": {
   "Algeria": {
@@ -597,6 +598,7 @@
    "home": "Mexico",
    "away": "South Africa",
    "venue": "Mexico City Stadium",
+   "knockout": false,
    "p_home": 0.8137,
    "p_draw": 0.1361,
    "p_away": 0.0502,
@@ -633,6 +635,7 @@
    "home": "South Korea",
    "away": "Czech Republic",
    "venue": "Guadalajara Stadium",
+   "knockout": false,
    "p_home": 0.4288,
    "p_draw": 0.2896,
    "p_away": 0.2816,
@@ -669,6 +672,7 @@
    "home": "Canada",
    "away": "Bosnia and Herzegovina",
    "venue": "Toronto Stadium",
+   "knockout": false,
    "p_home": 0.7296,
    "p_draw": 0.1743,
    "p_away": 0.0961,
@@ -705,6 +709,7 @@
    "home": "United States",
    "away": "Paraguay",
    "venue": "Los Angeles Stadium",
+   "knockout": false,
    "p_home": 0.2975,
    "p_draw": 0.2423,
    "p_away": 0.4602,
@@ -741,6 +746,7 @@
    "home": "Haiti",
    "away": "Scotland",
    "venue": "Boston Stadium",
+   "knockout": false,
    "p_home": 0.2503,
    "p_draw": 0.273,
    "p_away": 0.4767,
@@ -777,6 +783,7 @@
    "home": "Australia",
    "away": "Turkey",
    "venue": "BC Place Vancouver",
+   "knockout": false,
    "p_home": 0.2879,
    "p_draw": 0.2995,
    "p_away": 0.4125,
@@ -813,6 +820,7 @@
    "home": "Brazil",
    "away": "Morocco",
    "venue": "New York/New Jersey Stadium",
+   "knockout": false,
    "p_home": 0.4096,
    "p_draw": 0.2878,
    "p_away": 0.3026,
@@ -849,6 +857,7 @@
    "home": "Qatar",
    "away": "Switzerland",
    "venue": "San Francisco Bay Area Stadium",
+   "knockout": false,
    "p_home": 0.0737,
    "p_draw": 0.1409,
    "p_away": 0.7854,
@@ -885,6 +894,7 @@
    "home": "Ivory Coast",
    "away": "Ecuador",
    "venue": "Philadelphia Stadium",
+   "knockout": false,
    "p_home": 0.1754,
    "p_draw": 0.2662,
    "p_away": 0.5584,
@@ -921,6 +931,7 @@
    "home": "Germany",
    "away": "Cura\u00e7ao",
    "venue": "Houston Stadium",
+   "knockout": false,
    "p_home": 0.8444,
    "p_draw": 0.1095,
    "p_away": 0.0461,
@@ -957,6 +968,7 @@
    "home": "Netherlands",
    "away": "Japan",
    "venue": "Dallas Stadium",
+   "knockout": false,
    "p_home": 0.3499,
    "p_draw": 0.329,
    "p_away": 0.3211,
@@ -993,6 +1005,7 @@
    "home": "Sweden",
    "away": "Tunisia",
    "venue": "Monterrey Stadium",
+   "knockout": false,
    "p_home": 0.397,
    "p_draw": 0.2867,
    "p_away": 0.3163,
@@ -1029,6 +1042,7 @@
    "home": "Saudi Arabia",
    "away": "Uruguay",
    "venue": "Miami Stadium",
+   "knockout": false,
    "p_home": 0.1273,
    "p_draw": 0.181,
    "p_away": 0.6917,
@@ -1065,6 +1079,7 @@
    "home": "Spain",
    "away": "Cape Verde",
    "venue": "Atlanta Stadium",
+   "knockout": false,
    "p_home": 0.8781,
    "p_draw": 0.0898,
    "p_away": 0.0321,
@@ -1101,6 +1116,7 @@
    "home": "Iran",
    "away": "New Zealand",
    "venue": "Los Angeles Stadium",
+   "knockout": false,
    "p_home": 0.5669,
    "p_draw": 0.2476,
    "p_away": 0.1856,
@@ -1137,6 +1153,7 @@
    "home": "Belgium",
    "away": "Egypt",
    "venue": "Seattle Stadium",
+   "knockout": false,
    "p_home": 0.5305,
    "p_draw": 0.2726,
    "p_away": 0.1969,
@@ -1173,6 +1190,7 @@
    "home": "France",
    "away": "Senegal",
    "venue": "New York/New Jersey Stadium",
+   "knockout": false,
    "p_home": 0.5774,
    "p_draw": 0.2435,
    "p_away": 0.1791,
@@ -1209,6 +1227,7 @@
    "home": "Iraq",
    "away": "Norway",
    "venue": "Boston Stadium",
+   "knockout": false,
    "p_home": 0.1671,
    "p_draw": 0.2478,
    "p_away": 0.5851,
@@ -1245,6 +1264,7 @@
    "home": "Argentina",
    "away": "Algeria",
    "venue": "Kansas City Stadium",
+   "knockout": false,
    "p_home": 0.6766,
    "p_draw": 0.2101,
    "p_away": 0.1133,
@@ -1281,6 +1301,7 @@
    "home": "Austria",
    "away": "Jordan",
    "venue": "San Francisco Bay Area Stadium",
+   "knockout": false,
    "p_home": 0.5523,
    "p_draw": 0.2376,
    "p_away": 0.2102,
@@ -1317,6 +1338,7 @@
    "home": "Ghana",
    "away": "Panama",
    "venue": "Toronto Stadium",
+   "knockout": false,
    "p_home": 0.157,
    "p_draw": 0.2293,
    "p_away": 0.6137,
@@ -1353,6 +1375,7 @@
    "home": "England",
    "away": "Croatia",
    "venue": "Dallas Stadium",
+   "knockout": false,
    "p_home": 0.5048,
    "p_draw": 0.2763,
    "p_away": 0.2189,
@@ -1389,6 +1412,7 @@
    "home": "Portugal",
    "away": "DR Congo",
    "venue": "Houston Stadium",
+   "knockout": false,
    "p_home": 0.6394,
    "p_draw": 0.2374,
    "p_away": 0.1232,
@@ -1425,6 +1449,7 @@
    "home": "Uzbekistan",
    "away": "Colombia",
    "venue": "Mexico City Stadium",
+   "knockout": false,
    "p_home": 0.1487,
    "p_draw": 0.2238,
    "p_away": 0.6275,
@@ -1461,6 +1486,7 @@
    "home": "Czech Republic",
    "away": "South Africa",
    "venue": "Atlanta Stadium",
+   "knockout": false,
    "p_home": 0.5178,
    "p_draw": 0.2666,
    "p_away": 0.2156,
@@ -1497,6 +1523,7 @@
    "home": "Switzerland",
    "away": "Bosnia and Herzegovina",
    "venue": "Los Angeles Stadium",
+   "knockout": false,
    "p_home": 0.7033,
    "p_draw": 0.1892,
    "p_away": 0.1075,
@@ -1533,6 +1560,7 @@
    "home": "Canada",
    "away": "Qatar",
    "venue": "BC Place Vancouver",
+   "knockout": false,
    "p_home": 0.7883,
    "p_draw": 0.1525,
    "p_away": 0.0592,
@@ -1569,6 +1597,7 @@
    "home": "Mexico",
    "away": "South Korea",
    "venue": "Guadalajara Stadium",
+   "knockout": false,
    "p_home": 0.6111,
    "p_draw": 0.2361,
    "p_away": 0.1528,
@@ -1605,6 +1634,7 @@
    "home": "Brazil",
    "away": "Haiti",
    "venue": "Philadelphia Stadium",
+   "knockout": false,
    "p_home": 0.7488,
    "p_draw": 0.1622,
    "p_away": 0.089,
@@ -1641,6 +1671,7 @@
    "home": "Scotland",
    "away": "Morocco",
    "venue": "Boston Stadium",
+   "knockout": false,
    "p_home": 0.2488,
    "p_draw": 0.2816,
    "p_away": 0.4696,
@@ -1677,6 +1708,7 @@
    "home": "Turkey",
    "away": "Paraguay",
    "venue": "San Francisco Bay Area Stadium",
+   "knockout": false,
    "p_home": 0.3798,
    "p_draw": 0.3023,
    "p_away": 0.3178,
@@ -1713,6 +1745,7 @@
    "home": "United States",
    "away": "Australia",
    "venue": "Seattle Stadium",
+   "knockout": false,
    "p_home": 0.3301,
    "p_draw": 0.2744,
    "p_away": 0.3955,
@@ -1749,6 +1782,7 @@
    "home": "Germany",
    "away": "Ivory Coast",
    "venue": "Toronto Stadium",
+   "knockout": false,
    "p_home": 0.5792,
    "p_draw": 0.2431,
    "p_away": 0.1776,
@@ -1785,6 +1819,7 @@
    "home": "Ecuador",
    "away": "Cura\u00e7ao",
    "venue": "Kansas City Stadium",
+   "knockout": false,
    "p_home": 0.8315,
    "p_draw": 0.1209,
    "p_away": 0.0476,
@@ -1821,6 +1856,7 @@
    "home": "Netherlands",
    "away": "Sweden",
    "venue": "Houston Stadium",
+   "knockout": false,
    "p_home": 0.6031,
    "p_draw": 0.2384,
    "p_away": 0.1584,
@@ -1857,6 +1893,7 @@
    "home": "Tunisia",
    "away": "Japan",
    "venue": "Monterrey Stadium",
+   "knockout": false,
    "p_home": 0.137,
    "p_draw": 0.2474,
    "p_away": 0.6156,
@@ -1893,6 +1930,7 @@
    "home": "Uruguay",
    "away": "Cape Verde",
    "venue": "Miami Stadium",
+   "knockout": false,
    "p_home": 0.7407,
    "p_draw": 0.1626,
    "p_away": 0.0967,
@@ -1929,6 +1967,7 @@
    "home": "Spain",
    "away": "Saudi Arabia",
    "venue": "Atlanta Stadium",
+   "knockout": false,
    "p_home": 0.8307,
    "p_draw": 0.1295,
    "p_away": 0.0398,
@@ -1965,6 +2004,7 @@
    "home": "Belgium",
    "away": "Iran",
    "venue": "Los Angeles Stadium",
+   "knockout": false,
    "p_home": 0.4039,
    "p_draw": 0.3238,
    "p_away": 0.2723,
@@ -2001,6 +2041,7 @@
    "home": "New Zealand",
    "away": "Egypt",
    "venue": "BC Place Vancouver",
+   "knockout": false,
    "p_home": 0.2579,
    "p_draw": 0.2657,
    "p_away": 0.4764,
@@ -2037,6 +2078,7 @@
    "home": "Norway",
    "away": "Senegal",
    "venue": "New York/New Jersey Stadium",
+   "knockout": false,
    "p_home": 0.4056,
    "p_draw": 0.3048,
    "p_away": 0.2896,
@@ -2073,6 +2115,7 @@
    "home": "France",
    "away": "Iraq",
    "venue": "Philadelphia Stadium",
+   "knockout": false,
    "p_home": 0.7103,
    "p_draw": 0.2013,
    "p_away": 0.0884,
@@ -2109,6 +2152,7 @@
    "home": "Argentina",
    "away": "Austria",
    "venue": "Dallas Stadium",
+   "knockout": false,
    "p_home": 0.6753,
    "p_draw": 0.2096,
    "p_away": 0.1151,
@@ -2145,6 +2189,7 @@
    "home": "Jordan",
    "away": "Algeria",
    "venue": "San Francisco Bay Area Stadium",
+   "knockout": false,
    "p_home": 0.2388,
    "p_draw": 0.2865,
    "p_away": 0.4747,
@@ -2181,6 +2226,7 @@
    "home": "England",
    "away": "Ghana",
    "venue": "Boston Stadium",
+   "knockout": false,
    "p_home": 0.8201,
    "p_draw": 0.1307,
    "p_away": 0.0492,
@@ -2217,6 +2263,7 @@
    "home": "Panama",
    "away": "Croatia",
    "venue": "Toronto Stadium",
+   "knockout": false,
    "p_home": 0.2394,
    "p_draw": 0.2639,
    "p_away": 0.4967,
@@ -2253,6 +2300,7 @@
    "home": "Portugal",
    "away": "Uzbekistan",
    "venue": "Houston Stadium",
+   "knockout": false,
    "p_home": 0.6074,
    "p_draw": 0.2408,
    "p_away": 0.1518,
@@ -2289,6 +2337,7 @@
    "home": "Colombia",
    "away": "DR Congo",
    "venue": "Guadalajara Stadium",
+   "knockout": false,
    "p_home": 0.6383,
    "p_draw": 0.2351,
    "p_away": 0.1267,
@@ -2325,6 +2374,7 @@
    "home": "Scotland",
    "away": "Brazil",
    "venue": "Miami Stadium",
+   "knockout": false,
    "p_home": 0.1663,
    "p_draw": 0.2389,
    "p_away": 0.5948,
@@ -2361,6 +2411,7 @@
    "home": "Morocco",
    "away": "Haiti",
    "venue": "Atlanta Stadium",
+   "knockout": false,
    "p_home": 0.6728,
    "p_draw": 0.2126,
    "p_away": 0.1146,
@@ -2397,6 +2448,7 @@
    "home": "Switzerland",
    "away": "Canada",
    "venue": "BC Place Vancouver",
+   "knockout": false,
    "p_home": 0.4221,
    "p_draw": 0.2953,
    "p_away": 0.2826,
@@ -2433,6 +2485,7 @@
    "home": "Bosnia and Herzegovina",
    "away": "Qatar",
    "venue": "Seattle Stadium",
+   "knockout": false,
    "p_home": 0.4394,
    "p_draw": 0.2992,
    "p_away": 0.2614,
@@ -2469,6 +2522,7 @@
    "home": "Czech Republic",
    "away": "Mexico",
    "venue": "Mexico City Stadium",
+   "knockout": false,
    "p_home": 0.1857,
    "p_draw": 0.2645,
    "p_away": 0.5498,
@@ -2505,6 +2559,7 @@
    "home": "South Africa",
    "away": "South Korea",
    "venue": "Monterrey Stadium",
+   "knockout": false,
    "p_home": 0.1689,
    "p_draw": 0.2594,
    "p_away": 0.5717,
@@ -2541,6 +2596,7 @@
    "home": "Cura\u00e7ao",
    "away": "Ivory Coast",
    "venue": "Philadelphia Stadium",
+   "knockout": false,
    "p_home": 0.1654,
    "p_draw": 0.2586,
    "p_away": 0.5759,
@@ -2577,6 +2633,7 @@
    "home": "Ecuador",
    "away": "Germany",
    "venue": "New York/New Jersey Stadium",
+   "knockout": false,
    "p_home": 0.3646,
    "p_draw": 0.2965,
    "p_away": 0.3389,
@@ -2613,6 +2670,7 @@
    "home": "Japan",
    "away": "Sweden",
    "venue": "Dallas Stadium",
+   "knockout": false,
    "p_home": 0.5953,
    "p_draw": 0.2528,
    "p_away": 0.1519,
@@ -2649,6 +2707,7 @@
    "home": "Tunisia",
    "away": "Netherlands",
    "venue": "Kansas City Stadium",
+   "knockout": false,
    "p_home": 0.1302,
    "p_draw": 0.1884,
    "p_away": 0.6814,
@@ -2685,6 +2744,7 @@
    "home": "Turkey",
    "away": "United States",
    "venue": "Los Angeles Stadium",
+   "knockout": false,
    "p_home": 0.5727,
    "p_draw": 0.2177,
    "p_away": 0.2095,
@@ -2721,6 +2781,7 @@
    "home": "Paraguay",
    "away": "Australia",
    "venue": "San Francisco Bay Area Stadium",
+   "knockout": false,
    "p_home": 0.3842,
    "p_draw": 0.2944,
    "p_away": 0.3214,
@@ -2757,6 +2818,7 @@
    "home": "Norway",
    "away": "France",
    "venue": "Boston Stadium",
+   "knockout": false,
    "p_home": 0.2224,
    "p_draw": 0.2571,
    "p_away": 0.5205,
@@ -2793,6 +2855,7 @@
    "home": "Senegal",
    "away": "Iraq",
    "venue": "Toronto Stadium",
+   "knockout": false,
    "p_home": 0.5595,
    "p_draw": 0.253,
    "p_away": 0.1875,
@@ -2829,6 +2892,7 @@
    "home": "Egypt",
    "away": "Iran",
    "venue": "Seattle Stadium",
+   "knockout": false,
    "p_home": 0.2675,
    "p_draw": 0.3,
    "p_away": 0.4324,
@@ -2865,6 +2929,7 @@
    "home": "New Zealand",
    "away": "Belgium",
    "venue": "BC Place Vancouver",
+   "knockout": false,
    "p_home": 0.1463,
    "p_draw": 0.2137,
    "p_away": 0.64,
@@ -2901,6 +2966,7 @@
    "home": "Cape Verde",
    "away": "Saudi Arabia",
    "venue": "Houston Stadium",
+   "knockout": false,
    "p_home": 0.3006,
    "p_draw": 0.2579,
    "p_away": 0.4415,
@@ -2937,6 +3003,7 @@
    "home": "Uruguay",
    "away": "Spain",
    "venue": "Guadalajara Stadium",
+   "knockout": false,
    "p_home": 0.1697,
    "p_draw": 0.2173,
    "p_away": 0.613,
@@ -2973,6 +3040,7 @@
    "home": "Panama",
    "away": "England",
    "venue": "New York/New Jersey Stadium",
+   "knockout": false,
    "p_home": 0.1341,
    "p_draw": 0.2147,
    "p_away": 0.6512,
@@ -3009,6 +3077,7 @@
    "home": "Croatia",
    "away": "Ghana",
    "venue": "Philadelphia Stadium",
+   "knockout": false,
    "p_home": 0.7434,
    "p_draw": 0.163,
    "p_away": 0.0935,
@@ -3045,6 +3114,7 @@
    "home": "Algeria",
    "away": "Austria",
    "venue": "Kansas City Stadium",
+   "knockout": false,
    "p_home": 0.3285,
    "p_draw": 0.2877,
    "p_away": 0.3837,
@@ -3081,6 +3151,7 @@
    "home": "Jordan",
    "away": "Argentina",
    "venue": "Dallas Stadium",
+   "knockout": false,
    "p_home": 0.0768,
    "p_draw": 0.1162,
    "p_away": 0.807,
@@ -3117,6 +3188,7 @@
    "home": "Colombia",
    "away": "Portugal",
    "venue": "Miami Stadium",
+   "knockout": false,
    "p_home": 0.3542,
    "p_draw": 0.3035,
    "p_away": 0.3423,
@@ -3153,6 +3225,7 @@
    "home": "DR Congo",
    "away": "Uzbekistan",
    "venue": "Atlanta Stadium",
+   "knockout": false,
    "p_home": 0.3184,
    "p_draw": 0.3098,
    "p_away": 0.3718,
@@ -3183,6 +3256,7 @@
    "team": "England",
    "exp_goals": 4.04,
    "p_top_scorer": 0.2362,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/184.png"
   },
   {
@@ -3190,6 +3264,7 @@
    "team": "France",
    "exp_goals": 3.81,
    "p_top_scorer": 0.2084,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/278.png"
   },
   {
@@ -3197,6 +3272,7 @@
    "team": "Norway",
    "exp_goals": 2.99,
    "p_top_scorer": 0.1174,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/1100.png"
   },
   {
@@ -3204,6 +3280,7 @@
    "team": "Ecuador",
    "exp_goals": 2.66,
    "p_top_scorer": 0.0722,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/35533.png"
   },
   {
@@ -3211,6 +3288,7 @@
    "team": "Argentina",
    "exp_goals": 2.47,
    "p_top_scorer": 0.0606,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/217.png"
   },
   {
@@ -3218,6 +3296,7 @@
    "team": "Argentina",
    "exp_goals": 2.46,
    "p_top_scorer": 0.0574,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/154.png"
   },
   {
@@ -3225,6 +3304,7 @@
    "team": "Spain",
    "exp_goals": 2.44,
    "p_top_scorer": 0.0564,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/47323.png"
   },
   {
@@ -3232,6 +3312,7 @@
    "team": "Iran",
    "exp_goals": 2.4,
    "p_top_scorer": 0.0557,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/42315.png"
   },
   {
@@ -3239,6 +3320,7 @@
    "team": "Portugal",
    "exp_goals": 2.27,
    "p_top_scorer": 0.0506,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/874.png"
   },
   {
@@ -3246,6 +3328,7 @@
    "team": "Colombia",
    "exp_goals": 2.1,
    "p_top_scorer": 0.0387,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/2489.png"
   },
   {
@@ -3253,6 +3336,7 @@
    "team": "Brazil",
    "exp_goals": 2.02,
    "p_top_scorer": 0.032,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/1496.png"
   },
   {
@@ -3260,6 +3344,7 @@
    "team": "Spain",
    "exp_goals": 1.96,
    "p_top_scorer": 0.0271,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/47311.png"
   },
   {
@@ -3267,6 +3352,7 @@
    "team": "Belgium",
    "exp_goals": 1.84,
    "p_top_scorer": 0.0231,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/907.png"
   },
   {
@@ -3274,6 +3360,7 @@
    "team": "Egypt",
    "exp_goals": 1.81,
    "p_top_scorer": 0.023,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/306.png"
   },
   {
@@ -3281,6 +3368,7 @@
    "team": "Japan",
    "exp_goals": 1.74,
    "p_top_scorer": 0.0197,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/72155.png"
   },
   {
@@ -3288,6 +3376,7 @@
    "team": "Morocco",
    "exp_goals": 1.76,
    "p_top_scorer": 0.0194,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/2722.png"
   },
   {
@@ -3295,6 +3384,7 @@
    "team": "Sweden",
    "exp_goals": 1.7,
    "p_top_scorer": 0.0178,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/18979.png"
   },
   {
@@ -3302,6 +3392,7 @@
    "team": "Croatia",
    "exp_goals": 1.7,
    "p_top_scorer": 0.0173,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/726.png"
   },
   {
@@ -3309,6 +3400,7 @@
    "team": "Netherlands",
    "exp_goals": 1.61,
    "p_top_scorer": 0.0173,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/247.png"
   },
   {
@@ -3316,6 +3408,7 @@
    "team": "Turkey",
    "exp_goals": 1.62,
    "p_top_scorer": 0.0164,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/142959.png"
   },
   {
@@ -3323,6 +3416,7 @@
    "team": "Argentina",
    "exp_goals": 1.68,
    "p_top_scorer": 0.0163,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/6009.png"
   },
   {
@@ -3330,6 +3424,7 @@
    "team": "Algeria",
    "exp_goals": 1.49,
    "p_top_scorer": 0.0154,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/200139.png"
   },
   {
@@ -3337,6 +3432,7 @@
    "team": "South Korea",
    "exp_goals": 1.53,
    "p_top_scorer": 0.0142,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/186.png"
   },
   {
@@ -3344,6 +3440,7 @@
    "team": "Uruguay",
    "exp_goals": 1.53,
    "p_top_scorer": 0.012,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/51617.png"
   },
   {
@@ -3351,6 +3448,7 @@
    "team": "Germany",
    "exp_goals": 1.52,
    "p_top_scorer": 0.0117,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/203224.png"
   },
   {
@@ -3358,6 +3456,7 @@
    "team": "Brazil",
    "exp_goals": 1.45,
    "p_top_scorer": 0.0109,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/762.png"
   },
   {
@@ -3365,6 +3464,7 @@
    "team": "Morocco",
    "exp_goals": 1.48,
    "p_top_scorer": 0.0103,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/744.png"
   },
   {
@@ -3372,6 +3472,7 @@
    "team": "Switzerland",
    "exp_goals": 1.57,
    "p_top_scorer": 0.0095,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/123469.png"
   },
   {
@@ -3379,6 +3480,7 @@
    "team": "Spain",
    "exp_goals": 1.4,
    "p_top_scorer": 0.0089,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/931.png"
   },
   {
@@ -3386,6 +3488,7 @@
    "team": "Canada",
    "exp_goals": 1.44,
    "p_top_scorer": 0.0086,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/8489.png"
   },
   {
@@ -3393,6 +3496,7 @@
    "team": "Switzerland",
    "exp_goals": 1.35,
    "p_top_scorer": 0.0081,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/421.png"
   },
   {
@@ -3400,6 +3504,7 @@
    "team": "Iran",
    "exp_goals": 1.33,
    "p_top_scorer": 0.0079,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/134217.png"
   },
   {
@@ -3407,6 +3512,7 @@
    "team": "Portugal",
    "exp_goals": 1.41,
    "p_top_scorer": 0.0075,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/1485.png"
   },
   {
@@ -3414,6 +3520,7 @@
    "team": "Australia",
    "exp_goals": 1.19,
    "p_top_scorer": 0.0069,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/296645.png"
   },
   {
@@ -3421,6 +3528,7 @@
    "team": "Austria",
    "exp_goals": 1.14,
    "p_top_scorer": 0.0067,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/18830.png"
   },
   {
@@ -3428,27 +3536,31 @@
    "team": "Scotland",
    "exp_goals": 1.23,
    "p_top_scorer": 0.0064,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/903.png"
-  },
-  {
-   "player": "M. Depay",
-   "team": "Netherlands",
-   "exp_goals": 1.26,
-   "p_top_scorer": 0.0062,
-   "photo": "https://media.api-sports.io/football/players/667.png"
   },
   {
    "player": "J. Enciso",
    "team": "Paraguay",
    "exp_goals": 1.15,
    "p_top_scorer": 0.0062,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/70747.png"
+  },
+  {
+   "player": "M. Depay",
+   "team": "Netherlands",
+   "exp_goals": 1.26,
+   "p_top_scorer": 0.0062,
+   "goals_so_far": 0,
+   "photo": "https://media.api-sports.io/football/players/667.png"
   },
   {
    "player": "R. Jim\u00e9nez",
    "team": "Mexico",
    "exp_goals": 1.28,
    "p_top_scorer": 0.006,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/2887.png"
   },
   {
@@ -3456,48 +3568,55 @@
    "team": "Panama",
    "exp_goals": 1.18,
    "p_top_scorer": 0.0059,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/96615.png"
-  },
-  {
-   "player": "J. Musiala",
-   "team": "Germany",
-   "exp_goals": 1.27,
-   "p_top_scorer": 0.0054,
-   "photo": "https://media.api-sports.io/football/players/181812.png"
   },
   {
    "player": "Lamine Yamal",
    "team": "Spain",
    "exp_goals": 1.25,
    "p_top_scorer": 0.0054,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/386828.png"
+  },
+  {
+   "player": "J. Musiala",
+   "team": "Germany",
+   "exp_goals": 1.27,
+   "p_top_scorer": 0.0054,
+   "goals_so_far": 0,
+   "photo": "https://media.api-sports.io/football/players/181812.png"
   },
   {
    "player": "Ali Olwan",
    "team": "Jordan",
    "exp_goals": 1.19,
    "p_top_scorer": 0.0052,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/164026.png"
-  },
-  {
-   "player": "A. Sanabria",
-   "team": "Paraguay",
-   "exp_goals": 1.14,
-   "p_top_scorer": 0.0044,
-   "photo": "https://media.api-sports.io/football/players/2522.png"
   },
   {
    "player": "Aymen Hussein",
    "team": "Iraq",
    "exp_goals": 1.06,
    "p_top_scorer": 0.0044,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/49451.png"
+  },
+  {
+   "player": "A. Sanabria",
+   "team": "Paraguay",
+   "exp_goals": 1.14,
+   "p_top_scorer": 0.0044,
+   "goals_so_far": 0,
+   "photo": "https://media.api-sports.io/football/players/2522.png"
   },
   {
    "player": "K. De Bruyne",
    "team": "Belgium",
    "exp_goals": 1.09,
    "p_top_scorer": 0.0041,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/629.png"
   },
   {
@@ -3505,6 +3624,7 @@
    "team": "Morocco",
    "exp_goals": 1.06,
    "p_top_scorer": 0.0039,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/161897.png"
   },
   {
@@ -3512,6 +3632,7 @@
    "team": "Senegal",
    "exp_goals": 1.03,
    "p_top_scorer": 0.0037,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/304.png"
   },
   {
@@ -3519,14 +3640,16 @@
    "team": "England",
    "exp_goals": 1.08,
    "p_top_scorer": 0.0034,
+   "goals_so_far": 0,
    "photo": "https://media.api-sports.io/football/players/1460.png"
   },
   {
-   "player": "C. Montes",
-   "team": "Mexico",
-   "exp_goals": 1.14,
+   "player": "Nico Williams",
+   "team": "Spain",
+   "exp_goals": 1.07,
    "p_top_scorer": 0.0033,
-   "photo": "https://media.api-sports.io/football/players/2873.png"
+   "goals_so_far": 0,
+   "photo": "https://media.api-sports.io/football/players/183799.png"
   }
  ]
 }

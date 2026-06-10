@@ -39,6 +39,21 @@ worldcup-predictor/
    format (12 groups, best-thirds advancement, Round of 32 → final) giving
    champion odds, per-team stage probabilities, and top-scorer odds.
 
+## Live mode
+
+The site is self-updating while the API server runs:
+
+- **In-play odds** — the `/live` page polls ESPN's public scoreboard (~40s
+  cache) and conditions each match's pre-game Poisson goal rates on the
+  current score and clock, showing live win probabilities, their movement
+  vs pre-match, and in-game stats (shots, shots on target, possession,
+  corners).
+- **After every final whistle** — the server detects the match going final
+  and automatically re-runs results ingestion + the full 10,000-run
+  tournament simulation, so champion odds, bracket paths, Golden Boot odds
+  (actual goals credited) and remaining match predictions all update within
+  minutes. The same staleness check runs at server startup.
+
 ## Running it
 
 Trained models and processed predictions are committed, so the app runs

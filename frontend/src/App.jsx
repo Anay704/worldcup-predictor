@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom'
 import Dashboard from './pages/Dashboard.jsx'
+import Live from './pages/Live.jsx'
 import Matches from './pages/Matches.jsx'
 import Bracket from './pages/Bracket.jsx'
 import XGLab from './pages/XGLab.jsx'
@@ -9,6 +10,7 @@ import Model from './pages/Model.jsx'
 
 const links = [
   ['/', 'Overview'],
+  ['/live', 'Live'],
   ['/matches', 'Matches'],
   ['/bracket', 'Bracket'],
   ['/xg', 'xG Lab'],
@@ -31,6 +33,7 @@ export default function App() {
       <main className="shell">
         <Routes>
           <Route path="/" element={<Dashboard />} />
+          <Route path="/live" element={<Live />} />
           <Route path="/matches" element={<Matches />} />
           <Route path="/bracket" element={<Bracket />} />
           <Route path="/xg" element={<XGLab />} />
