@@ -65,11 +65,14 @@ python3 -m venv .venv
 .venv/bin/pip install -r backend/requirements.txt
 cd frontend && npm install && cd ..
 
-# terminal 1 — API
+# build the UI once, then one server runs everything
+cd frontend && npm run build && cd ..
 .venv/bin/uvicorn backend.api.main:app --port 8000
+# open http://localhost:8000
 
-# terminal 2 — dashboard
-cd frontend && npm run dev      # open the printed localhost URL
+# (dev mode with hot reload, only while changing frontend code:
+#  cd frontend && npm run dev — note: iCloud-synced folders like Desktop
+#  cause spurious Vite restarts, which is why production mode is default)
 ```
 
 ## Rebuilding the data + models from scratch

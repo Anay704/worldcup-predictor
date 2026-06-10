@@ -222,3 +222,21 @@ def team_news(name: str):
 def team_injuries(name: str):
     return _google_news(
         f'"{name}" world cup (injury OR injured OR fitness OR doubt)', limit=8)
+
+
+# ---- static frontend (frontend/dist, built with `npm run build`) ----
+# Serving the built app from here means one server, no dev-server file
+# watchers (iCloud Drive touches files on Desktop and restarts Vite).
+# Registered last so /api routes win; unknown paths fall back to index.html
+# for client-side routing.
+DIST = ROOT / "frontend" / "dist"
+
+if DIST.exists():
+    from fastapi.responses import FileResponse
+
+    @app.get("/{path:path}", include_in_schema=False)
+    def spa(path: str):
+        target = (DIST / path).resolve()
+        if path and target.is_file() and target.is_relative_to(DIST):
+            return FileResponse(target)
+        return FileResponse(DIST / "index.html")
