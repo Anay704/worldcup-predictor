@@ -1,0 +1,11 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+.DS_Store
+dist/
+
+# bulky raw downloads (re-fetch with backend/data scripts); squads.json is
+# small and needed by the API, so it stays
+data/raw/*
+!data/raw/squads.json

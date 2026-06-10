@@ -1,0 +1,898 @@
+{
+ "groups": {
+  "A": [
+   "Mexico",
+   "South Africa",
+   "South Korea",
+   "Czech Republic"
+  ],
+  "B": [
+   "Canada",
+   "Bosnia and Herzegovina",
+   "Qatar",
+   "Switzerland"
+  ],
+  "C": [
+   "Haiti",
+   "Scotland",
+   "Brazil",
+   "Morocco"
+  ],
+  "D": [
+   "United States",
+   "Paraguay",
+   "Australia",
+   "Turkey"
+  ],
+  "E": [
+   "Ivory Coast",
+   "Ecuador",
+   "Germany",
+   "Cura\u00e7ao"
+  ],
+  "F": [
+   "Netherlands",
+   "Japan",
+   "Sweden",
+   "Tunisia"
+  ],
+  "G": [
+   "Iran",
+   "New Zealand",
+   "Belgium",
+   "Egypt"
+  ],
+  "H": [
+   "Saudi Arabia",
+   "Uruguay",
+   "Spain",
+   "Cape Verde"
+  ],
+  "I": [
+   "France",
+   "Senegal",
+   "Iraq",
+   "Norway"
+  ],
+  "J": [
+   "Argentina",
+   "Algeria",
+   "Austria",
+   "Jordan"
+  ],
+  "K": [
+   "Portugal",
+   "DR Congo",
+   "Uzbekistan",
+   "Colombia"
+  ],
+  "L": [
+   "Ghana",
+   "Panama",
+   "England",
+   "Croatia"
+  ]
+ },
+ "group_fixtures": [
+  {
+   "match": 1,
+   "date": "2026-06-11",
+   "venue": "Mexico City Stadium",
+   "group": "A",
+   "home": "Mexico",
+   "away": "South Africa"
+  },
+  {
+   "match": 2,
+   "date": "2026-06-12",
+   "venue": "Guadalajara Stadium",
+   "group": "A",
+   "home": "South Korea",
+   "away": "Czech Republic"
+  },
+  {
+   "match": 3,
+   "date": "2026-06-12",
+   "venue": "Toronto Stadium",
+   "group": "B",
+   "home": "Canada",
+   "away": "Bosnia and Herzegovina"
+  },
+  {
+   "match": 4,
+   "date": "2026-06-13",
+   "venue": "Los Angeles Stadium",
+   "group": "D",
+   "home": "United States",
+   "away": "Paraguay"
+  },
+  {
+   "match": 5,
+   "date": "2026-06-14",
+   "venue": "Boston Stadium",
+   "group": "C",
+   "home": "Haiti",
+   "away": "Scotland"
+  },
+  {
+   "match": 6,
+   "date": "2026-06-14",
+   "venue": "BC Place Vancouver",
+   "group": "D",
+   "home": "Australia",
+   "away": "Turkey"
+  },
+  {
+   "match": 7,
+   "date": "2026-06-13",
+   "venue": "New York/New Jersey Stadium",
+   "group": "C",
+   "home": "Brazil",
+   "away": "Morocco"
+  },
+  {
+   "match": 8,
+   "date": "2026-06-13",
+   "venue": "San Francisco Bay Area Stadium",
+   "group": "B",
+   "home": "Qatar",
+   "away": "Switzerland"
+  },
+  {
+   "match": 9,
+   "date": "2026-06-14",
+   "venue": "Philadelphia Stadium",
+   "group": "E",
+   "home": "Ivory Coast",
+   "away": "Ecuador"
+  },
+  {
+   "match": 10,
+   "date": "2026-06-14",
+   "venue": "Houston Stadium",
+   "group": "E",
+   "home": "Germany",
+   "away": "Cura\u00e7ao"
+  },
+  {
+   "match": 11,
+   "date": "2026-06-14",
+   "venue": "Dallas Stadium",
+   "group": "F",
+   "home": "Netherlands",
+   "away": "Japan"
+  },
+  {
+   "match": 12,
+   "date": "2026-06-15",
+   "venue": "Monterrey Stadium",
+   "group": "F",
+   "home": "Sweden",
+   "away": "Tunisia"
+  },
+  {
+   "match": 13,
+   "date": "2026-06-15",
+   "venue": "Miami Stadium",
+   "group": "H",
+   "home": "Saudi Arabia",
+   "away": "Uruguay"
+  },
+  {
+   "match": 14,
+   "date": "2026-06-15",
+   "venue": "Atlanta Stadium",
+   "group": "H",
+   "home": "Spain",
+   "away": "Cape Verde"
+  },
+  {
+   "match": 15,
+   "date": "2026-06-16",
+   "venue": "Los Angeles Stadium",
+   "group": "G",
+   "home": "Iran",
+   "away": "New Zealand"
+  },
+  {
+   "match": 16,
+   "date": "2026-06-15",
+   "venue": "Seattle Stadium",
+   "group": "G",
+   "home": "Belgium",
+   "away": "Egypt"
+  },
+  {
+   "match": 17,
+   "date": "2026-06-16",
+   "venue": "New York/New Jersey Stadium",
+   "group": "I",
+   "home": "France",
+   "away": "Senegal"
+  },
+  {
+   "match": 18,
+   "date": "2026-06-16",
+   "venue": "Boston Stadium",
+   "group": "I",
+   "home": "Iraq",
+   "away": "Norway"
+  },
+  {
+   "match": 19,
+   "date": "2026-06-17",
+   "venue": "Kansas City Stadium",
+   "group": "J",
+   "home": "Argentina",
+   "away": "Algeria"
+  },
+  {
+   "match": 20,
+   "date": "2026-06-17",
+   "venue": "San Francisco Bay Area Stadium",
+   "group": "J",
+   "home": "Austria",
+   "away": "Jordan"
+  },
+  {
+   "match": 21,
+   "date": "2026-06-17",
+   "venue": "Toronto Stadium",
+   "group": "L",
+   "home": "Ghana",
+   "away": "Panama"
+  },
+  {
+   "match": 22,
+   "date": "2026-06-17",
+   "venue": "Dallas Stadium",
+   "group": "L",
+   "home": "England",
+   "away": "Croatia"
+  },
+  {
+   "match": 23,
+   "date": "2026-06-17",
+   "venue": "Houston Stadium",
+   "group": "K",
+   "home": "Portugal",
+   "away": "DR Congo"
+  },
+  {
+   "match": 24,
+   "date": "2026-06-18",
+   "venue": "Mexico City Stadium",
+   "group": "K",
+   "home": "Uzbekistan",
+   "away": "Colombia"
+  },
+  {
+   "match": 25,
+   "date": "2026-06-18",
+   "venue": "Atlanta Stadium",
+   "group": "A",
+   "home": "Czech Republic",
+   "away": "South Africa"
+  },
+  {
+   "match": 26,
+   "date": "2026-06-18",
+   "venue": "Los Angeles Stadium",
+   "group": "B",
+   "home": "Switzerland",
+   "away": "Bosnia and Herzegovina"
+  },
+  {
+   "match": 27,
+   "date": "2026-06-18",
+   "venue": "BC Place Vancouver",
+   "group": "B",
+   "home": "Canada",
+   "away": "Qatar"
+  },
+  {
+   "match": 28,
+   "date": "2026-06-19",
+   "venue": "Guadalajara Stadium",
+   "group": "A",
+   "home": "Mexico",
+   "away": "South Korea"
+  },
+  {
+   "match": 29,
+   "date": "2026-06-20",
+   "venue": "Philadelphia Stadium",
+   "group": "C",
+   "home": "Brazil",
+   "away": "Haiti"
+  },
+  {
+   "match": 30,
+   "date": "2026-06-19",
+   "venue": "Boston Stadium",
+   "group": "C",
+   "home": "Scotland",
+   "away": "Morocco"
+  },
+  {
+   "match": 31,
+   "date": "2026-06-20",
+   "venue": "San Francisco Bay Area Stadium",
+   "group": "D",
+   "home": "Turkey",
+   "away": "Paraguay"
+  },
+  {
+   "match": 32,
+   "date": "2026-06-19",
+   "venue": "Seattle Stadium",
+   "group": "D",
+   "home": "United States",
+   "away": "Australia"
+  },
+  {
+   "match": 33,
+   "date": "2026-06-20",
+   "venue": "Toronto Stadium",
+   "group": "E",
+   "home": "Germany",
+   "away": "Ivory Coast"
+  },
+  {
+   "match": 34,
+   "date": "2026-06-21",
+   "venue": "Kansas City Stadium",
+   "group": "E",
+   "home": "Ecuador",
+   "away": "Cura\u00e7ao"
+  },
+  {
+   "match": 35,
+   "date": "2026-06-20",
+   "venue": "Houston Stadium",
+   "group": "F",
+   "home": "Netherlands",
+   "away": "Sweden"
+  },
+  {
+   "match": 36,
+   "date": "2026-06-21",
+   "venue": "Monterrey Stadium",
+   "group": "F",
+   "home": "Tunisia",
+   "away": "Japan"
+  },
+  {
+   "match": 37,
+   "date": "2026-06-21",
+   "venue": "Miami Stadium",
+   "group": "H",
+   "home": "Uruguay",
+   "away": "Cape Verde"
+  },
+  {
+   "match": 38,
+   "date": "2026-06-21",
+   "venue": "Atlanta Stadium",
+   "group": "H",
+   "home": "Spain",
+   "away": "Saudi Arabia"
+  },
+  {
+   "match": 39,
+   "date": "2026-06-21",
+   "venue": "Los Angeles Stadium",
+   "group": "G",
+   "home": "Belgium",
+   "away": "Iran"
+  },
+  {
+   "match": 40,
+   "date": "2026-06-22",
+   "venue": "BC Place Vancouver",
+   "group": "G",
+   "home": "New Zealand",
+   "away": "Egypt"
+  },
+  {
+   "match": 41,
+   "date": "2026-06-23",
+   "venue": "New York/New Jersey Stadium",
+   "group": "I",
+   "home": "Norway",
+   "away": "Senegal"
+  },
+  {
+   "match": 42,
+   "date": "2026-06-22",
+   "venue": "Philadelphia Stadium",
+   "group": "I",
+   "home": "France",
+   "away": "Iraq"
+  },
+  {
+   "match": 43,
+   "date": "2026-06-22",
+   "venue": "Dallas Stadium",
+   "group": "J",
+   "home": "Argentina",
+   "away": "Austria"
+  },
+  {
+   "match": 44,
+   "date": "2026-06-23",
+   "venue": "San Francisco Bay Area Stadium",
+   "group": "J",
+   "home": "Jordan",
+   "away": "Algeria"
+  },
+  {
+   "match": 45,
+   "date": "2026-06-23",
+   "venue": "Boston Stadium",
+   "group": "L",
+   "home": "England",
+   "away": "Ghana"
+  },
+  {
+   "match": 46,
+   "date": "2026-06-23",
+   "venue": "Toronto Stadium",
+   "group": "L",
+   "home": "Panama",
+   "away": "Croatia"
+  },
+  {
+   "match": 47,
+   "date": "2026-06-23",
+   "venue": "Houston Stadium",
+   "group": "K",
+   "home": "Portugal",
+   "away": "Uzbekistan"
+  },
+  {
+   "match": 48,
+   "date": "2026-06-24",
+   "venue": "Guadalajara Stadium",
+   "group": "K",
+   "home": "Colombia",
+   "away": "DR Congo"
+  },
+  {
+   "match": 49,
+   "date": "2026-06-24",
+   "venue": "Miami Stadium",
+   "group": "C",
+   "home": "Scotland",
+   "away": "Brazil"
+  },
+  {
+   "match": 50,
+   "date": "2026-06-24",
+   "venue": "Atlanta Stadium",
+   "group": "C",
+   "home": "Morocco",
+   "away": "Haiti"
+  },
+  {
+   "match": 51,
+   "date": "2026-06-24",
+   "venue": "BC Place Vancouver",
+   "group": "B",
+   "home": "Switzerland",
+   "away": "Canada"
+  },
+  {
+   "match": 52,
+   "date": "2026-06-24",
+   "venue": "Seattle Stadium",
+   "group": "B",
+   "home": "Bosnia and Herzegovina",
+   "away": "Qatar"
+  },
+  {
+   "match": 53,
+   "date": "2026-06-25",
+   "venue": "Mexico City Stadium",
+   "group": "A",
+   "home": "Czech Republic",
+   "away": "Mexico"
+  },
+  {
+   "match": 54,
+   "date": "2026-06-25",
+   "venue": "Monterrey Stadium",
+   "group": "A",
+   "home": "South Africa",
+   "away": "South Korea"
+  },
+  {
+   "match": 55,
+   "date": "2026-06-25",
+   "venue": "Philadelphia Stadium",
+   "group": "E",
+   "home": "Cura\u00e7ao",
+   "away": "Ivory Coast"
+  },
+  {
+   "match": 56,
+   "date": "2026-06-25",
+   "venue": "New York/New Jersey Stadium",
+   "group": "E",
+   "home": "Ecuador",
+   "away": "Germany"
+  },
+  {
+   "match": 57,
+   "date": "2026-06-25",
+   "venue": "Dallas Stadium",
+   "group": "F",
+   "home": "Japan",
+   "away": "Sweden"
+  },
+  {
+   "match": 58,
+   "date": "2026-06-25",
+   "venue": "Kansas City Stadium",
+   "group": "F",
+   "home": "Tunisia",
+   "away": "Netherlands"
+  },
+  {
+   "match": 59,
+   "date": "2026-06-26",
+   "venue": "Los Angeles Stadium",
+   "group": "D",
+   "home": "Turkey",
+   "away": "United States"
+  },
+  {
+   "match": 60,
+   "date": "2026-06-26",
+   "venue": "San Francisco Bay Area Stadium",
+   "group": "D",
+   "home": "Paraguay",
+   "away": "Australia"
+  },
+  {
+   "match": 61,
+   "date": "2026-06-26",
+   "venue": "Boston Stadium",
+   "group": "I",
+   "home": "Norway",
+   "away": "France"
+  },
+  {
+   "match": 62,
+   "date": "2026-06-26",
+   "venue": "Toronto Stadium",
+   "group": "I",
+   "home": "Senegal",
+   "away": "Iraq"
+  },
+  {
+   "match": 63,
+   "date": "2026-06-27",
+   "venue": "Seattle Stadium",
+   "group": "G",
+   "home": "Egypt",
+   "away": "Iran"
+  },
+  {
+   "match": 64,
+   "date": "2026-06-27",
+   "venue": "BC Place Vancouver",
+   "group": "G",
+   "home": "New Zealand",
+   "away": "Belgium"
+  },
+  {
+   "match": 65,
+   "date": "2026-06-27",
+   "venue": "Houston Stadium",
+   "group": "H",
+   "home": "Cape Verde",
+   "away": "Saudi Arabia"
+  },
+  {
+   "match": 66,
+   "date": "2026-06-27",
+   "venue": "Guadalajara Stadium",
+   "group": "H",
+   "home": "Uruguay",
+   "away": "Spain"
+  },
+  {
+   "match": 67,
+   "date": "2026-06-27",
+   "venue": "New York/New Jersey Stadium",
+   "group": "L",
+   "home": "Panama",
+   "away": "England"
+  },
+  {
+   "match": 68,
+   "date": "2026-06-27",
+   "venue": "Philadelphia Stadium",
+   "group": "L",
+   "home": "Croatia",
+   "away": "Ghana"
+  },
+  {
+   "match": 69,
+   "date": "2026-06-28",
+   "venue": "Kansas City Stadium",
+   "group": "J",
+   "home": "Algeria",
+   "away": "Austria"
+  },
+  {
+   "match": 70,
+   "date": "2026-06-28",
+   "venue": "Dallas Stadium",
+   "group": "J",
+   "home": "Jordan",
+   "away": "Argentina"
+  },
+  {
+   "match": 71,
+   "date": "2026-06-27",
+   "venue": "Miami Stadium",
+   "group": "K",
+   "home": "Colombia",
+   "away": "Portugal"
+  },
+  {
+   "match": 72,
+   "date": "2026-06-27",
+   "venue": "Atlanta Stadium",
+   "group": "K",
+   "home": "DR Congo",
+   "away": "Uzbekistan"
+  }
+ ],
+ "r32": [
+  {
+   "match": 73,
+   "date": "2026-06-28",
+   "venue": "Los Angeles Stadium",
+   "home_slot": "2A",
+   "away_slot": "2B"
+  },
+  {
+   "match": 74,
+   "date": "2026-06-29",
+   "venue": "Boston Stadium",
+   "home_slot": "1E",
+   "away_slot": "3ABCDF"
+  },
+  {
+   "match": 75,
+   "date": "2026-06-30",
+   "venue": "Monterrey Stadium",
+   "home_slot": "1F",
+   "away_slot": "2C"
+  },
+  {
+   "match": 76,
+   "date": "2026-06-29",
+   "venue": "Houston Stadium",
+   "home_slot": "1C",
+   "away_slot": "2F"
+  },
+  {
+   "match": 77,
+   "date": "2026-06-30",
+   "venue": "New York/New Jersey Stadium",
+   "home_slot": "1I",
+   "away_slot": "3CDFGH"
+  },
+  {
+   "match": 78,
+   "date": "2026-06-30",
+   "venue": "Dallas Stadium",
+   "home_slot": "2E",
+   "away_slot": "2I"
+  },
+  {
+   "match": 79,
+   "date": "2026-07-01",
+   "venue": "Mexico City Stadium",
+   "home_slot": "1A",
+   "away_slot": "3CEFHI"
+  },
+  {
+   "match": 80,
+   "date": "2026-07-01",
+   "venue": "Atlanta Stadium",
+   "home_slot": "1L",
+   "away_slot": "3EHIJK"
+  },
+  {
+   "match": 81,
+   "date": "2026-07-02",
+   "venue": "San Francisco Bay Area Stadium",
+   "home_slot": "1D",
+   "away_slot": "3BEFIJ"
+  },
+  {
+   "match": 82,
+   "date": "2026-07-01",
+   "venue": "Seattle Stadium",
+   "home_slot": "1G",
+   "away_slot": "3AEHIJ"
+  },
+  {
+   "match": 83,
+   "date": "2026-07-02",
+   "venue": "Toronto Stadium",
+   "home_slot": "2K",
+   "away_slot": "2L"
+  },
+  {
+   "match": 84,
+   "date": "2026-07-02",
+   "venue": "Los Angeles Stadium",
+   "home_slot": "1H",
+   "away_slot": "2J"
+  },
+  {
+   "match": 85,
+   "date": "2026-07-03",
+   "venue": "BC Place Vancouver",
+   "home_slot": "1B",
+   "away_slot": "3EFGIJ"
+  },
+  {
+   "match": 86,
+   "date": "2026-07-03",
+   "venue": "Miami Stadium",
+   "home_slot": "1J",
+   "away_slot": "2H"
+  },
+  {
+   "match": 87,
+   "date": "2026-07-04",
+   "venue": "Kansas City Stadium",
+   "home_slot": "1K",
+   "away_slot": "3DEIJL"
+  },
+  {
+   "match": 88,
+   "date": "2026-07-03",
+   "venue": "Dallas Stadium",
+   "home_slot": "2D",
+   "away_slot": "2G"
+  }
+ ],
+ "knockout": [
+  {
+   "match": 89,
+   "date": "2026-07-04",
+   "venue": "Philadelphia Stadium",
+   "home_slot": "W74",
+   "away_slot": "W77",
+   "third_place": false
+  },
+  {
+   "match": 90,
+   "date": "2026-07-04",
+   "venue": "Houston Stadium",
+   "home_slot": "W73",
+   "away_slot": "W75",
+   "third_place": false
+  },
+  {
+   "match": 91,
+   "date": "2026-07-05",
+   "venue": "New York/New Jersey Stadium",
+   "home_slot": "W76",
+   "away_slot": "W78",
+   "third_place": false
+  },
+  {
+   "match": 92,
+   "date": "2026-07-06",
+   "venue": "Mexico City Stadium",
+   "home_slot": "W79",
+   "away_slot": "W80",
+   "third_place": false
+  },
+  {
+   "match": 93,
+   "date": "2026-07-06",
+   "venue": "Dallas Stadium",
+   "home_slot": "W83",
+   "away_slot": "W84",
+   "third_place": false
+  },
+  {
+   "match": 94,
+   "date": "2026-07-07",
+   "venue": "Seattle Stadium",
+   "home_slot": "W81",
+   "away_slot": "W82",
+   "third_place": false
+  },
+  {
+   "match": 95,
+   "date": "2026-07-07",
+   "venue": "Atlanta Stadium",
+   "home_slot": "W86",
+   "away_slot": "W88",
+   "third_place": false
+  },
+  {
+   "match": 96,
+   "date": "2026-07-07",
+   "venue": "BC Place Vancouver",
+   "home_slot": "W85",
+   "away_slot": "W87",
+   "third_place": false
+  },
+  {
+   "match": 97,
+   "date": "2026-07-09",
+   "venue": "Boston Stadium",
+   "home_slot": "W89",
+   "away_slot": "W90",
+   "third_place": false
+  },
+  {
+   "match": 98,
+   "date": "2026-07-10",
+   "venue": "Los Angeles Stadium",
+   "home_slot": "W93",
+   "away_slot": "W94",
+   "third_place": false
+  },
+  {
+   "match": 99,
+   "date": "2026-07-11",
+   "venue": "Miami Stadium",
+   "home_slot": "W91",
+   "away_slot": "W92",
+   "third_place": false
+  },
+  {
+   "match": 100,
+   "date": "2026-07-12",
+   "venue": "Kansas City Stadium",
+   "home_slot": "W95",
+   "away_slot": "W96",
+   "third_place": false
+  },
+  {
+   "match": 101,
+   "date": "2026-07-14",
+   "venue": "Dallas Stadium",
+   "home_slot": "W97",
+   "away_slot": "W98",
+   "third_place": false
+  },
+  {
+   "match": 102,
+   "date": "2026-07-15",
+   "venue": "Atlanta Stadium",
+   "home_slot": "W99",
+   "away_slot": "W100",
+   "third_place": false
+  },
+  {
+   "match": 103,
+   "date": "2026-07-18",
+   "venue": "Miami Stadium",
+   "home_slot": "L101",
+   "away_slot": "L102",
+   "third_place": true
+  },
+  {
+   "match": 104,
+   "date": "2026-07-19",
+   "venue": "New York/New Jersey Stadium",
+   "home_slot": "W101",
+   "away_slot": "W102",
+   "third_place": false
+  }
+ ]
+}

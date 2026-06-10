@@ -1,0 +1,3532 @@
+{
+ "meta": {
+  "n_sims": 10000,
+  "generated": "2026-06-10",
+  "model": "blend(gbm_classifier, poisson_goals)",
+  "note": "scorer odds over confirmed 26-man squads; MOTM is a goal-involvement heuristic"
+ },
+ "teams": {
+  "Algeria": {
+   "group": "J",
+   "elo": 1872.9,
+   "exp_points": 3.54,
+   "p_group_win": 0.0959,
+   "p_r32": 0.6268,
+   "p_r16": 0.2197,
+   "p_qf": 0.095,
+   "p_sf": 0.0364,
+   "p_final": 0.0135,
+   "p_champion": 0.0038
+  },
+  "Argentina": {
+   "group": "J",
+   "elo": 2188.8,
+   "exp_points": 7.01,
+   "p_group_win": 0.7512,
+   "p_r32": 0.9757,
+   "p_r16": 0.6524,
+   "p_qf": 0.5118,
+   "p_sf": 0.3734,
+   "p_final": 0.2578,
+   "p_champion": 0.1617
+  },
+  "Australia": {
+   "group": "D",
+   "elo": 1902.1,
+   "exp_points": 3.91,
+   "p_group_win": 0.2151,
+   "p_r32": 0.668,
+   "p_r16": 0.3327,
+   "p_qf": 0.1316,
+   "p_sf": 0.0445,
+   "p_final": 0.0152,
+   "p_champion": 0.0053
+  },
+  "Austria": {
+   "group": "J",
+   "elo": 1890.1,
+   "exp_points": 3.89,
+   "p_group_win": 0.1221,
+   "p_r32": 0.6959,
+   "p_r16": 0.2425,
+   "p_qf": 0.1024,
+   "p_sf": 0.0373,
+   "p_final": 0.0141,
+   "p_champion": 0.0046
+  },
+  "Belgium": {
+   "group": "G",
+   "elo": 1956.8,
+   "exp_points": 5.49,
+   "p_group_win": 0.4625,
+   "p_r32": 0.8919,
+   "p_r16": 0.55,
+   "p_qf": 0.2737,
+   "p_sf": 0.1051,
+   "p_final": 0.0468,
+   "p_champion": 0.0171
+  },
+  "Bosnia and Herzegovina": {
+   "group": "B",
+   "elo": 1651.7,
+   "exp_points": 2.58,
+   "p_group_win": 0.0377,
+   "p_r32": 0.4219,
+   "p_r16": 0.0844,
+   "p_qf": 0.0166,
+   "p_sf": 0.0016,
+   "p_final": 0.0,
+   "p_champion": 0.0
+  },
+  "Brazil": {
+   "group": "C",
+   "elo": 2069.1,
+   "exp_points": 5.94,
+   "p_group_win": 0.5148,
+   "p_r32": 0.9312,
+   "p_r16": 0.5978,
+   "p_qf": 0.3673,
+   "p_sf": 0.2125,
+   "p_final": 0.1042,
+   "p_champion": 0.0501
+  },
+  "Canada": {
+   "group": "B",
+   "elo": 1898.9,
+   "exp_points": 6.02,
+   "p_group_win": 0.4289,
+   "p_r32": 0.9509,
+   "p_r16": 0.4963,
+   "p_qf": 0.1945,
+   "p_sf": 0.0665,
+   "p_final": 0.0231,
+   "p_champion": 0.0089
+  },
+  "Cape Verde": {
+   "group": "H",
+   "elo": 1653.5,
+   "exp_points": 1.79,
+   "p_group_win": 0.0091,
+   "p_r32": 0.2474,
+   "p_r16": 0.0362,
+   "p_qf": 0.007,
+   "p_sf": 0.0011,
+   "p_final": 0.0002,
+   "p_champion": 0.0
+  },
+  "Colombia": {
+   "group": "K",
+   "elo": 2064.3,
+   "exp_points": 5.65,
+   "p_group_win": 0.4544,
+   "p_r32": 0.9075,
+   "p_r16": 0.5904,
+   "p_qf": 0.3406,
+   "p_sf": 0.1842,
+   "p_final": 0.0994,
+   "p_champion": 0.0491
+  },
+  "Croatia": {
+   "group": "L",
+   "elo": 1969.5,
+   "exp_points": 5.09,
+   "p_group_win": 0.277,
+   "p_r32": 0.8813,
+   "p_r16": 0.4448,
+   "p_qf": 0.1909,
+   "p_sf": 0.0842,
+   "p_final": 0.0323,
+   "p_champion": 0.011
+  },
+  "Cura\u00e7ao": {
+   "group": "E",
+   "elo": 1605.9,
+   "exp_points": 1.27,
+   "p_group_win": 0.0076,
+   "p_r32": 0.1336,
+   "p_r16": 0.0194,
+   "p_qf": 0.0025,
+   "p_sf": 0.0002,
+   "p_final": 0.0,
+   "p_champion": 0.0
+  },
+  "Czech Republic": {
+   "group": "A",
+   "elo": 1802.0,
+   "exp_points": 3.8,
+   "p_group_win": 0.1375,
+   "p_r32": 0.6806,
+   "p_r16": 0.2646,
+   "p_qf": 0.0816,
+   "p_sf": 0.021,
+   "p_final": 0.0048,
+   "p_champion": 0.0009
+  },
+  "DR Congo": {
+   "group": "K",
+   "elo": 1772.6,
+   "exp_points": 2.51,
+   "p_group_win": 0.0535,
+   "p_r32": 0.4029,
+   "p_r16": 0.118,
+   "p_qf": 0.0284,
+   "p_sf": 0.0076,
+   "p_final": 0.0017,
+   "p_champion": 0.0001
+  },
+  "Ecuador": {
+   "group": "E",
+   "elo": 2028.2,
+   "exp_points": 5.94,
+   "p_group_win": 0.4445,
+   "p_r32": 0.9524,
+   "p_r16": 0.6238,
+   "p_qf": 0.3342,
+   "p_sf": 0.1859,
+   "p_final": 0.0835,
+   "p_champion": 0.0381
+  },
+  "Egypt": {
+   "group": "G",
+   "elo": 1810.3,
+   "exp_points": 3.66,
+   "p_group_win": 0.1561,
+   "p_r32": 0.641,
+   "p_r16": 0.2524,
+   "p_qf": 0.0739,
+   "p_sf": 0.0199,
+   "p_final": 0.0059,
+   "p_champion": 0.0011
+  },
+  "England": {
+   "group": "L",
+   "elo": 2086.4,
+   "exp_points": 6.56,
+   "p_group_win": 0.6072,
+   "p_r32": 0.9709,
+   "p_r16": 0.6637,
+   "p_qf": 0.4164,
+   "p_sf": 0.2515,
+   "p_final": 0.1397,
+   "p_champion": 0.0738
+  },
+  "France": {
+   "group": "I",
+   "elo": 2125.1,
+   "exp_points": 6.11,
+   "p_group_win": 0.5718,
+   "p_r32": 0.9395,
+   "p_r16": 0.6732,
+   "p_qf": 0.4364,
+   "p_sf": 0.2805,
+   "p_final": 0.1599,
+   "p_champion": 0.0887
+  },
+  "Germany": {
+   "group": "E",
+   "elo": 2004.7,
+   "exp_points": 5.96,
+   "p_group_win": 0.4515,
+   "p_r32": 0.9479,
+   "p_r16": 0.5975,
+   "p_qf": 0.3095,
+   "p_sf": 0.1557,
+   "p_final": 0.0674,
+   "p_champion": 0.0291
+  },
+  "Ghana": {
+   "group": "L",
+   "elo": 1625.3,
+   "exp_points": 1.41,
+   "p_group_win": 0.012,
+   "p_r32": 0.1697,
+   "p_r16": 0.016,
+   "p_qf": 0.0019,
+   "p_sf": 0.0004,
+   "p_final": 0.0001,
+   "p_champion": 0.0
+  },
+  "Haiti": {
+   "group": "C",
+   "elo": 1707.4,
+   "exp_points": 2.03,
+   "p_group_win": 0.0342,
+   "p_r32": 0.2855,
+   "p_r16": 0.0627,
+   "p_qf": 0.0151,
+   "p_sf": 0.0031,
+   "p_final": 0.0006,
+   "p_champion": 0.0
+  },
+  "Iran": {
+   "group": "G",
+   "elo": 1897.1,
+   "exp_points": 4.7,
+   "p_group_win": 0.3081,
+   "p_r32": 0.7997,
+   "p_r16": 0.4154,
+   "p_qf": 0.1587,
+   "p_sf": 0.0503,
+   "p_final": 0.0184,
+   "p_champion": 0.0067
+  },
+  "Iraq": {
+   "group": "I",
+   "elo": 1750.6,
+   "exp_points": 2.01,
+   "p_group_win": 0.0334,
+   "p_r32": 0.2815,
+   "p_r16": 0.0746,
+   "p_qf": 0.0199,
+   "p_sf": 0.0043,
+   "p_final": 0.001,
+   "p_champion": 0.0001
+  },
+  "Ivory Coast": {
+   "group": "E",
+   "elo": 1814.9,
+   "exp_points": 3.56,
+   "p_group_win": 0.0964,
+   "p_r32": 0.6509,
+   "p_r16": 0.2283,
+   "p_qf": 0.0712,
+   "p_sf": 0.0186,
+   "p_final": 0.0056,
+   "p_champion": 0.0018
+  },
+  "Japan": {
+   "group": "F",
+   "elo": 1993.6,
+   "exp_points": 5.41,
+   "p_group_win": 0.4009,
+   "p_r32": 0.8907,
+   "p_r16": 0.4752,
+   "p_qf": 0.2674,
+   "p_sf": 0.1301,
+   "p_final": 0.0546,
+   "p_champion": 0.0203
+  },
+  "Jordan": {
+   "group": "J",
+   "elo": 1775.5,
+   "exp_points": 2.21,
+   "p_group_win": 0.0308,
+   "p_r32": 0.3285,
+   "p_r16": 0.0737,
+   "p_qf": 0.0184,
+   "p_sf": 0.004,
+   "p_final": 0.0011,
+   "p_champion": 0.0002
+  },
+  "Mexico": {
+   "group": "A",
+   "elo": 1980.3,
+   "exp_points": 6.56,
+   "p_group_win": 0.6686,
+   "p_r32": 0.9631,
+   "p_r16": 0.6122,
+   "p_qf": 0.2996,
+   "p_sf": 0.147,
+   "p_final": 0.0651,
+   "p_champion": 0.028
+  },
+  "Morocco": {
+   "group": "C",
+   "elo": 1984.9,
+   "exp_points": 5.11,
+   "p_group_win": 0.3322,
+   "p_r32": 0.8714,
+   "p_r16": 0.4551,
+   "p_qf": 0.2548,
+   "p_sf": 0.1236,
+   "p_final": 0.0528,
+   "p_champion": 0.0237
+  },
+  "Netherlands": {
+   "group": "F",
+   "elo": 2010.8,
+   "exp_points": 5.6,
+   "p_group_win": 0.453,
+   "p_r32": 0.9037,
+   "p_r16": 0.5065,
+   "p_qf": 0.3041,
+   "p_sf": 0.159,
+   "p_final": 0.0743,
+   "p_champion": 0.0326
+  },
+  "New Zealand": {
+   "group": "G",
+   "elo": 1731.9,
+   "exp_points": 2.52,
+   "p_group_win": 0.0733,
+   "p_r32": 0.3941,
+   "p_r16": 0.1105,
+   "p_qf": 0.0236,
+   "p_sf": 0.0032,
+   "p_final": 0.0003,
+   "p_champion": 0.0
+  },
+  "Norway": {
+   "group": "I",
+   "elo": 1971.7,
+   "exp_points": 4.46,
+   "p_group_win": 0.234,
+   "p_r32": 0.7812,
+   "p_r16": 0.4412,
+   "p_qf": 0.231,
+   "p_sf": 0.1051,
+   "p_final": 0.0399,
+   "p_champion": 0.0158
+  },
+  "Panama": {
+   "group": "L",
+   "elo": 1854.2,
+   "exp_points": 3.67,
+   "p_group_win": 0.1038,
+   "p_r32": 0.6683,
+   "p_r16": 0.2126,
+   "p_qf": 0.0664,
+   "p_sf": 0.0203,
+   "p_final": 0.0051,
+   "p_champion": 0.001
+  },
+  "Paraguay": {
+   "group": "D",
+   "elo": 1918.8,
+   "exp_points": 4.31,
+   "p_group_win": 0.2684,
+   "p_r32": 0.7332,
+   "p_r16": 0.3904,
+   "p_qf": 0.1628,
+   "p_sf": 0.0592,
+   "p_final": 0.0209,
+   "p_champion": 0.0071
+  },
+  "Portugal": {
+   "group": "K",
+   "elo": 2042.7,
+   "exp_points": 5.54,
+   "p_group_win": 0.424,
+   "p_r32": 0.9047,
+   "p_r16": 0.5976,
+   "p_qf": 0.3417,
+   "p_sf": 0.1811,
+   "p_final": 0.0974,
+   "p_champion": 0.0439
+  },
+  "Qatar": {
+   "group": "B",
+   "elo": 1566.2,
+   "exp_points": 1.81,
+   "p_group_win": 0.0144,
+   "p_r32": 0.2417,
+   "p_r16": 0.0316,
+   "p_qf": 0.0041,
+   "p_sf": 0.0006,
+   "p_final": 0.0,
+   "p_champion": 0.0
+  },
+  "Saudi Arabia": {
+   "group": "H",
+   "elo": 1687.3,
+   "exp_points": 2.38,
+   "p_group_win": 0.0164,
+   "p_r32": 0.367,
+   "p_r16": 0.0654,
+   "p_qf": 0.0151,
+   "p_sf": 0.0026,
+   "p_final": 0.0004,
+   "p_champion": 0.0003
+  },
+  "Scotland": {
+   "group": "C",
+   "elo": 1844.3,
+   "exp_points": 3.46,
+   "p_group_win": 0.1188,
+   "p_r32": 0.6045,
+   "p_r16": 0.2164,
+   "p_qf": 0.0866,
+   "p_sf": 0.0278,
+   "p_final": 0.0088,
+   "p_champion": 0.0018
+  },
+  "Senegal": {
+   "group": "I",
+   "elo": 1919.5,
+   "exp_points": 3.91,
+   "p_group_win": 0.1608,
+   "p_r32": 0.6997,
+   "p_r16": 0.3246,
+   "p_qf": 0.1367,
+   "p_sf": 0.0506,
+   "p_final": 0.0151,
+   "p_champion": 0.0047
+  },
+  "South Africa": {
+   "group": "A",
+   "elo": 1663.0,
+   "exp_points": 1.93,
+   "p_group_win": 0.026,
+   "p_r32": 0.269,
+   "p_r16": 0.0618,
+   "p_qf": 0.0127,
+   "p_sf": 0.0016,
+   "p_final": 0.0002,
+   "p_champion": 0.0
+  },
+  "South Korea": {
+   "group": "A",
+   "elo": 1881.2,
+   "exp_points": 4.25,
+   "p_group_win": 0.1679,
+   "p_r32": 0.7621,
+   "p_r16": 0.377,
+   "p_qf": 0.1477,
+   "p_sf": 0.0495,
+   "p_final": 0.0158,
+   "p_champion": 0.0049
+  },
+  "Spain": {
+   "group": "H",
+   "elo": 2219.0,
+   "exp_points": 7.41,
+   "p_group_win": 0.7602,
+   "p_r32": 0.9902,
+   "p_r16": 0.7413,
+   "p_qf": 0.5609,
+   "p_sf": 0.4376,
+   "p_final": 0.3099,
+   "p_champion": 0.2086
+  },
+  "Sweden": {
+   "group": "F",
+   "elo": 1770.6,
+   "exp_points": 2.96,
+   "p_group_win": 0.0872,
+   "p_r32": 0.4934,
+   "p_r16": 0.1402,
+   "p_qf": 0.041,
+   "p_sf": 0.0082,
+   "p_final": 0.0018,
+   "p_champion": 0.0001
+  },
+  "Switzerland": {
+   "group": "B",
+   "elo": 1956.1,
+   "exp_points": 6.35,
+   "p_group_win": 0.519,
+   "p_r32": 0.9601,
+   "p_r16": 0.5983,
+   "p_qf": 0.2729,
+   "p_sf": 0.1178,
+   "p_final": 0.0477,
+   "p_champion": 0.018
+  },
+  "Tunisia": {
+   "group": "F",
+   "elo": 1738.0,
+   "exp_points": 2.48,
+   "p_group_win": 0.0589,
+   "p_r32": 0.3897,
+   "p_r16": 0.0905,
+   "p_qf": 0.0227,
+   "p_sf": 0.0044,
+   "p_final": 0.0009,
+   "p_champion": 0.0001
+  },
+  "Turkey": {
+   "group": "D",
+   "elo": 1969.5,
+   "exp_points": 4.89,
+   "p_group_win": 0.3704,
+   "p_r32": 0.8198,
+   "p_r16": 0.4813,
+   "p_qf": 0.2334,
+   "p_sf": 0.0955,
+   "p_final": 0.0408,
+   "p_champion": 0.0162
+  },
+  "United States": {
+   "group": "D",
+   "elo": 1827.0,
+   "exp_points": 3.26,
+   "p_group_win": 0.1461,
+   "p_r32": 0.5346,
+   "p_r16": 0.1963,
+   "p_qf": 0.058,
+   "p_sf": 0.0145,
+   "p_final": 0.0037,
+   "p_champion": 0.0012
+  },
+  "Uruguay": {
+   "group": "H",
+   "elo": 1975.6,
+   "exp_points": 5.39,
+   "p_group_win": 0.2143,
+   "p_r32": 0.9174,
+   "p_r16": 0.4017,
+   "p_qf": 0.2148,
+   "p_sf": 0.0992,
+   "p_final": 0.0452,
+   "p_champion": 0.0191
+  },
+  "Uzbekistan": {
+   "group": "K",
+   "elo": 1820.6,
+   "exp_points": 2.77,
+   "p_group_win": 0.0681,
+   "p_r32": 0.4573,
+   "p_r16": 0.1418,
+   "p_qf": 0.0425,
+   "p_sf": 0.0117,
+   "p_final": 0.003,
+   "p_champion": 0.0004
+  }
+ },
+ "fixtures": [
+  {
+   "motm": {
+    "player": "R. Jim\u00e9nez",
+    "team": "Mexico",
+    "confidence": 0.118,
+    "photo": "https://media.api-sports.io/football/players/2887.png"
+   },
+   "match": 1,
+   "date": "2026-06-11",
+   "group": "A",
+   "home": "Mexico",
+   "away": "South Africa",
+   "venue": "Mexico City Stadium",
+   "p_home": 0.8137,
+   "p_draw": 0.1361,
+   "p_away": 0.0502,
+   "odds_home": 1.23,
+   "odds_draw": 7.35,
+   "odds_away": 19.94,
+   "xg_home": 2.4,
+   "xg_away": 0.48,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1613
+    },
+    {
+     "score": "1-0",
+     "p": 0.1343
+    },
+    {
+     "score": "3-0",
+     "p": 0.1291
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Son Heung-Min",
+    "team": "South Korea",
+    "confidence": 0.124,
+    "photo": "https://media.api-sports.io/football/players/186.png"
+   },
+   "match": 2,
+   "date": "2026-06-12",
+   "group": "A",
+   "home": "South Korea",
+   "away": "Czech Republic",
+   "venue": "Guadalajara Stadium",
+   "p_home": 0.4288,
+   "p_draw": 0.2896,
+   "p_away": 0.2816,
+   "odds_home": 2.33,
+   "odds_draw": 3.45,
+   "odds_away": 3.55,
+   "xg_home": 1.32,
+   "xg_away": 1.09,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1292
+    },
+    {
+     "score": "1-0",
+     "p": 0.1185
+    },
+    {
+     "score": "0-1",
+     "p": 0.0979
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "J. David",
+    "team": "Canada",
+    "confidence": 0.14,
+    "photo": "https://media.api-sports.io/football/players/8489.png"
+   },
+   "match": 3,
+   "date": "2026-06-12",
+   "group": "B",
+   "home": "Canada",
+   "away": "Bosnia and Herzegovina",
+   "venue": "Toronto Stadium",
+   "p_home": 0.7296,
+   "p_draw": 0.1743,
+   "p_away": 0.0961,
+   "odds_home": 1.37,
+   "odds_draw": 5.74,
+   "odds_away": 10.41,
+   "xg_home": 2.17,
+   "xg_away": 0.67,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1382
+    },
+    {
+     "score": "1-0",
+     "p": 0.1273
+    },
+    {
+     "score": "3-0",
+     "p": 0.1001
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "J. Enciso",
+    "team": "Paraguay",
+    "confidence": 0.094,
+    "photo": "https://media.api-sports.io/football/players/70747.png"
+   },
+   "match": 4,
+   "date": "2026-06-13",
+   "group": "D",
+   "home": "United States",
+   "away": "Paraguay",
+   "venue": "Los Angeles Stadium",
+   "p_home": 0.2975,
+   "p_draw": 0.2423,
+   "p_away": 0.4602,
+   "odds_home": 3.36,
+   "odds_draw": 4.13,
+   "odds_away": 2.17,
+   "xg_home": 1.26,
+   "xg_away": 1.46,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1214
+    },
+    {
+     "score": "0-1",
+     "p": 0.0965
+    },
+    {
+     "score": "1-2",
+     "p": 0.0884
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "S. McTominay",
+    "team": "Scotland",
+    "confidence": 0.135,
+    "photo": "https://media.api-sports.io/football/players/903.png"
+   },
+   "match": 5,
+   "date": "2026-06-14",
+   "group": "C",
+   "home": "Haiti",
+   "away": "Scotland",
+   "venue": "Boston Stadium",
+   "p_home": 0.2503,
+   "p_draw": 0.273,
+   "p_away": 0.4767,
+   "odds_home": 4.0,
+   "odds_draw": 3.66,
+   "odds_away": 2.1,
+   "xg_home": 0.97,
+   "xg_away": 1.4,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1311
+    },
+    {
+     "score": "1-1",
+     "p": 0.1271
+    },
+    {
+     "score": "0-0",
+     "p": 0.0939
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "K. Akt\u00fcrkoglu",
+    "team": "Turkey",
+    "confidence": 0.105,
+    "photo": "https://media.api-sports.io/football/players/142959.png"
+   },
+   "match": 6,
+   "date": "2026-06-14",
+   "group": "D",
+   "home": "Australia",
+   "away": "Turkey",
+   "venue": "BC Place Vancouver",
+   "p_home": 0.2879,
+   "p_draw": 0.2995,
+   "p_away": 0.4125,
+   "odds_home": 3.47,
+   "odds_draw": 3.34,
+   "odds_away": 2.42,
+   "xg_home": 1.02,
+   "xg_away": 1.25,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1316
+    },
+    {
+     "score": "0-1",
+     "p": 0.1285
+    },
+    {
+     "score": "1-0",
+     "p": 0.105
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Raphinha",
+    "team": "Brazil",
+    "confidence": 0.093,
+    "photo": "https://media.api-sports.io/football/players/1496.png"
+   },
+   "match": 7,
+   "date": "2026-06-13",
+   "group": "C",
+   "home": "Brazil",
+   "away": "Morocco",
+   "venue": "New York/New Jersey Stadium",
+   "p_home": 0.4096,
+   "p_draw": 0.2878,
+   "p_away": 0.3026,
+   "odds_home": 2.44,
+   "odds_draw": 3.47,
+   "odds_away": 3.31,
+   "xg_home": 1.39,
+   "xg_away": 1.14,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.126
+    },
+    {
+     "score": "1-0",
+     "p": 0.1102
+    },
+    {
+     "score": "0-1",
+     "p": 0.0904
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Z. Amdouni",
+    "team": "Switzerland",
+    "confidence": 0.147,
+    "photo": "https://media.api-sports.io/football/players/123469.png"
+   },
+   "match": 8,
+   "date": "2026-06-13",
+   "group": "B",
+   "home": "Qatar",
+   "away": "Switzerland",
+   "venue": "San Francisco Bay Area Stadium",
+   "p_home": 0.0737,
+   "p_draw": 0.1409,
+   "p_away": 0.7854,
+   "odds_home": 13.56,
+   "odds_draw": 7.1,
+   "odds_away": 1.27,
+   "xg_home": 0.56,
+   "xg_away": 2.26,
+   "top_scores": [
+    {
+     "score": "0-2",
+     "p": 0.1528
+    },
+    {
+     "score": "0-1",
+     "p": 0.135
+    },
+    {
+     "score": "0-3",
+     "p": 0.1153
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "E. Valencia",
+    "team": "Ecuador",
+    "confidence": 0.169,
+    "photo": "https://media.api-sports.io/football/players/35533.png"
+   },
+   "match": 9,
+   "date": "2026-06-14",
+   "group": "E",
+   "home": "Ivory Coast",
+   "away": "Ecuador",
+   "venue": "Philadelphia Stadium",
+   "p_home": 0.1754,
+   "p_draw": 0.2662,
+   "p_away": 0.5584,
+   "odds_home": 5.7,
+   "odds_draw": 3.76,
+   "odds_away": 1.79,
+   "xg_home": 0.77,
+   "xg_away": 1.73,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1426
+    },
+    {
+     "score": "0-2",
+     "p": 0.1235
+    },
+    {
+     "score": "1-1",
+     "p": 0.1091
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "F. Wirtz",
+    "team": "Germany",
+    "confidence": 0.146,
+    "photo": "https://media.api-sports.io/football/players/203224.png"
+   },
+   "match": 10,
+   "date": "2026-06-14",
+   "group": "E",
+   "home": "Germany",
+   "away": "Cura\u00e7ao",
+   "venue": "Houston Stadium",
+   "p_home": 0.8444,
+   "p_draw": 0.1095,
+   "p_away": 0.0461,
+   "odds_home": 1.18,
+   "odds_draw": 9.13,
+   "odds_away": 21.7,
+   "xg_home": 2.88,
+   "xg_away": 0.52,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.139
+    },
+    {
+     "score": "3-0",
+     "p": 0.1335
+    },
+    {
+     "score": "1-0",
+     "p": 0.0965
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "C. Gakpo",
+    "team": "Netherlands",
+    "confidence": 0.074,
+    "photo": "https://media.api-sports.io/football/players/247.png"
+   },
+   "match": 11,
+   "date": "2026-06-14",
+   "group": "F",
+   "home": "Netherlands",
+   "away": "Japan",
+   "venue": "Dallas Stadium",
+   "p_home": 0.3499,
+   "p_draw": 0.329,
+   "p_away": 0.3211,
+   "odds_home": 2.86,
+   "odds_draw": 3.04,
+   "odds_away": 3.11,
+   "xg_home": 1.13,
+   "xg_away": 1.03,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1342
+    },
+    {
+     "score": "1-0",
+     "p": 0.1298
+    },
+    {
+     "score": "0-1",
+     "p": 0.1189
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "V. Gy\u00f6keres",
+    "team": "Sweden",
+    "confidence": 0.194,
+    "photo": "https://media.api-sports.io/football/players/18979.png"
+   },
+   "match": 12,
+   "date": "2026-06-15",
+   "group": "F",
+   "home": "Sweden",
+   "away": "Tunisia",
+   "venue": "Monterrey Stadium",
+   "p_home": 0.397,
+   "p_draw": 0.2867,
+   "p_away": 0.3163,
+   "odds_home": 2.52,
+   "odds_draw": 3.49,
+   "odds_away": 3.16,
+   "xg_home": 1.25,
+   "xg_away": 1.1,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1311
+    },
+    {
+     "score": "1-0",
+     "p": 0.1192
+    },
+    {
+     "score": "0-1",
+     "p": 0.1046
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "D. N\u00fa\u00f1ez",
+    "team": "Uruguay",
+    "confidence": 0.148,
+    "photo": "https://media.api-sports.io/football/players/51617.png"
+   },
+   "match": 13,
+   "date": "2026-06-15",
+   "group": "H",
+   "home": "Saudi Arabia",
+   "away": "Uruguay",
+   "venue": "Miami Stadium",
+   "p_home": 0.1273,
+   "p_draw": 0.181,
+   "p_away": 0.6917,
+   "odds_home": 7.86,
+   "odds_draw": 5.53,
+   "odds_away": 1.45,
+   "xg_home": 0.71,
+   "xg_away": 2.07,
+   "top_scores": [
+    {
+     "score": "0-2",
+     "p": 0.1326
+    },
+    {
+     "score": "0-1",
+     "p": 0.1284
+    },
+    {
+     "score": "1-2",
+     "p": 0.0945
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Mikel Oyarzabal",
+    "team": "Spain",
+    "confidence": 0.157,
+    "photo": "https://media.api-sports.io/football/players/47323.png"
+   },
+   "match": 14,
+   "date": "2026-06-15",
+   "group": "H",
+   "home": "Spain",
+   "away": "Cape Verde",
+   "venue": "Atlanta Stadium",
+   "p_home": 0.8781,
+   "p_draw": 0.0898,
+   "p_away": 0.0321,
+   "odds_home": 1.14,
+   "odds_draw": 11.14,
+   "odds_away": 31.15,
+   "xg_home": 2.97,
+   "xg_away": 0.43,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1472
+    },
+    {
+     "score": "3-0",
+     "p": 0.1456
+    },
+    {
+     "score": "4-0",
+     "p": 0.1081
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "M. Taremi",
+    "team": "Iran",
+    "confidence": 0.239,
+    "photo": "https://media.api-sports.io/football/players/42315.png"
+   },
+   "match": 15,
+   "date": "2026-06-16",
+   "group": "G",
+   "home": "Iran",
+   "away": "New Zealand",
+   "venue": "Los Angeles Stadium",
+   "p_home": 0.5669,
+   "p_draw": 0.2476,
+   "p_away": 0.1856,
+   "odds_home": 1.76,
+   "odds_draw": 4.04,
+   "odds_away": 5.39,
+   "xg_home": 1.76,
+   "xg_away": 0.85,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1286
+    },
+    {
+     "score": "2-0",
+     "p": 0.1134
+    },
+    {
+     "score": "1-1",
+     "p": 0.1099
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "R. Lukaku",
+    "team": "Belgium",
+    "confidence": 0.137,
+    "photo": "https://media.api-sports.io/football/players/907.png"
+   },
+   "match": 16,
+   "date": "2026-06-15",
+   "group": "G",
+   "home": "Belgium",
+   "away": "Egypt",
+   "venue": "Seattle Stadium",
+   "p_home": 0.5305,
+   "p_draw": 0.2726,
+   "p_away": 0.1969,
+   "odds_home": 1.89,
+   "odds_draw": 3.67,
+   "odds_away": 5.08,
+   "xg_home": 1.53,
+   "xg_away": 0.86,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1399
+    },
+    {
+     "score": "1-1",
+     "p": 0.1204
+    },
+    {
+     "score": "2-0",
+     "p": 0.1074
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Kylian Mbapp\u00e9",
+    "team": "France",
+    "confidence": 0.219,
+    "photo": "https://media.api-sports.io/football/players/278.png"
+   },
+   "match": 17,
+   "date": "2026-06-16",
+   "group": "I",
+   "home": "France",
+   "away": "Senegal",
+   "venue": "New York/New Jersey Stadium",
+   "p_home": 0.5774,
+   "p_draw": 0.2435,
+   "p_away": 0.1791,
+   "odds_home": 1.73,
+   "odds_draw": 4.11,
+   "odds_away": 5.58,
+   "xg_home": 1.78,
+   "xg_away": 0.92,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1201
+    },
+    {
+     "score": "1-1",
+     "p": 0.1101
+    },
+    {
+     "score": "2-0",
+     "p": 0.1068
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "E. Haaland",
+    "team": "Norway",
+    "confidence": 0.281,
+    "photo": "https://media.api-sports.io/football/players/1100.png"
+   },
+   "match": 18,
+   "date": "2026-06-16",
+   "group": "I",
+   "home": "Iraq",
+   "away": "Norway",
+   "venue": "Boston Stadium",
+   "p_home": 0.1671,
+   "p_draw": 0.2478,
+   "p_away": 0.5851,
+   "odds_home": 5.99,
+   "odds_draw": 4.04,
+   "odds_away": 1.71,
+   "xg_home": 0.75,
+   "xg_away": 1.73,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1447
+    },
+    {
+     "score": "0-2",
+     "p": 0.1253
+    },
+    {
+     "score": "1-1",
+     "p": 0.1086
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Lautaro Mart\u00ednez",
+    "team": "Argentina",
+    "confidence": 0.145,
+    "photo": "https://media.api-sports.io/football/players/217.png"
+   },
+   "match": 19,
+   "date": "2026-06-17",
+   "group": "J",
+   "home": "Argentina",
+   "away": "Algeria",
+   "venue": "Kansas City Stadium",
+   "p_home": 0.6766,
+   "p_draw": 0.2101,
+   "p_away": 0.1133,
+   "odds_home": 1.48,
+   "odds_draw": 4.76,
+   "odds_away": 8.83,
+   "xg_home": 2.0,
+   "xg_away": 0.75,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1288
+    },
+    {
+     "score": "2-0",
+     "p": 0.1285
+    },
+    {
+     "score": "1-1",
+     "p": 0.096
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "M. Arnautovic",
+    "team": "Austria",
+    "confidence": 0.139,
+    "photo": "https://media.api-sports.io/football/players/18830.png"
+   },
+   "match": 20,
+   "date": "2026-06-17",
+   "group": "J",
+   "home": "Austria",
+   "away": "Jordan",
+   "venue": "San Francisco Bay Area Stadium",
+   "p_home": 0.5523,
+   "p_draw": 0.2376,
+   "p_away": 0.2102,
+   "odds_home": 1.81,
+   "odds_draw": 4.21,
+   "odds_away": 4.76,
+   "xg_home": 1.56,
+   "xg_away": 0.91,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1314
+    },
+    {
+     "score": "1-1",
+     "p": 0.1202
+    },
+    {
+     "score": "2-0",
+     "p": 0.1025
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "I. D\u00edaz",
+    "team": "Panama",
+    "confidence": 0.164,
+    "photo": "https://media.api-sports.io/football/players/96615.png"
+   },
+   "match": 21,
+   "date": "2026-06-17",
+   "group": "L",
+   "home": "Ghana",
+   "away": "Panama",
+   "venue": "Toronto Stadium",
+   "p_home": 0.157,
+   "p_draw": 0.2293,
+   "p_away": 0.6137,
+   "odds_home": 6.37,
+   "odds_draw": 4.36,
+   "odds_away": 1.63,
+   "xg_home": 0.74,
+   "xg_away": 1.72,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1477
+    },
+    {
+     "score": "0-2",
+     "p": 0.1269
+    },
+    {
+     "score": "1-1",
+     "p": 0.1087
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "H. Kane",
+    "team": "England",
+    "confidence": 0.209,
+    "photo": "https://media.api-sports.io/football/players/184.png"
+   },
+   "match": 22,
+   "date": "2026-06-17",
+   "group": "L",
+   "home": "England",
+   "away": "Croatia",
+   "venue": "Dallas Stadium",
+   "p_home": 0.5048,
+   "p_draw": 0.2763,
+   "p_away": 0.2189,
+   "odds_home": 1.98,
+   "odds_draw": 3.62,
+   "odds_away": 4.57,
+   "xg_home": 1.64,
+   "xg_away": 0.99,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1187
+    },
+    {
+     "score": "1-1",
+     "p": 0.1171
+    },
+    {
+     "score": "2-0",
+     "p": 0.0972
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Cristiano Ronaldo",
+    "team": "Portugal",
+    "confidence": 0.178,
+    "photo": "https://media.api-sports.io/football/players/874.png"
+   },
+   "match": 23,
+   "date": "2026-06-17",
+   "group": "K",
+   "home": "Portugal",
+   "away": "DR Congo",
+   "venue": "Houston Stadium",
+   "p_home": 0.6394,
+   "p_draw": 0.2374,
+   "p_away": 0.1232,
+   "odds_home": 1.56,
+   "odds_draw": 4.21,
+   "odds_away": 8.12,
+   "xg_home": 1.87,
+   "xg_away": 0.73,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1392
+    },
+    {
+     "score": "2-0",
+     "p": 0.1299
+    },
+    {
+     "score": "1-1",
+     "p": 0.1016
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "L. D\u00edaz",
+    "team": "Colombia",
+    "confidence": 0.16,
+    "photo": "https://media.api-sports.io/football/players/2489.png"
+   },
+   "match": 24,
+   "date": "2026-06-18",
+   "group": "K",
+   "home": "Uzbekistan",
+   "away": "Colombia",
+   "venue": "Mexico City Stadium",
+   "p_home": 0.1487,
+   "p_draw": 0.2238,
+   "p_away": 0.6275,
+   "odds_home": 6.72,
+   "odds_draw": 4.47,
+   "odds_away": 1.59,
+   "xg_home": 0.79,
+   "xg_away": 1.88,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1303
+    },
+    {
+     "score": "0-2",
+     "p": 0.1223
+    },
+    {
+     "score": "1-1",
+     "p": 0.103
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "T. Soucek",
+    "team": "Czech Republic",
+    "confidence": 0.095,
+    "photo": "https://media.api-sports.io/football/players/1243.png"
+   },
+   "match": 25,
+   "date": "2026-06-18",
+   "group": "A",
+   "home": "Czech Republic",
+   "away": "South Africa",
+   "venue": "Atlanta Stadium",
+   "p_home": 0.5178,
+   "p_draw": 0.2666,
+   "p_away": 0.2156,
+   "odds_home": 1.93,
+   "odds_draw": 3.75,
+   "odds_away": 4.64,
+   "xg_home": 1.58,
+   "xg_away": 0.93,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1282
+    },
+    {
+     "score": "1-1",
+     "p": 0.1196
+    },
+    {
+     "score": "2-0",
+     "p": 0.101
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Z. Amdouni",
+    "team": "Switzerland",
+    "confidence": 0.132,
+    "photo": "https://media.api-sports.io/football/players/123469.png"
+   },
+   "match": 26,
+   "date": "2026-06-18",
+   "group": "B",
+   "home": "Switzerland",
+   "away": "Bosnia and Herzegovina",
+   "venue": "Los Angeles Stadium",
+   "p_home": 0.7033,
+   "p_draw": 0.1892,
+   "p_away": 0.1075,
+   "odds_home": 1.42,
+   "odds_draw": 5.29,
+   "odds_away": 9.3,
+   "xg_home": 1.96,
+   "xg_away": 0.69,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1378
+    },
+    {
+     "score": "2-0",
+     "p": 0.1353
+    },
+    {
+     "score": "1-1",
+     "p": 0.0955
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "J. David",
+    "team": "Canada",
+    "confidence": 0.151,
+    "photo": "https://media.api-sports.io/football/players/8489.png"
+   },
+   "match": 27,
+   "date": "2026-06-18",
+   "group": "B",
+   "home": "Canada",
+   "away": "Qatar",
+   "venue": "BC Place Vancouver",
+   "p_home": 0.7883,
+   "p_draw": 0.1525,
+   "p_away": 0.0592,
+   "odds_home": 1.27,
+   "odds_draw": 6.56,
+   "odds_away": 16.89,
+   "xg_home": 2.28,
+   "xg_away": 0.48,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.165
+    },
+    {
+     "score": "1-0",
+     "p": 0.1446
+    },
+    {
+     "score": "3-0",
+     "p": 0.1255
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "R. Jim\u00e9nez",
+    "team": "Mexico",
+    "confidence": 0.089,
+    "photo": "https://media.api-sports.io/football/players/2887.png"
+   },
+   "match": 28,
+   "date": "2026-06-19",
+   "group": "A",
+   "home": "Mexico",
+   "away": "South Korea",
+   "venue": "Guadalajara Stadium",
+   "p_home": 0.6111,
+   "p_draw": 0.2361,
+   "p_away": 0.1528,
+   "odds_home": 1.64,
+   "odds_draw": 4.24,
+   "odds_away": 6.55,
+   "xg_home": 1.85,
+   "xg_away": 0.72,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1411
+    },
+    {
+     "score": "2-0",
+     "p": 0.1307
+    },
+    {
+     "score": "1-1",
+     "p": 0.1019
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Raphinha",
+    "team": "Brazil",
+    "confidence": 0.17,
+    "photo": "https://media.api-sports.io/football/players/1496.png"
+   },
+   "match": 29,
+   "date": "2026-06-20",
+   "group": "C",
+   "home": "Brazil",
+   "away": "Haiti",
+   "venue": "Philadelphia Stadium",
+   "p_home": 0.7488,
+   "p_draw": 0.1622,
+   "p_away": 0.089,
+   "odds_home": 1.34,
+   "odds_draw": 6.17,
+   "odds_away": 11.24,
+   "xg_home": 2.29,
+   "xg_away": 0.65,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1391
+    },
+    {
+     "score": "1-0",
+     "p": 0.1217
+    },
+    {
+     "score": "3-0",
+     "p": 0.106
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "A. El Kaabi",
+    "team": "Morocco",
+    "confidence": 0.12,
+    "photo": "https://media.api-sports.io/football/players/2722.png"
+   },
+   "match": 30,
+   "date": "2026-06-19",
+   "group": "C",
+   "home": "Scotland",
+   "away": "Morocco",
+   "venue": "Boston Stadium",
+   "p_home": 0.2488,
+   "p_draw": 0.2816,
+   "p_away": 0.4696,
+   "odds_home": 4.02,
+   "odds_draw": 3.55,
+   "odds_away": 2.13,
+   "xg_home": 1.03,
+   "xg_away": 1.61,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1181
+    },
+    {
+     "score": "0-1",
+     "p": 0.1144
+    },
+    {
+     "score": "1-2",
+     "p": 0.0954
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "K. Akt\u00fcrkoglu",
+    "team": "Turkey",
+    "confidence": 0.096,
+    "photo": "https://media.api-sports.io/football/players/142959.png"
+   },
+   "match": 31,
+   "date": "2026-06-20",
+   "group": "D",
+   "home": "Turkey",
+   "away": "Paraguay",
+   "venue": "San Francisco Bay Area Stadium",
+   "p_home": 0.3798,
+   "p_draw": 0.3023,
+   "p_away": 0.3178,
+   "odds_home": 2.63,
+   "odds_draw": 3.31,
+   "odds_away": 3.15,
+   "xg_home": 1.27,
+   "xg_away": 1.11,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1305
+    },
+    {
+     "score": "1-0",
+     "p": 0.1171
+    },
+    {
+     "score": "0-1",
+     "p": 0.1031
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "T. Yengi",
+    "team": "Australia",
+    "confidence": 0.095,
+    "photo": "https://media.api-sports.io/football/players/296645.png"
+   },
+   "match": 32,
+   "date": "2026-06-19",
+   "group": "D",
+   "home": "United States",
+   "away": "Australia",
+   "venue": "Seattle Stadium",
+   "p_home": 0.3301,
+   "p_draw": 0.2744,
+   "p_away": 0.3955,
+   "odds_home": 3.03,
+   "odds_draw": 3.64,
+   "odds_away": 2.53,
+   "xg_home": 1.23,
+   "xg_away": 1.41,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1238
+    },
+    {
+     "score": "0-1",
+     "p": 0.1009
+    },
+    {
+     "score": "1-0",
+     "p": 0.0877
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "F. Wirtz",
+    "team": "Germany",
+    "confidence": 0.1,
+    "photo": "https://media.api-sports.io/football/players/203224.png"
+   },
+   "match": 33,
+   "date": "2026-06-20",
+   "group": "E",
+   "home": "Germany",
+   "away": "Ivory Coast",
+   "venue": "Toronto Stadium",
+   "p_home": 0.5792,
+   "p_draw": 0.2431,
+   "p_away": 0.1776,
+   "odds_home": 1.73,
+   "odds_draw": 4.11,
+   "odds_away": 5.63,
+   "xg_home": 1.72,
+   "xg_away": 0.91,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1242
+    },
+    {
+     "score": "1-1",
+     "p": 0.1129
+    },
+    {
+     "score": "2-0",
+     "p": 0.1067
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "E. Valencia",
+    "team": "Ecuador",
+    "confidence": 0.252,
+    "photo": "https://media.api-sports.io/football/players/35533.png"
+   },
+   "match": 34,
+   "date": "2026-06-21",
+   "group": "E",
+   "home": "Ecuador",
+   "away": "Cura\u00e7ao",
+   "venue": "Kansas City Stadium",
+   "p_home": 0.8315,
+   "p_draw": 0.1209,
+   "p_away": 0.0476,
+   "odds_home": 1.2,
+   "odds_draw": 8.27,
+   "odds_away": 21.03,
+   "xg_home": 2.59,
+   "xg_away": 0.5,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1522
+    },
+    {
+     "score": "3-0",
+     "p": 0.1313
+    },
+    {
+     "score": "1-0",
+     "p": 0.1176
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "C. Gakpo",
+    "team": "Netherlands",
+    "confidence": 0.128,
+    "photo": "https://media.api-sports.io/football/players/247.png"
+   },
+   "match": 35,
+   "date": "2026-06-20",
+   "group": "F",
+   "home": "Netherlands",
+   "away": "Sweden",
+   "venue": "Houston Stadium",
+   "p_home": 0.6031,
+   "p_draw": 0.2384,
+   "p_away": 0.1584,
+   "odds_home": 1.66,
+   "odds_draw": 4.19,
+   "odds_away": 6.31,
+   "xg_home": 1.88,
+   "xg_away": 0.77,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1324
+    },
+    {
+     "score": "2-0",
+     "p": 0.1245
+    },
+    {
+     "score": "1-1",
+     "p": 0.1023
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "A. Ueda",
+    "team": "Japan",
+    "confidence": 0.16,
+    "photo": "https://media.api-sports.io/football/players/72155.png"
+   },
+   "match": 36,
+   "date": "2026-06-21",
+   "group": "F",
+   "home": "Tunisia",
+   "away": "Japan",
+   "venue": "Monterrey Stadium",
+   "p_home": 0.137,
+   "p_draw": 0.2474,
+   "p_away": 0.6156,
+   "odds_home": 7.3,
+   "odds_draw": 4.04,
+   "odds_away": 1.62,
+   "xg_home": 0.65,
+   "xg_away": 1.85,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1513
+    },
+    {
+     "score": "0-2",
+     "p": 0.14
+    },
+    {
+     "score": "1-1",
+     "p": 0.0988
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "D. N\u00fa\u00f1ez",
+    "team": "Uruguay",
+    "confidence": 0.158,
+    "photo": "https://media.api-sports.io/football/players/51617.png"
+   },
+   "match": 37,
+   "date": "2026-06-21",
+   "group": "H",
+   "home": "Uruguay",
+   "away": "Cape Verde",
+   "venue": "Miami Stadium",
+   "p_home": 0.7407,
+   "p_draw": 0.1626,
+   "p_away": 0.0967,
+   "odds_home": 1.35,
+   "odds_draw": 6.15,
+   "odds_away": 10.34,
+   "xg_home": 2.13,
+   "xg_away": 0.72,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1315
+    },
+    {
+     "score": "1-0",
+     "p": 0.1236
+    },
+    {
+     "score": "2-1",
+     "p": 0.0944
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Mikel Oyarzabal",
+    "team": "Spain",
+    "confidence": 0.149,
+    "photo": "https://media.api-sports.io/football/players/47323.png"
+   },
+   "match": 38,
+   "date": "2026-06-21",
+   "group": "H",
+   "home": "Spain",
+   "away": "Saudi Arabia",
+   "venue": "Atlanta Stadium",
+   "p_home": 0.8307,
+   "p_draw": 0.1295,
+   "p_away": 0.0398,
+   "odds_home": 1.2,
+   "odds_draw": 7.72,
+   "odds_away": 25.12,
+   "xg_home": 2.96,
+   "xg_away": 0.43,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1478
+    },
+    {
+     "score": "3-0",
+     "p": 0.1461
+    },
+    {
+     "score": "4-0",
+     "p": 0.1083
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "R. Lukaku",
+    "team": "Belgium",
+    "confidence": 0.105,
+    "photo": "https://media.api-sports.io/football/players/907.png"
+   },
+   "match": 39,
+   "date": "2026-06-21",
+   "group": "G",
+   "home": "Belgium",
+   "away": "Iran",
+   "venue": "Los Angeles Stadium",
+   "p_home": 0.4039,
+   "p_draw": 0.3238,
+   "p_away": 0.2723,
+   "odds_home": 2.48,
+   "odds_draw": 3.09,
+   "odds_away": 3.67,
+   "xg_home": 1.31,
+   "xg_away": 1.08,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1297
+    },
+    {
+     "score": "1-0",
+     "p": 0.1204
+    },
+    {
+     "score": "0-1",
+     "p": 0.0991
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Mohamed Salah",
+    "team": "Egypt",
+    "confidence": 0.214,
+    "photo": "https://media.api-sports.io/football/players/306.png"
+   },
+   "match": 40,
+   "date": "2026-06-22",
+   "group": "G",
+   "home": "New Zealand",
+   "away": "Egypt",
+   "venue": "BC Place Vancouver",
+   "p_home": 0.2579,
+   "p_draw": 0.2657,
+   "p_away": 0.4764,
+   "odds_home": 3.88,
+   "odds_draw": 3.76,
+   "odds_away": 2.1,
+   "xg_home": 0.93,
+   "xg_away": 1.28,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1409
+    },
+    {
+     "score": "1-1",
+     "p": 0.1304
+    },
+    {
+     "score": "0-0",
+     "p": 0.1097
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "E. Haaland",
+    "team": "Norway",
+    "confidence": 0.195,
+    "photo": "https://media.api-sports.io/football/players/1100.png"
+   },
+   "match": 41,
+   "date": "2026-06-23",
+   "group": "I",
+   "home": "Norway",
+   "away": "Senegal",
+   "venue": "New York/New Jersey Stadium",
+   "p_home": 0.4056,
+   "p_draw": 0.3048,
+   "p_away": 0.2896,
+   "odds_home": 2.47,
+   "odds_draw": 3.28,
+   "odds_away": 3.45,
+   "xg_home": 1.38,
+   "xg_away": 1.13,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1268
+    },
+    {
+     "score": "1-0",
+     "p": 0.1122
+    },
+    {
+     "score": "0-1",
+     "p": 0.092
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Kylian Mbapp\u00e9",
+    "team": "France",
+    "confidence": 0.269,
+    "photo": "https://media.api-sports.io/football/players/278.png"
+   },
+   "match": 42,
+   "date": "2026-06-22",
+   "group": "I",
+   "home": "France",
+   "away": "Iraq",
+   "venue": "Philadelphia Stadium",
+   "p_home": 0.7103,
+   "p_draw": 0.2013,
+   "p_away": 0.0884,
+   "odds_home": 1.41,
+   "odds_draw": 4.97,
+   "odds_away": 11.31,
+   "xg_home": 2.26,
+   "xg_away": 0.77,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1234
+    },
+    {
+     "score": "1-0",
+     "p": 0.109
+    },
+    {
+     "score": "2-1",
+     "p": 0.095
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Lautaro Mart\u00ednez",
+    "team": "Argentina",
+    "confidence": 0.145,
+    "photo": "https://media.api-sports.io/football/players/217.png"
+   },
+   "match": 43,
+   "date": "2026-06-22",
+   "group": "J",
+   "home": "Argentina",
+   "away": "Austria",
+   "venue": "Dallas Stadium",
+   "p_home": 0.6753,
+   "p_draw": 0.2096,
+   "p_away": 0.1151,
+   "odds_home": 1.48,
+   "odds_draw": 4.77,
+   "odds_away": 8.69,
+   "xg_home": 2.06,
+   "xg_away": 0.65,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1411
+    },
+    {
+     "score": "1-0",
+     "p": 0.137
+    },
+    {
+     "score": "3-0",
+     "p": 0.0969
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "M. Amoura",
+    "team": "Algeria",
+    "confidence": 0.166,
+    "photo": "https://media.api-sports.io/football/players/200139.png"
+   },
+   "match": 44,
+   "date": "2026-06-23",
+   "group": "J",
+   "home": "Jordan",
+   "away": "Algeria",
+   "venue": "San Francisco Bay Area Stadium",
+   "p_home": 0.2388,
+   "p_draw": 0.2865,
+   "p_away": 0.4747,
+   "odds_home": 4.19,
+   "odds_draw": 3.49,
+   "odds_away": 2.11,
+   "xg_home": 0.92,
+   "xg_away": 1.44,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1358
+    },
+    {
+     "score": "1-1",
+     "p": 0.1253
+    },
+    {
+     "score": "0-2",
+     "p": 0.0974
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "H. Kane",
+    "team": "England",
+    "confidence": 0.34,
+    "photo": "https://media.api-sports.io/football/players/184.png"
+   },
+   "match": 45,
+   "date": "2026-06-23",
+   "group": "L",
+   "home": "England",
+   "away": "Ghana",
+   "venue": "Boston Stadium",
+   "p_home": 0.8201,
+   "p_draw": 0.1307,
+   "p_away": 0.0492,
+   "odds_home": 1.22,
+   "odds_draw": 7.65,
+   "odds_away": 20.33,
+   "xg_home": 2.4,
+   "xg_away": 0.49,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1603
+    },
+    {
+     "score": "1-0",
+     "p": 0.1337
+    },
+    {
+     "score": "3-0",
+     "p": 0.1282
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "A. Kramaric",
+    "team": "Croatia",
+    "confidence": 0.121,
+    "photo": "https://media.api-sports.io/football/players/726.png"
+   },
+   "match": 46,
+   "date": "2026-06-23",
+   "group": "L",
+   "home": "Panama",
+   "away": "Croatia",
+   "venue": "Toronto Stadium",
+   "p_home": 0.2394,
+   "p_draw": 0.2639,
+   "p_away": 0.4967,
+   "odds_home": 4.18,
+   "odds_draw": 3.79,
+   "odds_away": 2.01,
+   "xg_home": 1.05,
+   "xg_away": 1.8,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1094
+    },
+    {
+     "score": "0-1",
+     "p": 0.104
+    },
+    {
+     "score": "1-2",
+     "p": 0.0984
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Cristiano Ronaldo",
+    "team": "Portugal",
+    "confidence": 0.169,
+    "photo": "https://media.api-sports.io/football/players/874.png"
+   },
+   "match": 47,
+   "date": "2026-06-23",
+   "group": "K",
+   "home": "Portugal",
+   "away": "Uzbekistan",
+   "venue": "Houston Stadium",
+   "p_home": 0.6074,
+   "p_draw": 0.2408,
+   "p_away": 0.1518,
+   "odds_home": 1.65,
+   "odds_draw": 4.15,
+   "odds_away": 6.59,
+   "xg_home": 1.79,
+   "xg_away": 0.75,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1407
+    },
+    {
+     "score": "2-0",
+     "p": 0.1261
+    },
+    {
+     "score": "1-1",
+     "p": 0.1058
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "L. D\u00edaz",
+    "team": "Colombia",
+    "confidence": 0.163,
+    "photo": "https://media.api-sports.io/football/players/2489.png"
+   },
+   "match": 48,
+   "date": "2026-06-24",
+   "group": "K",
+   "home": "Colombia",
+   "away": "DR Congo",
+   "venue": "Guadalajara Stadium",
+   "p_home": 0.6383,
+   "p_draw": 0.2351,
+   "p_away": 0.1267,
+   "odds_home": 1.57,
+   "odds_draw": 4.25,
+   "odds_away": 7.9,
+   "xg_home": 1.83,
+   "xg_away": 0.76,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1373
+    },
+    {
+     "score": "2-0",
+     "p": 0.1257
+    },
+    {
+     "score": "1-1",
+     "p": 0.1043
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Raphinha",
+    "team": "Brazil",
+    "confidence": 0.135,
+    "photo": "https://media.api-sports.io/football/players/1496.png"
+   },
+   "match": 49,
+   "date": "2026-06-24",
+   "group": "C",
+   "home": "Scotland",
+   "away": "Brazil",
+   "venue": "Miami Stadium",
+   "p_home": 0.1663,
+   "p_draw": 0.2389,
+   "p_away": 0.5948,
+   "odds_home": 6.01,
+   "odds_draw": 4.19,
+   "odds_away": 1.68,
+   "xg_home": 0.82,
+   "xg_away": 1.81,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1306
+    },
+    {
+     "score": "0-2",
+     "p": 0.1183
+    },
+    {
+     "score": "1-1",
+     "p": 0.1068
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "A. El Kaabi",
+    "team": "Morocco",
+    "confidence": 0.172,
+    "photo": "https://media.api-sports.io/football/players/2722.png"
+   },
+   "match": 50,
+   "date": "2026-06-24",
+   "group": "C",
+   "home": "Morocco",
+   "away": "Haiti",
+   "venue": "Atlanta Stadium",
+   "p_home": 0.6728,
+   "p_draw": 0.2126,
+   "p_away": 0.1146,
+   "odds_home": 1.49,
+   "odds_draw": 4.7,
+   "odds_away": 8.73,
+   "xg_home": 1.94,
+   "xg_away": 0.69,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1392
+    },
+    {
+     "score": "2-0",
+     "p": 0.135
+    },
+    {
+     "score": "1-1",
+     "p": 0.0967
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Z. Amdouni",
+    "team": "Switzerland",
+    "confidence": 0.079,
+    "photo": "https://media.api-sports.io/football/players/123469.png"
+   },
+   "match": 51,
+   "date": "2026-06-24",
+   "group": "B",
+   "home": "Switzerland",
+   "away": "Canada",
+   "venue": "BC Place Vancouver",
+   "p_home": 0.4221,
+   "p_draw": 0.2953,
+   "p_away": 0.2826,
+   "odds_home": 2.37,
+   "odds_draw": 3.39,
+   "odds_away": 3.54,
+   "xg_home": 1.35,
+   "xg_away": 1.02,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1286
+    },
+    {
+     "score": "1-0",
+     "p": 0.1255
+    },
+    {
+     "score": "0-1",
+     "p": 0.095
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "E. Dzeko",
+    "team": "Bosnia and Herzegovina",
+    "confidence": 0.155,
+    "photo": "https://media.api-sports.io/football/players/790.png"
+   },
+   "match": 52,
+   "date": "2026-06-24",
+   "group": "B",
+   "home": "Bosnia and Herzegovina",
+   "away": "Qatar",
+   "venue": "Seattle Stadium",
+   "p_home": 0.4394,
+   "p_draw": 0.2992,
+   "p_away": 0.2614,
+   "odds_home": 2.28,
+   "odds_draw": 3.34,
+   "odds_away": 3.83,
+   "xg_home": 1.24,
+   "xg_away": 0.89,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1477
+    },
+    {
+     "score": "1-1",
+     "p": 0.131
+    },
+    {
+     "score": "0-0",
+     "p": 0.1188
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "R. Jim\u00e9nez",
+    "team": "Mexico",
+    "confidence": 0.08,
+    "photo": "https://media.api-sports.io/football/players/2887.png"
+   },
+   "match": 53,
+   "date": "2026-06-25",
+   "group": "A",
+   "home": "Czech Republic",
+   "away": "Mexico",
+   "venue": "Mexico City Stadium",
+   "p_home": 0.1857,
+   "p_draw": 0.2645,
+   "p_away": 0.5498,
+   "odds_home": 5.38,
+   "odds_draw": 3.78,
+   "odds_away": 1.82,
+   "xg_home": 0.9,
+   "xg_away": 1.73,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1255
+    },
+    {
+     "score": "1-1",
+     "p": 0.1124
+    },
+    {
+     "score": "0-2",
+     "p": 0.1083
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Son Heung-Min",
+    "team": "South Korea",
+    "confidence": 0.165,
+    "photo": "https://media.api-sports.io/football/players/186.png"
+   },
+   "match": 54,
+   "date": "2026-06-25",
+   "group": "A",
+   "home": "South Africa",
+   "away": "South Korea",
+   "venue": "Monterrey Stadium",
+   "p_home": 0.1689,
+   "p_draw": 0.2594,
+   "p_away": 0.5717,
+   "odds_home": 5.92,
+   "odds_draw": 3.86,
+   "odds_away": 1.75,
+   "xg_home": 0.76,
+   "xg_away": 1.67,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1465
+    },
+    {
+     "score": "0-2",
+     "p": 0.1226
+    },
+    {
+     "score": "1-1",
+     "p": 0.1116
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "A. Diallo",
+    "team": "Ivory Coast",
+    "confidence": 0.075,
+    "photo": "https://media.api-sports.io/football/players/157997.png"
+   },
+   "match": 55,
+   "date": "2026-06-25",
+   "group": "E",
+   "home": "Cura\u00e7ao",
+   "away": "Ivory Coast",
+   "venue": "Philadelphia Stadium",
+   "p_home": 0.1654,
+   "p_draw": 0.2586,
+   "p_away": 0.5759,
+   "odds_home": 6.04,
+   "odds_draw": 3.87,
+   "odds_away": 1.74,
+   "xg_home": 0.75,
+   "xg_away": 1.74,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1447
+    },
+    {
+     "score": "0-2",
+     "p": 0.1262
+    },
+    {
+     "score": "1-1",
+     "p": 0.1078
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "E. Valencia",
+    "team": "Ecuador",
+    "confidence": 0.111,
+    "photo": "https://media.api-sports.io/football/players/35533.png"
+   },
+   "match": 56,
+   "date": "2026-06-25",
+   "group": "E",
+   "home": "Ecuador",
+   "away": "Germany",
+   "venue": "New York/New Jersey Stadium",
+   "p_home": 0.3646,
+   "p_draw": 0.2965,
+   "p_away": 0.3389,
+   "odds_home": 2.74,
+   "odds_draw": 3.37,
+   "odds_away": 2.95,
+   "xg_home": 1.26,
+   "xg_away": 1.11,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1309
+    },
+    {
+     "score": "1-0",
+     "p": 0.1179
+    },
+    {
+     "score": "0-1",
+     "p": 0.1042
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "A. Ueda",
+    "team": "Japan",
+    "confidence": 0.155,
+    "photo": "https://media.api-sports.io/football/players/72155.png"
+   },
+   "match": 57,
+   "date": "2026-06-25",
+   "group": "F",
+   "home": "Japan",
+   "away": "Sweden",
+   "venue": "Dallas Stadium",
+   "p_home": 0.5953,
+   "p_draw": 0.2528,
+   "p_away": 0.1519,
+   "odds_home": 1.68,
+   "odds_draw": 3.96,
+   "odds_away": 6.58,
+   "xg_home": 1.7,
+   "xg_away": 0.72,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1521
+    },
+    {
+     "score": "2-0",
+     "p": 0.129
+    },
+    {
+     "score": "1-1",
+     "p": 0.1088
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "C. Gakpo",
+    "team": "Netherlands",
+    "confidence": 0.145,
+    "photo": "https://media.api-sports.io/football/players/247.png"
+   },
+   "match": 58,
+   "date": "2026-06-25",
+   "group": "F",
+   "home": "Tunisia",
+   "away": "Netherlands",
+   "venue": "Kansas City Stadium",
+   "p_home": 0.1302,
+   "p_draw": 0.1884,
+   "p_away": 0.6814,
+   "odds_home": 7.68,
+   "odds_draw": 5.31,
+   "odds_away": 1.47,
+   "xg_home": 0.67,
+   "xg_away": 1.99,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1389
+    },
+    {
+     "score": "0-2",
+     "p": 0.1378
+    },
+    {
+     "score": "1-1",
+     "p": 0.0937
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "K. Akt\u00fcrkoglu",
+    "team": "Turkey",
+    "confidence": 0.145,
+    "photo": "https://media.api-sports.io/football/players/142959.png"
+   },
+   "match": 59,
+   "date": "2026-06-26",
+   "group": "D",
+   "home": "Turkey",
+   "away": "United States",
+   "venue": "Los Angeles Stadium",
+   "p_home": 0.5727,
+   "p_draw": 0.2177,
+   "p_away": 0.2095,
+   "odds_home": 1.75,
+   "odds_draw": 4.59,
+   "odds_away": 4.77,
+   "xg_home": 1.8,
+   "xg_away": 0.93,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.117
+    },
+    {
+     "score": "1-1",
+     "p": 0.1093
+    },
+    {
+     "score": "2-0",
+     "p": 0.1052
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "J. Enciso",
+    "team": "Paraguay",
+    "confidence": 0.079,
+    "photo": "https://media.api-sports.io/football/players/70747.png"
+   },
+   "match": 60,
+   "date": "2026-06-26",
+   "group": "D",
+   "home": "Paraguay",
+   "away": "Australia",
+   "venue": "San Francisco Bay Area Stadium",
+   "p_home": 0.3842,
+   "p_draw": 0.2944,
+   "p_away": 0.3214,
+   "odds_home": 2.6,
+   "odds_draw": 3.4,
+   "odds_away": 3.11,
+   "xg_home": 1.23,
+   "xg_away": 1.13,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1312
+    },
+    {
+     "score": "1-0",
+     "p": 0.1158
+    },
+    {
+     "score": "0-1",
+     "p": 0.1065
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Kylian Mbapp\u00e9",
+    "team": "France",
+    "confidence": 0.197,
+    "photo": "https://media.api-sports.io/football/players/278.png"
+   },
+   "match": 61,
+   "date": "2026-06-26",
+   "group": "I",
+   "home": "Norway",
+   "away": "France",
+   "venue": "Boston Stadium",
+   "p_home": 0.2224,
+   "p_draw": 0.2571,
+   "p_away": 0.5205,
+   "odds_home": 4.5,
+   "odds_draw": 3.89,
+   "odds_away": 1.92,
+   "xg_home": 1.13,
+   "xg_away": 1.73,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1117
+    },
+    {
+     "score": "0-1",
+     "p": 0.0985
+    },
+    {
+     "score": "1-2",
+     "p": 0.0968
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "S. Man\u00e9",
+    "team": "Senegal",
+    "confidence": 0.111,
+    "photo": "https://media.api-sports.io/football/players/304.png"
+   },
+   "match": 62,
+   "date": "2026-06-26",
+   "group": "I",
+   "home": "Senegal",
+   "away": "Iraq",
+   "venue": "Toronto Stadium",
+   "p_home": 0.5595,
+   "p_draw": 0.253,
+   "p_away": 0.1875,
+   "odds_home": 1.79,
+   "odds_draw": 3.95,
+   "odds_away": 5.33,
+   "xg_home": 1.69,
+   "xg_away": 0.86,
+   "top_scores": [
+    {
+     "score": "1-0",
+     "p": 0.1321
+    },
+    {
+     "score": "1-1",
+     "p": 0.1134
+    },
+    {
+     "score": "2-0",
+     "p": 0.1117
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "M. Taremi",
+    "team": "Iran",
+    "confidence": 0.182,
+    "photo": "https://media.api-sports.io/football/players/42315.png"
+   },
+   "match": 63,
+   "date": "2026-06-27",
+   "group": "G",
+   "home": "Egypt",
+   "away": "Iran",
+   "venue": "Seattle Stadium",
+   "p_home": 0.2675,
+   "p_draw": 0.3,
+   "p_away": 0.4324,
+   "odds_home": 3.74,
+   "odds_draw": 3.33,
+   "odds_away": 2.31,
+   "xg_home": 0.91,
+   "xg_away": 1.28,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1434
+    },
+    {
+     "score": "1-1",
+     "p": 0.1303
+    },
+    {
+     "score": "0-0",
+     "p": 0.1118
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "R. Lukaku",
+    "team": "Belgium",
+    "confidence": 0.166,
+    "photo": "https://media.api-sports.io/football/players/907.png"
+   },
+   "match": 64,
+   "date": "2026-06-27",
+   "group": "G",
+   "home": "New Zealand",
+   "away": "Belgium",
+   "venue": "BC Place Vancouver",
+   "p_home": 0.1463,
+   "p_draw": 0.2137,
+   "p_away": 0.64,
+   "odds_home": 6.84,
+   "odds_draw": 4.68,
+   "odds_away": 1.56,
+   "xg_home": 0.72,
+   "xg_away": 1.82,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1434
+    },
+    {
+     "score": "0-2",
+     "p": 0.1303
+    },
+    {
+     "score": "1-1",
+     "p": 0.1036
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Saleh Al Shehri",
+    "team": "Saudi Arabia",
+    "confidence": 0.121,
+    "photo": "https://media.api-sports.io/football/players/44551.png"
+   },
+   "match": 65,
+   "date": "2026-06-27",
+   "group": "H",
+   "home": "Cape Verde",
+   "away": "Saudi Arabia",
+   "venue": "Houston Stadium",
+   "p_home": 0.3006,
+   "p_draw": 0.2579,
+   "p_away": 0.4415,
+   "odds_home": 3.33,
+   "odds_draw": 3.88,
+   "odds_away": 2.26,
+   "xg_home": 1.08,
+   "xg_away": 1.24,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1316
+    },
+    {
+     "score": "0-1",
+     "p": 0.1223
+    },
+    {
+     "score": "1-0",
+     "p": 0.1061
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Mikel Oyarzabal",
+    "team": "Spain",
+    "confidence": 0.11,
+    "photo": "https://media.api-sports.io/football/players/47323.png"
+   },
+   "match": 66,
+   "date": "2026-06-27",
+   "group": "H",
+   "home": "Uruguay",
+   "away": "Spain",
+   "venue": "Guadalajara Stadium",
+   "p_home": 0.1697,
+   "p_draw": 0.2173,
+   "p_away": 0.613,
+   "odds_home": 5.89,
+   "odds_draw": 4.6,
+   "odds_away": 1.63,
+   "xg_home": 0.86,
+   "xg_away": 1.87,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1222
+    },
+    {
+     "score": "0-2",
+     "p": 0.1145
+    },
+    {
+     "score": "1-1",
+     "p": 0.1046
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "H. Kane",
+    "team": "England",
+    "confidence": 0.27,
+    "photo": "https://media.api-sports.io/football/players/184.png"
+   },
+   "match": 67,
+   "date": "2026-06-27",
+   "group": "L",
+   "home": "Panama",
+   "away": "England",
+   "venue": "New York/New Jersey Stadium",
+   "p_home": 0.1341,
+   "p_draw": 0.2147,
+   "p_away": 0.6512,
+   "odds_home": 7.46,
+   "odds_draw": 4.66,
+   "odds_away": 1.54,
+   "xg_home": 0.73,
+   "xg_away": 1.97,
+   "top_scores": [
+    {
+     "score": "0-1",
+     "p": 0.1321
+    },
+    {
+     "score": "0-2",
+     "p": 0.13
+    },
+    {
+     "score": "1-1",
+     "p": 0.0969
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "A. Kramaric",
+    "team": "Croatia",
+    "confidence": 0.181,
+    "photo": "https://media.api-sports.io/football/players/726.png"
+   },
+   "match": 68,
+   "date": "2026-06-27",
+   "group": "L",
+   "home": "Croatia",
+   "away": "Ghana",
+   "venue": "Philadelphia Stadium",
+   "p_home": 0.7434,
+   "p_draw": 0.163,
+   "p_away": 0.0935,
+   "odds_home": 1.35,
+   "odds_draw": 6.13,
+   "odds_away": 10.69,
+   "xg_home": 2.27,
+   "xg_away": 0.66,
+   "top_scores": [
+    {
+     "score": "2-0",
+     "p": 0.1372
+    },
+    {
+     "score": "1-0",
+     "p": 0.121
+    },
+    {
+     "score": "3-0",
+     "p": 0.1038
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "M. Arnautovic",
+    "team": "Austria",
+    "confidence": 0.097,
+    "photo": "https://media.api-sports.io/football/players/18830.png"
+   },
+   "match": 69,
+   "date": "2026-06-28",
+   "group": "J",
+   "home": "Algeria",
+   "away": "Austria",
+   "venue": "Kansas City Stadium",
+   "p_home": 0.3285,
+   "p_draw": 0.2877,
+   "p_away": 0.3837,
+   "odds_home": 3.04,
+   "odds_draw": 3.48,
+   "odds_away": 2.61,
+   "xg_home": 1.12,
+   "xg_away": 1.08,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1341
+    },
+    {
+     "score": "1-0",
+     "p": 0.1242
+    },
+    {
+     "score": "0-1",
+     "p": 0.1203
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "Lautaro Mart\u00ednez",
+    "team": "Argentina",
+    "confidence": 0.173,
+    "photo": "https://media.api-sports.io/football/players/217.png"
+   },
+   "match": 70,
+   "date": "2026-06-28",
+   "group": "J",
+   "home": "Jordan",
+   "away": "Argentina",
+   "venue": "Dallas Stadium",
+   "p_home": 0.0768,
+   "p_draw": 0.1162,
+   "p_away": 0.807,
+   "odds_home": 13.03,
+   "odds_draw": 8.61,
+   "odds_away": 1.24,
+   "xg_home": 0.53,
+   "xg_away": 2.61,
+   "top_scores": [
+    {
+     "score": "0-2",
+     "p": 0.1479
+    },
+    {
+     "score": "0-3",
+     "p": 0.1286
+    },
+    {
+     "score": "0-1",
+     "p": 0.1134
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "L. D\u00edaz",
+    "team": "Colombia",
+    "confidence": 0.091,
+    "photo": "https://media.api-sports.io/football/players/2489.png"
+   },
+   "match": 71,
+   "date": "2026-06-27",
+   "group": "K",
+   "home": "Colombia",
+   "away": "Portugal",
+   "venue": "Miami Stadium",
+   "p_home": 0.3542,
+   "p_draw": 0.3035,
+   "p_away": 0.3423,
+   "odds_home": 2.82,
+   "odds_draw": 3.29,
+   "odds_away": 2.92,
+   "xg_home": 1.2,
+   "xg_away": 1.23,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1299
+    },
+    {
+     "score": "0-1",
+     "p": 0.1081
+    },
+    {
+     "score": "1-0",
+     "p": 0.1058
+    }
+   ]
+  },
+  {
+   "motm": {
+    "player": "A. Fayzullaev",
+    "team": "Uzbekistan",
+    "confidence": 0.094,
+    "photo": "https://media.api-sports.io/football/players/263676.png"
+   },
+   "match": 72,
+   "date": "2026-06-27",
+   "group": "K",
+   "home": "DR Congo",
+   "away": "Uzbekistan",
+   "venue": "Atlanta Stadium",
+   "p_home": 0.3184,
+   "p_draw": 0.3098,
+   "p_away": 0.3718,
+   "odds_home": 3.14,
+   "odds_draw": 3.23,
+   "odds_away": 2.69,
+   "xg_home": 1.01,
+   "xg_away": 1.22,
+   "top_scores": [
+    {
+     "score": "1-1",
+     "p": 0.1326
+    },
+    {
+     "score": "0-1",
+     "p": 0.1311
+    },
+    {
+     "score": "1-0",
+     "p": 0.109
+    }
+   ]
+  }
+ ],
+ "top_scorers": [
+  {
+   "player": "H. Kane",
+   "team": "England",
+   "exp_goals": 4.04,
+   "p_top_scorer": 0.2362,
+   "photo": "https://media.api-sports.io/football/players/184.png"
+  },
+  {
+   "player": "Kylian Mbapp\u00e9",
+   "team": "France",
+   "exp_goals": 3.81,
+   "p_top_scorer": 0.2084,
+   "photo": "https://media.api-sports.io/football/players/278.png"
+  },
+  {
+   "player": "E. Haaland",
+   "team": "Norway",
+   "exp_goals": 2.99,
+   "p_top_scorer": 0.1174,
+   "photo": "https://media.api-sports.io/football/players/1100.png"
+  },
+  {
+   "player": "E. Valencia",
+   "team": "Ecuador",
+   "exp_goals": 2.66,
+   "p_top_scorer": 0.0722,
+   "photo": "https://media.api-sports.io/football/players/35533.png"
+  },
+  {
+   "player": "Lautaro Mart\u00ednez",
+   "team": "Argentina",
+   "exp_goals": 2.47,
+   "p_top_scorer": 0.0606,
+   "photo": "https://media.api-sports.io/football/players/217.png"
+  },
+  {
+   "player": "L. Messi",
+   "team": "Argentina",
+   "exp_goals": 2.46,
+   "p_top_scorer": 0.0574,
+   "photo": "https://media.api-sports.io/football/players/154.png"
+  },
+  {
+   "player": "Mikel Oyarzabal",
+   "team": "Spain",
+   "exp_goals": 2.44,
+   "p_top_scorer": 0.0564,
+   "photo": "https://media.api-sports.io/football/players/47323.png"
+  },
+  {
+   "player": "M. Taremi",
+   "team": "Iran",
+   "exp_goals": 2.4,
+   "p_top_scorer": 0.0557,
+   "photo": "https://media.api-sports.io/football/players/42315.png"
+  },
+  {
+   "player": "Cristiano Ronaldo",
+   "team": "Portugal",
+   "exp_goals": 2.27,
+   "p_top_scorer": 0.0506,
+   "photo": "https://media.api-sports.io/football/players/874.png"
+  },
+  {
+   "player": "L. D\u00edaz",
+   "team": "Colombia",
+   "exp_goals": 2.1,
+   "p_top_scorer": 0.0387,
+   "photo": "https://media.api-sports.io/football/players/2489.png"
+  },
+  {
+   "player": "Raphinha",
+   "team": "Brazil",
+   "exp_goals": 2.02,
+   "p_top_scorer": 0.032,
+   "photo": "https://media.api-sports.io/football/players/1496.png"
+  },
+  {
+   "player": "Mikel Merino",
+   "team": "Spain",
+   "exp_goals": 1.96,
+   "p_top_scorer": 0.0271,
+   "photo": "https://media.api-sports.io/football/players/47311.png"
+  },
+  {
+   "player": "R. Lukaku",
+   "team": "Belgium",
+   "exp_goals": 1.84,
+   "p_top_scorer": 0.0231,
+   "photo": "https://media.api-sports.io/football/players/907.png"
+  },
+  {
+   "player": "Mohamed Salah",
+   "team": "Egypt",
+   "exp_goals": 1.81,
+   "p_top_scorer": 0.023,
+   "photo": "https://media.api-sports.io/football/players/306.png"
+  },
+  {
+   "player": "A. Ueda",
+   "team": "Japan",
+   "exp_goals": 1.74,
+   "p_top_scorer": 0.0197,
+   "photo": "https://media.api-sports.io/football/players/72155.png"
+  },
+  {
+   "player": "A. El Kaabi",
+   "team": "Morocco",
+   "exp_goals": 1.76,
+   "p_top_scorer": 0.0194,
+   "photo": "https://media.api-sports.io/football/players/2722.png"
+  },
+  {
+   "player": "V. Gy\u00f6keres",
+   "team": "Sweden",
+   "exp_goals": 1.7,
+   "p_top_scorer": 0.0178,
+   "photo": "https://media.api-sports.io/football/players/18979.png"
+  },
+  {
+   "player": "A. Kramaric",
+   "team": "Croatia",
+   "exp_goals": 1.7,
+   "p_top_scorer": 0.0173,
+   "photo": "https://media.api-sports.io/football/players/726.png"
+  },
+  {
+   "player": "C. Gakpo",
+   "team": "Netherlands",
+   "exp_goals": 1.61,
+   "p_top_scorer": 0.0173,
+   "photo": "https://media.api-sports.io/football/players/247.png"
+  },
+  {
+   "player": "K. Akt\u00fcrkoglu",
+   "team": "Turkey",
+   "exp_goals": 1.62,
+   "p_top_scorer": 0.0164,
+   "photo": "https://media.api-sports.io/football/players/142959.png"
+  },
+  {
+   "player": "J. \u00c1lvarez",
+   "team": "Argentina",
+   "exp_goals": 1.68,
+   "p_top_scorer": 0.0163,
+   "photo": "https://media.api-sports.io/football/players/6009.png"
+  },
+  {
+   "player": "M. Amoura",
+   "team": "Algeria",
+   "exp_goals": 1.49,
+   "p_top_scorer": 0.0154,
+   "photo": "https://media.api-sports.io/football/players/200139.png"
+  },
+  {
+   "player": "Son Heung-Min",
+   "team": "South Korea",
+   "exp_goals": 1.53,
+   "p_top_scorer": 0.0142,
+   "photo": "https://media.api-sports.io/football/players/186.png"
+  },
+  {
+   "player": "D. N\u00fa\u00f1ez",
+   "team": "Uruguay",
+   "exp_goals": 1.53,
+   "p_top_scorer": 0.012,
+   "photo": "https://media.api-sports.io/football/players/51617.png"
+  },
+  {
+   "player": "F. Wirtz",
+   "team": "Germany",
+   "exp_goals": 1.52,
+   "p_top_scorer": 0.0117,
+   "photo": "https://media.api-sports.io/football/players/203224.png"
+  },
+  {
+   "player": "Vin\u00edcius J\u00fanior",
+   "team": "Brazil",
+   "exp_goals": 1.45,
+   "p_top_scorer": 0.0109,
+   "photo": "https://media.api-sports.io/football/players/762.png"
+  },
+  {
+   "player": "Brahim D\u00edaz",
+   "team": "Morocco",
+   "exp_goals": 1.48,
+   "p_top_scorer": 0.0103,
+   "photo": "https://media.api-sports.io/football/players/744.png"
+  },
+  {
+   "player": "Z. Amdouni",
+   "team": "Switzerland",
+   "exp_goals": 1.57,
+   "p_top_scorer": 0.0095,
+   "photo": "https://media.api-sports.io/football/players/123469.png"
+  },
+  {
+   "player": "Ferran Torres",
+   "team": "Spain",
+   "exp_goals": 1.4,
+   "p_top_scorer": 0.0089,
+   "photo": "https://media.api-sports.io/football/players/931.png"
+  },
+  {
+   "player": "J. David",
+   "team": "Canada",
+   "exp_goals": 1.44,
+   "p_top_scorer": 0.0086,
+   "photo": "https://media.api-sports.io/football/players/8489.png"
+  },
+  {
+   "player": "B. Embolo",
+   "team": "Switzerland",
+   "exp_goals": 1.35,
+   "p_top_scorer": 0.0081,
+   "photo": "https://media.api-sports.io/football/players/421.png"
+  },
+  {
+   "player": "M. Mohebi",
+   "team": "Iran",
+   "exp_goals": 1.33,
+   "p_top_scorer": 0.0079,
+   "photo": "https://media.api-sports.io/football/players/134217.png"
+  },
+  {
+   "player": "Bruno Fernandes",
+   "team": "Portugal",
+   "exp_goals": 1.41,
+   "p_top_scorer": 0.0075,
+   "photo": "https://media.api-sports.io/football/players/1485.png"
+  },
+  {
+   "player": "T. Yengi",
+   "team": "Australia",
+   "exp_goals": 1.19,
+   "p_top_scorer": 0.0069,
+   "photo": "https://media.api-sports.io/football/players/296645.png"
+  },
+  {
+   "player": "M. Arnautovic",
+   "team": "Austria",
+   "exp_goals": 1.14,
+   "p_top_scorer": 0.0067,
+   "photo": "https://media.api-sports.io/football/players/18830.png"
+  },
+  {
+   "player": "S. McTominay",
+   "team": "Scotland",
+   "exp_goals": 1.23,
+   "p_top_scorer": 0.0064,
+   "photo": "https://media.api-sports.io/football/players/903.png"
+  },
+  {
+   "player": "M. Depay",
+   "team": "Netherlands",
+   "exp_goals": 1.26,
+   "p_top_scorer": 0.0062,
+   "photo": "https://media.api-sports.io/football/players/667.png"
+  },
+  {
+   "player": "J. Enciso",
+   "team": "Paraguay",
+   "exp_goals": 1.15,
+   "p_top_scorer": 0.0062,
+   "photo": "https://media.api-sports.io/football/players/70747.png"
+  },
+  {
+   "player": "R. Jim\u00e9nez",
+   "team": "Mexico",
+   "exp_goals": 1.28,
+   "p_top_scorer": 0.006,
+   "photo": "https://media.api-sports.io/football/players/2887.png"
+  },
+  {
+   "player": "I. D\u00edaz",
+   "team": "Panama",
+   "exp_goals": 1.18,
+   "p_top_scorer": 0.0059,
+   "photo": "https://media.api-sports.io/football/players/96615.png"
+  },
+  {
+   "player": "J. Musiala",
+   "team": "Germany",
+   "exp_goals": 1.27,
+   "p_top_scorer": 0.0054,
+   "photo": "https://media.api-sports.io/football/players/181812.png"
+  },
+  {
+   "player": "Lamine Yamal",
+   "team": "Spain",
+   "exp_goals": 1.25,
+   "p_top_scorer": 0.0054,
+   "photo": "https://media.api-sports.io/football/players/386828.png"
+  },
+  {
+   "player": "Ali Olwan",
+   "team": "Jordan",
+   "exp_goals": 1.19,
+   "p_top_scorer": 0.0052,
+   "photo": "https://media.api-sports.io/football/players/164026.png"
+  },
+  {
+   "player": "A. Sanabria",
+   "team": "Paraguay",
+   "exp_goals": 1.14,
+   "p_top_scorer": 0.0044,
+   "photo": "https://media.api-sports.io/football/players/2522.png"
+  },
+  {
+   "player": "Aymen Hussein",
+   "team": "Iraq",
+   "exp_goals": 1.06,
+   "p_top_scorer": 0.0044,
+   "photo": "https://media.api-sports.io/football/players/49451.png"
+  },
+  {
+   "player": "K. De Bruyne",
+   "team": "Belgium",
+   "exp_goals": 1.09,
+   "p_top_scorer": 0.0041,
+   "photo": "https://media.api-sports.io/football/players/629.png"
+  },
+  {
+   "player": "I. Saibari",
+   "team": "Morocco",
+   "exp_goals": 1.06,
+   "p_top_scorer": 0.0039,
+   "photo": "https://media.api-sports.io/football/players/161897.png"
+  },
+  {
+   "player": "S. Man\u00e9",
+   "team": "Senegal",
+   "exp_goals": 1.03,
+   "p_top_scorer": 0.0037,
+   "photo": "https://media.api-sports.io/football/players/304.png"
+  },
+  {
+   "player": "B. Saka",
+   "team": "England",
+   "exp_goals": 1.08,
+   "p_top_scorer": 0.0034,
+   "photo": "https://media.api-sports.io/football/players/1460.png"
+  },
+  {
+   "player": "C. Montes",
+   "team": "Mexico",
+   "exp_goals": 1.14,
+   "p_top_scorer": 0.0033,
+   "photo": "https://media.api-sports.io/football/players/2873.png"
+  }
+ ]
+}

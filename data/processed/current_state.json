@@ -1,0 +1,3026 @@
+{
+ "Scotland": {
+  "elo": 1844.2946230042587,
+  "form5_pts": 1.8,
+  "form10_pts": 1.9,
+  "gf5": 2.4,
+  "ga5": 1.0,
+  "exp": 851,
+  "last_match": "2026-06-06"
+ },
+ "England": {
+  "elo": 2086.3630304743738,
+  "form5_pts": 2.0,
+  "form10_pts": 2.2,
+  "gf5": 1.2,
+  "ga5": 0.4,
+  "exp": 1089,
+  "last_match": "2026-06-06"
+ },
+ "Wales": {
+  "elo": 1743.1290047297668,
+  "form5_pts": 1.2,
+  "form10_pts": 1.2,
+  "gf5": 2.2,
+  "ga5": 1.2,
+  "exp": 726,
+  "last_match": "2026-06-06"
+ },
+ "Northern Ireland": {
+  "elo": 1662.3641401446391,
+  "form5_pts": 1.4,
+  "form10_pts": 1.3,
+  "gf5": 0.8,
+  "ga5": 1.2,
+  "exp": 707,
+  "last_match": "2026-06-08"
+ },
+ "United States": {
+  "elo": 1827.0402845361834,
+  "form5_pts": 1.2,
+  "form10_pts": 1.6,
+  "gf5": 2.2,
+  "ga5": 2.4,
+  "exp": 790,
+  "last_match": "2026-06-06"
+ },
+ "Canada": {
+  "elo": 1898.8548436259273,
+  "form5_pts": 1.8,
+  "form10_pts": 1.7,
+  "gf5": 1.4,
+  "ga5": 0.6,
+  "exp": 469,
+  "last_match": "2026-06-05"
+ },
+ "Uruguay": {
+  "elo": 1975.6239292877008,
+  "form5_pts": 1.2,
+  "form10_pts": 1.6,
+  "gf5": 0.8,
+  "ga5": 1.4,
+  "exp": 970,
+  "last_match": "2026-03-31"
+ },
+ "Argentina": {
+  "elo": 2188.834424400364,
+  "form5_pts": 3.0,
+  "form10_pts": 2.5,
+  "gf5": 3.4,
+  "ga5": 0.2,
+  "exp": 1068,
+  "last_match": "2026-06-06"
+ },
+ "Austria": {
+  "elo": 1890.0706827008403,
+  "form5_pts": 2.6,
+  "form10_pts": 2.5,
+  "gf5": 2.0,
+  "ga5": 0.4,
+  "exp": 860,
+  "last_match": "2026-06-01"
+ },
+ "Hungary": {
+  "elo": 1764.2745195169314,
+  "form5_pts": 2.0,
+  "form10_pts": 1.8,
+  "gf5": 1.2,
+  "ga5": 0.8,
+  "exp": 1005,
+  "last_match": "2026-06-05"
+ },
+ "Czechoslovakia": {
+  "elo": 1804.7315816651658,
+  "form5_pts": 2.2,
+  "form10_pts": 1.7,
+  "gf5": 2.6,
+  "ga5": 0.8,
+  "exp": 520,
+  "last_match": "1993-11-17"
+ },
+ "Belgium": {
+  "elo": 1956.8356906027218,
+  "form5_pts": 2.6,
+  "form10_pts": 2.4,
+  "gf5": 4.0,
+  "ga5": 0.6,
+  "exp": 853,
+  "last_match": "2026-06-06"
+ },
+ "France": {
+  "elo": 2125.1355887098075,
+  "form5_pts": 2.4,
+  "form10_pts": 2.5,
+  "gf5": 2.4,
+  "ga5": 1.2,
+  "exp": 935,
+  "last_match": "2026-06-08"
+ },
+ "Switzerland": {
+  "elo": 1956.129176355602,
+  "form5_pts": 1.2,
+  "form10_pts": 1.9,
+  "gf5": 1.8,
+  "ga5": 1.4,
+  "exp": 884,
+  "last_match": "2026-06-06"
+ },
+ "Guernsey": {
+  "elo": 1745.6344677389013,
+  "form5_pts": 1.8,
+  "form10_pts": 1.8,
+  "gf5": 1.4,
+  "ga5": 0.8,
+  "exp": 240,
+  "last_match": "2023-07-13"
+ },
+ "Alderney": {
+  "elo": 1076.966876758488,
+  "form5_pts": 0.6,
+  "form10_pts": 0.6,
+  "gf5": 1.2,
+  "ga5": 3.8,
+  "exp": 135,
+  "last_match": "2022-04-23"
+ },
+ "Jersey": {
+  "elo": 1805.315834835018,
+  "form5_pts": 2.0,
+  "form10_pts": 2.5,
+  "gf5": 2.8,
+  "ga5": 1.8,
+  "exp": 235,
+  "last_match": "2025-07-18"
+ },
+ "Netherlands": {
+  "elo": 2010.8281240665508,
+  "form5_pts": 2.0,
+  "form10_pts": 2.1,
+  "gf5": 1.8,
+  "ga5": 0.8,
+  "exp": 879,
+  "last_match": "2026-06-08"
+ },
+ "Guyana": {
+  "elo": 1490.000236587059,
+  "form5_pts": 3.0,
+  "form10_pts": 2.4,
+  "gf5": 2.8,
+  "ga5": 0.6,
+  "exp": 313,
+  "last_match": "2026-03-30"
+ },
+ "Trinidad and Tobago": {
+  "elo": 1540.2620810302167,
+  "form5_pts": 0.4,
+  "form10_pts": 0.8,
+  "gf5": 1.0,
+  "ga5": 3.2,
+  "exp": 752,
+  "last_match": "2026-05-30"
+ },
+ "South Africa": {
+  "elo": 1662.9716903041221,
+  "form5_pts": 1.0,
+  "form10_pts": 1.7,
+  "gf5": 0.8,
+  "ga5": 1.0,
+  "exp": 480,
+  "last_match": "2026-06-06"
+ },
+ "Germany": {
+  "elo": 2004.7128061873989,
+  "form5_pts": 3.0,
+  "form10_pts": 2.7,
+  "gf5": 3.6,
+  "ga5": 1.0,
+  "exp": 1031,
+  "last_match": "2026-06-06"
+ },
+ "Sweden": {
+  "elo": 1770.624605607568,
+  "form5_pts": 1.6,
+  "form10_pts": 0.9,
+  "gf5": 2.0,
+  "ga5": 1.8,
+  "exp": 1101,
+  "last_match": "2026-06-04"
+ },
+ "Norway": {
+  "elo": 1971.6747453342405,
+  "form5_pts": 1.6,
+  "form10_pts": 2.1,
+  "gf5": 1.8,
+  "ga5": 1.0,
+  "exp": 872,
+  "last_match": "2026-06-07"
+ },
+ "Denmark": {
+  "elo": 1928.6182423200764,
+  "form5_pts": 1.6,
+  "form10_pts": 1.9,
+  "gf5": 2.0,
+  "ga5": 1.4,
+  "exp": 874,
+  "last_match": "2026-06-07"
+ },
+ "Italy": {
+  "elo": 1928.7095014689098,
+  "form5_pts": 2.0,
+  "form10_pts": 2.5,
+  "gf5": 1.2,
+  "ga5": 1.0,
+  "exp": 893,
+  "last_match": "2026-06-07"
+ },
+ "Chile": {
+  "elo": 1795.0867514116244,
+  "form5_pts": 1.8,
+  "form10_pts": 1.3,
+  "gf5": 2.0,
+  "ga5": 1.8,
+  "exp": 834,
+  "last_match": "2026-06-06"
+ },
+ "Russia": {
+  "elo": 1837.3269864994174,
+  "form5_pts": 1.4,
+  "form10_pts": 1.8,
+  "gf5": 1.2,
+  "ga5": 0.8,
+  "exp": 748,
+  "last_match": "2026-06-05"
+ },
+ "Finland": {
+  "elo": 1599.6744293432214,
+  "form5_pts": 1.4,
+  "form10_pts": 1.0,
+  "gf5": 1.6,
+  "ga5": 1.4,
+  "exp": 818,
+  "last_match": "2026-06-05"
+ },
+ "Luxembourg": {
+  "elo": 1459.700449671159,
+  "form5_pts": 0.6,
+  "form10_pts": 0.4,
+  "gf5": 0.2,
+  "ga5": 1.2,
+  "exp": 467,
+  "last_match": "2026-06-06"
+ },
+ "Catalonia": {
+  "elo": 1655.1962945468576,
+  "form5_pts": 1.6,
+  "form10_pts": 1.9,
+  "gf5": 2.0,
+  "ga5": 1.4,
+  "exp": 48,
+  "last_match": "2019-03-25"
+ },
+ "Philippines": {
+  "elo": 1331.0407194377453,
+  "form5_pts": 2.6,
+  "form10_pts": 2.3,
+  "gf5": 3.2,
+  "ga5": 1.0,
+  "exp": 341,
+  "last_match": "2026-06-03"
+ },
+ "China": {
+  "elo": 1556.3191586534765,
+  "form5_pts": 2.0,
+  "form10_pts": 1.3,
+  "gf5": 1.4,
+  "ga5": 1.0,
+  "exp": 701,
+  "last_match": "2026-06-05"
+ },
+ "Brazil": {
+  "elo": 2069.120792810543,
+  "form5_pts": 2.0,
+  "form10_pts": 1.9,
+  "gf5": 2.6,
+  "ga5": 1.4,
+  "exp": 1059,
+  "last_match": "2026-06-06"
+ },
+ "Basque Country": {
+  "elo": 1799.2791176745984,
+  "form5_pts": 2.2,
+  "form10_pts": 2.2,
+  "gf5": 2.0,
+  "ga5": 0.8,
+  "exp": 64,
+  "last_match": "2025-11-15"
+ },
+ "Japan": {
+  "elo": 1993.6310693682553,
+  "form5_pts": 3.0,
+  "form10_pts": 2.3,
+  "gf5": 1.6,
+  "ga5": 0.0,
+  "exp": 790,
+  "last_match": "2026-05-31"
+ },
+ "Paraguay": {
+  "elo": 1918.7708040269804,
+  "form5_pts": 1.8,
+  "form10_pts": 1.4,
+  "gf5": 1.8,
+  "ga5": 1.0,
+  "exp": 783,
+  "last_match": "2026-06-05"
+ },
+ "Romania": {
+  "elo": 1700.5932263512416,
+  "form5_pts": 1.4,
+  "form10_pts": 1.4,
+  "gf5": 2.0,
+  "ga5": 1.2,
+  "exp": 766,
+  "last_match": "2026-06-06"
+ },
+ "Greece": {
+  "elo": 1803.0694369151317,
+  "form5_pts": 0.6,
+  "form10_pts": 0.9,
+  "gf5": 0.4,
+  "ga5": 0.8,
+  "exp": 633,
+  "last_match": "2026-06-07"
+ },
+ "Yugoslavia": {
+  "elo": 1873.0315764078446,
+  "form5_pts": 1.2,
+  "form10_pts": 1.4,
+  "gf5": 1.6,
+  "ga5": 1.8,
+  "exp": 483,
+  "last_match": "1992-03-25"
+ },
+ "Spain": {
+  "elo": 2219.009349558133,
+  "form5_pts": 1.8,
+  "form10_pts": 2.4,
+  "gf5": 1.8,
+  "ga5": 0.8,
+  "exp": 783,
+  "last_match": "2026-06-08"
+ },
+ "Egypt": {
+  "elo": 1810.282083259903,
+  "form5_pts": 1.6,
+  "form10_pts": 1.8,
+  "gf5": 1.2,
+  "ga5": 0.4,
+  "exp": 756,
+  "last_match": "2026-06-06"
+ },
+ "Estonia": {
+  "elo": 1415.9954785876864,
+  "form5_pts": 1.4,
+  "form10_pts": 0.9,
+  "gf5": 1.4,
+  "ga5": 1.8,
+  "exp": 549,
+  "last_match": "2026-06-06"
+ },
+ "Suriname": {
+  "elo": 1590.4394525034318,
+  "form5_pts": 1.0,
+  "form10_pts": 1.0,
+  "gf5": 1.6,
+  "ga5": 1.4,
+  "exp": 399,
+  "last_match": "2026-03-26"
+ },
+ "Provence": {
+  "elo": 1460.1762091166893,
+  "form5_pts": 1.2,
+  "form10_pts": 1.2,
+  "gf5": 6.2,
+  "ga5": 2.4,
+  "exp": 23,
+  "last_match": "2013-06-28"
+ },
+ "Costa Rica": {
+  "elo": 1749.4954194247948,
+  "form5_pts": 0.4,
+  "form10_pts": 0.9,
+  "gf5": 0.6,
+  "ga5": 2.2,
+  "exp": 723,
+  "last_match": "2026-06-01"
+ },
+ "El Salvador": {
+  "elo": 1493.5976703267734,
+  "form5_pts": 1.0,
+  "form10_pts": 0.8,
+  "gf5": 0.6,
+  "ga5": 1.2,
+  "exp": 614,
+  "last_match": "2026-06-06"
+ },
+ "Guatemala": {
+  "elo": 1647.286770740701,
+  "form5_pts": 0.6,
+  "form10_pts": 0.8,
+  "gf5": 1.2,
+  "ga5": 3.8,
+  "exp": 554,
+  "last_match": "2026-06-07"
+ },
+ "Poland": {
+  "elo": 1771.2480419590288,
+  "form5_pts": 1.4,
+  "form10_pts": 1.8,
+  "gf5": 1.8,
+  "ga5": 2.0,
+  "exp": 892,
+  "last_match": "2026-06-03"
+ },
+ "Portugal": {
+  "elo": 2042.6829369929037,
+  "form5_pts": 2.0,
+  "form10_pts": 2.1,
+  "gf5": 2.6,
+  "ga5": 0.8,
+  "exp": 694,
+  "last_match": "2026-06-06"
+ },
+ "Brittany": {
+  "elo": 1504.2604800875808,
+  "form5_pts": 1.8,
+  "form10_pts": 1.5,
+  "gf5": 1.2,
+  "ga5": 1.0,
+  "exp": 12,
+  "last_match": "2013-05-28"
+ },
+ "New Zealand": {
+  "elo": 1731.859570595112,
+  "form5_pts": 0.6,
+  "form10_pts": 0.4,
+  "gf5": 0.8,
+  "ga5": 2.0,
+  "exp": 416,
+  "last_match": "2026-06-06"
+ },
+ "Australia": {
+  "elo": 1902.0647284796398,
+  "form5_pts": 1.4,
+  "form10_pts": 1.6,
+  "gf5": 1.4,
+  "ga5": 1.2,
+  "exp": 581,
+  "last_match": "2026-06-06"
+ },
+ "Latvia": {
+  "elo": 1347.469539450184,
+  "form5_pts": 0.6,
+  "form10_pts": 0.5,
+  "gf5": 0.8,
+  "ga5": 2.0,
+  "exp": 460,
+  "last_match": "2026-06-06"
+ },
+ "Galicia": {
+  "elo": 1527.6995145727285,
+  "form5_pts": 1.4,
+  "form10_pts": 1.2,
+  "gf5": 1.4,
+  "ga5": 2.6,
+  "exp": 12,
+  "last_match": "2024-05-21"
+ },
+ "Central Spain": {
+  "elo": 1495.317158400716,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "1923-11-25"
+ },
+ "Mexico": {
+  "elo": 1980.3355611032819,
+  "form5_pts": 2.2,
+  "form10_pts": 2.1,
+  "gf5": 1.8,
+  "ga5": 0.4,
+  "exp": 1003,
+  "last_match": "2026-06-04"
+ },
+ "Andalusia": {
+  "elo": 1592.5706553027044,
+  "form5_pts": 2.6,
+  "form10_pts": 2.6,
+  "gf5": 2.2,
+  "ga5": 0.6,
+  "exp": 13,
+  "last_match": "2013-06-07"
+ },
+ "Asturias": {
+  "elo": 1520.5297736017358,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 1,
+  "last_match": "1923-02-25"
+ },
+ "Lithuania": {
+  "elo": 1342.2848705144786,
+  "form5_pts": 1.0,
+  "form10_pts": 0.6,
+  "gf5": 0.6,
+  "ga5": 1.4,
+  "exp": 432,
+  "last_match": "2026-06-06"
+ },
+ "Turkey": {
+  "elo": 1969.4734732190557,
+  "form5_pts": 2.6,
+  "form10_pts": 2.5,
+  "gf5": 2.0,
+  "ga5": 0.6,
+  "exp": 642,
+  "last_match": "2026-06-06"
+ },
+ "Aruba": {
+  "elo": 1205.7998412182696,
+  "form5_pts": 2.0,
+  "form10_pts": 1.4,
+  "gf5": 2.2,
+  "ga5": 1.2,
+  "exp": 152,
+  "last_match": "2026-06-06"
+ },
+ "Cura\u00e7ao": {
+  "elo": 1605.884748409916,
+  "form5_pts": 0.8,
+  "form10_pts": 1.5,
+  "gf5": 1.2,
+  "ga5": 2.2,
+  "exp": 385,
+  "last_match": "2026-06-06"
+ },
+ "Bulgaria": {
+  "elo": 1535.4468522327177,
+  "form5_pts": 2.0,
+  "form10_pts": 1.0,
+  "gf5": 3.0,
+  "ga5": 1.2,
+  "exp": 736,
+  "last_match": "2026-06-05"
+ },
+ "Republic of Ireland": {
+  "elo": 1760.879316006692,
+  "form5_pts": 1.8,
+  "form10_pts": 1.8,
+  "gf5": 1.8,
+  "ga5": 0.6,
+  "exp": 633,
+  "last_match": "2026-06-05"
+ },
+ "Haiti": {
+  "elo": 1707.3649350868232,
+  "form5_pts": 1.4,
+  "form10_pts": 1.5,
+  "gf5": 1.6,
+  "ga5": 0.8,
+  "exp": 510,
+  "last_match": "2026-06-05"
+ },
+ "Jamaica": {
+  "elo": 1658.0327064259723,
+  "form5_pts": 1.2,
+  "form10_pts": 1.4,
+  "gf5": 0.6,
+  "ga5": 1.0,
+  "exp": 663,
+  "last_match": "2026-06-06"
+ },
+ "Kenya": {
+  "elo": 1471.097257723262,
+  "form5_pts": 1.0,
+  "form10_pts": 1.5,
+  "gf5": 1.0,
+  "ga5": 2.6,
+  "exp": 706,
+  "last_match": "2026-06-04"
+ },
+ "Uganda": {
+  "elo": 1512.7379018620334,
+  "form5_pts": 0.8,
+  "form10_pts": 1.4,
+  "gf5": 1.0,
+  "ga5": 2.4,
+  "exp": 685,
+  "last_match": "2025-12-30"
+ },
+ "Bolivia": {
+  "elo": 1728.813057580038,
+  "form5_pts": 1.2,
+  "form10_pts": 1.0,
+  "gf5": 1.2,
+  "ga5": 1.6,
+  "exp": 533,
+  "last_match": "2026-06-06"
+ },
+ "Peru": {
+  "elo": 1772.1931437482176,
+  "form5_pts": 0.8,
+  "form10_pts": 0.6,
+  "gf5": 1.2,
+  "ga5": 2.0,
+  "exp": 714,
+  "last_match": "2026-06-08"
+ },
+ "Honduras": {
+  "elo": 1710.90839907742,
+  "form5_pts": 1.0,
+  "form10_pts": 1.1,
+  "gf5": 1.0,
+  "ga5": 1.2,
+  "exp": 620,
+  "last_match": "2026-06-06"
+ },
+ "Belarus": {
+  "elo": 1585.8462610914032,
+  "form5_pts": 2.2,
+  "form10_pts": 1.1,
+  "gf5": 1.8,
+  "ga5": 0.8,
+  "exp": 314,
+  "last_match": "2026-06-05"
+ },
+ "Ukraine": {
+  "elo": 1841.8471952915422,
+  "form5_pts": 1.8,
+  "form10_pts": 1.6,
+  "gf5": 1.4,
+  "ga5": 1.0,
+  "exp": 338,
+  "last_match": "2026-06-07"
+ },
+ "Barbados": {
+  "elo": 1120.449154204214,
+  "form5_pts": 0.6,
+  "form10_pts": 0.6,
+  "gf5": 1.4,
+  "ga5": 2.6,
+  "exp": 302,
+  "last_match": "2026-03-29"
+ },
+ "Nicaragua": {
+  "elo": 1503.2681802488057,
+  "form5_pts": 0.8,
+  "form10_pts": 0.5,
+  "gf5": 0.6,
+  "ga5": 1.8,
+  "exp": 222,
+  "last_match": "2026-06-05"
+ },
+ "Cuba": {
+  "elo": 1412.514230877701,
+  "form5_pts": 1.6,
+  "form10_pts": 1.1,
+  "gf5": 1.6,
+  "ga5": 1.0,
+  "exp": 397,
+  "last_match": "2026-03-29"
+ },
+ "Martinique": {
+  "elo": 1477.8656695157076,
+  "form5_pts": 0.4,
+  "form10_pts": 0.7,
+  "gf5": 0.4,
+  "ga5": 1.2,
+  "exp": 331,
+  "last_match": "2026-03-29"
+ },
+ "Dominica": {
+  "elo": 1162.023973898483,
+  "form5_pts": 0.2,
+  "form10_pts": 0.7,
+  "gf5": 0.6,
+  "ga5": 2.4,
+  "exp": 215,
+  "last_match": "2026-03-30"
+ },
+ "Silesia": {
+  "elo": 1506.437488584482,
+  "form5_pts": 1.6,
+  "form10_pts": 1.375,
+  "gf5": 3.6,
+  "ga5": 2.0,
+  "exp": 8,
+  "last_match": "2006-12-09"
+ },
+ "Guadeloupe": {
+  "elo": 1517.7133696821224,
+  "form5_pts": 1.2,
+  "form10_pts": 1.6,
+  "gf5": 1.4,
+  "ga5": 2.0,
+  "exp": 271,
+  "last_match": "2025-06-24"
+ },
+ "Israel": {
+  "elo": 1700.8340847754423,
+  "form5_pts": 1.6,
+  "form10_pts": 1.7,
+  "gf5": 1.4,
+  "ga5": 1.2,
+  "exp": 498,
+  "last_match": "2026-06-03"
+ },
+ "Indonesia": {
+  "elo": 1496.5110289998695,
+  "form5_pts": 1.2,
+  "form10_pts": 1.6,
+  "gf5": 1.8,
+  "ga5": 1.0,
+  "exp": 727,
+  "last_match": "2026-06-05"
+ },
+ "French Guiana": {
+  "elo": 1419.734090433405,
+  "form5_pts": 0.4,
+  "form10_pts": 1.1,
+  "gf5": 1.4,
+  "ga5": 2.0,
+  "exp": 179,
+  "last_match": "2024-11-19"
+ },
+ "Saint Lucia": {
+  "elo": 1214.0826173684802,
+  "form5_pts": 0.6,
+  "form10_pts": 0.9,
+  "gf5": 0.8,
+  "ga5": 3.4,
+  "exp": 230,
+  "last_match": "2026-03-27"
+ },
+ "Colombia": {
+  "elo": 2064.3345300240635,
+  "form5_pts": 1.8,
+  "form10_pts": 2.2,
+  "gf5": 2.0,
+  "ga5": 1.2,
+  "exp": 638,
+  "last_match": "2026-06-07"
+ },
+ "Panama": {
+  "elo": 1854.2216724228854,
+  "form5_pts": 1.6,
+  "form10_pts": 1.6,
+  "gf5": 2.0,
+  "ga5": 2.2,
+  "exp": 539,
+  "last_match": "2026-06-06"
+ },
+ "Venezuela": {
+  "elo": 1811.6064203504593,
+  "form5_pts": 1.4,
+  "form10_pts": 1.0,
+  "gf5": 1.2,
+  "ga5": 1.0,
+  "exp": 459,
+  "last_match": "2026-06-06"
+ },
+ "Ecuador": {
+  "elo": 2028.1950235383938,
+  "form5_pts": 2.2,
+  "form10_pts": 1.8,
+  "gf5": 1.8,
+  "ga5": 0.6,
+  "exp": 591,
+  "last_match": "2026-06-07"
+ },
+ "Saint Kitts and Nevis": {
+  "elo": 1261.2783369591782,
+  "form5_pts": 1.4,
+  "form10_pts": 1.3,
+  "gf5": 1.6,
+  "ga5": 2.6,
+  "exp": 226,
+  "last_match": "2026-03-30"
+ },
+ "Grenada": {
+  "elo": 1285.4086605652083,
+  "form5_pts": 0.6,
+  "form10_pts": 1.5,
+  "gf5": 0.4,
+  "ga5": 2.6,
+  "exp": 260,
+  "last_match": "2026-05-16"
+ },
+ "India": {
+  "elo": 1229.949873032414,
+  "form5_pts": 0.0,
+  "form10_pts": 0.5,
+  "gf5": 0.4,
+  "ga5": 1.8,
+  "exp": 533,
+  "last_match": "2026-06-05"
+ },
+ "Slovakia": {
+  "elo": 1724.9740734837233,
+  "form5_pts": 1.4,
+  "form10_pts": 1.9,
+  "gf5": 1.8,
+  "ga5": 2.6,
+  "exp": 367,
+  "last_match": "2026-06-05"
+ },
+ "Manchukuo": {
+  "elo": 1430.377005099886,
+  "form5_pts": 0.0,
+  "form10_pts": 0.0,
+  "gf5": 0.0,
+  "ga5": 5.333333333333333,
+  "exp": 3,
+  "last_match": "1942-08-09"
+ },
+ "Croatia": {
+  "elo": 1969.4700651684573,
+  "form5_pts": 1.8,
+  "form10_pts": 2.2,
+  "gf5": 1.6,
+  "ga5": 1.8,
+  "exp": 396,
+  "last_match": "2026-06-07"
+ },
+ "Lebanon": {
+  "elo": 1441.6657785603406,
+  "form5_pts": 2.0,
+  "form10_pts": 1.8,
+  "gf5": 2.0,
+  "ga5": 0.4,
+  "exp": 333,
+  "last_match": "2025-11-26"
+ },
+ "Puerto Rico": {
+  "elo": 1352.0421759986125,
+  "form5_pts": 1.8,
+  "form10_pts": 1.1,
+  "gf5": 1.6,
+  "ga5": 2.0,
+  "exp": 163,
+  "last_match": "2026-06-05"
+ },
+ "Afghanistan": {
+  "elo": 1196.704662413724,
+  "form5_pts": 1.0,
+  "form10_pts": 0.5,
+  "gf5": 0.4,
+  "ga5": 0.8,
+  "exp": 146,
+  "last_match": "2026-06-07"
+ },
+ "Iran": {
+  "elo": 1897.1105140398556,
+  "form5_pts": 2.0,
+  "form10_pts": 1.7,
+  "gf5": 2.2,
+  "ga5": 0.6,
+  "exp": 612,
+  "last_match": "2026-06-04"
+ },
+ "Mongolia": {
+  "elo": 981.4282006941545,
+  "form5_pts": 0.6,
+  "form10_pts": 0.6,
+  "gf5": 0.4,
+  "ga5": 2.6,
+  "exp": 103,
+  "last_match": "2026-06-05"
+ },
+ "Tanzania": {
+  "elo": 1417.0740149111639,
+  "form5_pts": 1.0,
+  "form10_pts": 0.5,
+  "gf5": 1.6,
+  "ga5": 0.8,
+  "exp": 599,
+  "last_match": "2026-03-29"
+ },
+ "Zimbabwe": {
+  "elo": 1475.3519172689132,
+  "form5_pts": 1.4,
+  "form10_pts": 1.1,
+  "gf5": 1.4,
+  "ga5": 1.2,
+  "exp": 496,
+  "last_match": "2026-05-30"
+ },
+ "Zambia": {
+  "elo": 1550.1040408291506,
+  "form5_pts": 0.4,
+  "form10_pts": 0.5,
+  "gf5": 0.6,
+  "ga5": 2.4,
+  "exp": 793,
+  "last_match": "2026-03-31"
+ },
+ "Iceland": {
+  "elo": 1630.8362538220356,
+  "form5_pts": 0.4,
+  "form10_pts": 0.9,
+  "gf5": 0.6,
+  "ga5": 2.0,
+  "exp": 521,
+  "last_match": "2026-05-31"
+ },
+ "Albania": {
+  "elo": 1673.680665594884,
+  "form5_pts": 0.0,
+  "form10_pts": 1.5,
+  "gf5": 0.2,
+  "ga5": 1.4,
+  "exp": 398,
+  "last_match": "2026-06-06"
+ },
+ "Montenegro": {
+  "elo": 1517.754685661875,
+  "form5_pts": 1.4,
+  "form10_pts": 1.3,
+  "gf5": 1.8,
+  "ga5": 1.6,
+  "exp": 170,
+  "last_match": "2026-06-05"
+ },
+ "Madagascar": {
+  "elo": 1509.9601398568286,
+  "form5_pts": 1.4,
+  "form10_pts": 1.6,
+  "gf5": 1.8,
+  "ga5": 2.2,
+  "exp": 320,
+  "last_match": "2026-06-02"
+ },
+ "Mauritius": {
+  "elo": 1207.6395968316851,
+  "form5_pts": 0.4,
+  "form10_pts": 0.6,
+  "gf5": 0.8,
+  "ga5": 2.0,
+  "exp": 325,
+  "last_match": "2025-10-13"
+ },
+ "R\u00e9union": {
+  "elo": 1581.2225580921345,
+  "form5_pts": 1.2,
+  "form10_pts": 1.8,
+  "gf5": 0.8,
+  "ga5": 0.8,
+  "exp": 124,
+  "last_match": "2023-09-02"
+ },
+ "Zanzibar": {
+  "elo": 1534.0659354136217,
+  "form5_pts": 2.0,
+  "form10_pts": 2.0,
+  "gf5": 1.2,
+  "ga5": 0.8,
+  "exp": 209,
+  "last_match": "2025-01-13"
+ },
+ "Djibouti": {
+  "elo": 1074.6754648394635,
+  "form5_pts": 0.0,
+  "form10_pts": 0.2,
+  "gf5": 0.2,
+  "ga5": 2.8,
+  "exp": 111,
+  "last_match": "2025-11-26"
+ },
+ "Ethiopia": {
+  "elo": 1393.4792780088878,
+  "form5_pts": 1.2,
+  "form10_pts": 1.2,
+  "gf5": 0.6,
+  "ga5": 1.4,
+  "exp": 408,
+  "last_match": "2026-06-06"
+ },
+ "DR Congo": {
+  "elo": 1772.603968618917,
+  "form5_pts": 2.0,
+  "form10_pts": 2.1,
+  "gf5": 1.2,
+  "ga5": 0.2,
+  "exp": 523,
+  "last_match": "2026-06-03"
+ },
+ "South Korea": {
+  "elo": 1881.164745236258,
+  "form5_pts": 1.8,
+  "form10_pts": 1.9,
+  "gf5": 1.4,
+  "ga5": 1.0,
+  "exp": 1007,
+  "last_match": "2026-06-03"
+ },
+ "Vietnam": {
+  "elo": 1468.661125874698,
+  "form5_pts": 2.4,
+  "form10_pts": 2.7,
+  "gf5": 1.8,
+  "ga5": 1.0,
+  "exp": 297,
+  "last_match": "2026-03-26"
+ },
+ "Macau": {
+  "elo": 839.885694114469,
+  "form5_pts": 0.0,
+  "form10_pts": 0.1,
+  "gf5": 0.4,
+  "ga5": 3.0,
+  "exp": 148,
+  "last_match": "2026-03-29"
+ },
+ "Dominican Republic": {
+  "elo": 1474.162737300839,
+  "form5_pts": 1.2,
+  "form10_pts": 0.7,
+  "gf5": 1.4,
+  "ga5": 1.4,
+  "exp": 159,
+  "last_match": "2026-06-03"
+ },
+ "Cyprus": {
+  "elo": 1371.0101741910487,
+  "form5_pts": 1.4,
+  "form10_pts": 1.2,
+  "gf5": 1.6,
+  "ga5": 1.6,
+  "exp": 426,
+  "last_match": "2026-06-07"
+ },
+ "Sierra Leone": {
+  "elo": 1483.671113694675,
+  "form5_pts": 2.0,
+  "form10_pts": 1.5,
+  "gf5": 1.2,
+  "ga5": 0.6,
+  "exp": 300,
+  "last_match": "2026-06-06"
+ },
+ "Nigeria": {
+  "elo": 1885.928547591266,
+  "form5_pts": 2.2,
+  "form10_pts": 2.2,
+  "gf5": 2.2,
+  "ga5": 1.0,
+  "exp": 660,
+  "last_match": "2026-06-03"
+ },
+ "Syria": {
+  "elo": 1598.9586445202926,
+  "form5_pts": 1.0,
+  "form10_pts": 1.8,
+  "gf5": 0.6,
+  "ga5": 1.2,
+  "exp": 484,
+  "last_match": "2026-06-05"
+ },
+ "Serbia": {
+  "elo": 1801.8270732302976,
+  "form5_pts": 1.2,
+  "form10_pts": 1.2,
+  "gf5": 1.0,
+  "ga5": 2.6,
+  "exp": 348,
+  "last_match": "2026-06-04"
+ },
+ "Taiwan": {
+  "elo": 1058.8642880142022,
+  "form5_pts": 0.0,
+  "form10_pts": 0.6,
+  "gf5": 0.6,
+  "ga5": 4.0,
+  "exp": 245,
+  "last_match": "2025-11-18"
+ },
+ "Ghana": {
+  "elo": 1625.254031779195,
+  "form5_pts": 0.2,
+  "form10_pts": 1.1,
+  "gf5": 0.6,
+  "ga5": 2.2,
+  "exp": 671,
+  "last_match": "2026-06-02"
+ },
+ "Myanmar": {
+  "elo": 1144.9238468761116,
+  "form5_pts": 1.4,
+  "form10_pts": 1.4,
+  "gf5": 1.8,
+  "ga5": 2.0,
+  "exp": 511,
+  "last_match": "2026-06-06"
+ },
+ "New Caledonia": {
+  "elo": 1590.4352358606473,
+  "form5_pts": 1.4,
+  "form10_pts": 2.0,
+  "gf5": 1.2,
+  "ga5": 1.0,
+  "exp": 265,
+  "last_match": "2026-03-26"
+ },
+ "Vanuatu": {
+  "elo": 1429.3887421302431,
+  "form5_pts": 2.0,
+  "form10_pts": 1.4,
+  "gf5": 1.8,
+  "ga5": 1.2,
+  "exp": 214,
+  "last_match": "2026-06-06"
+ },
+ "Fiji": {
+  "elo": 1408.7411360955457,
+  "form5_pts": 0.0,
+  "form10_pts": 0.6,
+  "gf5": 0.2,
+  "ga5": 3.4,
+  "exp": 268,
+  "last_match": "2026-06-06"
+ },
+ "Pakistan": {
+  "elo": 1095.0089354492354,
+  "form5_pts": 1.6,
+  "form10_pts": 0.8,
+  "gf5": 1.2,
+  "ga5": 1.2,
+  "exp": 250,
+  "last_match": "2026-06-07"
+ },
+ "Sri Lanka": {
+  "elo": 1012.3696636905742,
+  "form5_pts": 0.8,
+  "form10_pts": 1.3,
+  "gf5": 0.6,
+  "ga5": 2.0,
+  "exp": 251,
+  "last_match": "2025-11-18"
+ },
+ "German DR": {
+  "elo": 1731.9947063804714,
+  "form5_pts": 2.6,
+  "form10_pts": 2.2,
+  "gf5": 2.2,
+  "ga5": 1.0,
+  "exp": 298,
+  "last_match": "1990-09-12"
+ },
+ "Tahiti": {
+  "elo": 1505.7103877015115,
+  "form5_pts": 1.8,
+  "form10_pts": 1.6,
+  "gf5": 1.4,
+  "ga5": 1.4,
+  "exp": 242,
+  "last_match": "2025-03-21"
+ },
+ "Gambia": {
+  "elo": 1538.8620233331728,
+  "form5_pts": 0.8,
+  "form10_pts": 1.4,
+  "gf5": 2.8,
+  "ga5": 2.4,
+  "exp": 266,
+  "last_match": "2026-05-29"
+ },
+ "Hong Kong": {
+  "elo": 1332.819275104591,
+  "form5_pts": 1.6,
+  "form10_pts": 1.6,
+  "gf5": 1.8,
+  "ga5": 1.4,
+  "exp": 446,
+  "last_match": "2026-06-05"
+ },
+ "Singapore": {
+  "elo": 1293.9526635947705,
+  "form5_pts": 1.8,
+  "form10_pts": 1.7,
+  "gf5": 2.2,
+  "ga5": 1.4,
+  "exp": 696,
+  "last_match": "2026-06-05"
+ },
+ "Malaysia": {
+  "elo": 1481.8170605988757,
+  "form5_pts": 3.0,
+  "form10_pts": 2.3,
+  "gf5": 2.4,
+  "ga5": 0.4,
+  "exp": 835,
+  "last_match": "2025-11-18"
+ },
+ "Guinea-Bissau": {
+  "elo": 1360.9489095551835,
+  "form5_pts": 0.8,
+  "form10_pts": 0.5,
+  "gf5": 0.6,
+  "ga5": 1.6,
+  "exp": 190,
+  "last_match": "2026-03-31"
+ },
+ "Saarland": {
+  "elo": 1446.8427448769205,
+  "form5_pts": 0.2,
+  "form10_pts": 0.5555555555555556,
+  "gf5": 1.2,
+  "ga5": 3.6,
+  "exp": 9,
+  "last_match": "1956-06-06"
+ },
+ "Burundi": {
+  "elo": 1386.8868433349414,
+  "form5_pts": 0.0,
+  "form10_pts": 0.7,
+  "gf5": 0.0,
+  "ga5": 2.2,
+  "exp": 218,
+  "last_match": "2026-05-26"
+ },
+ "Cameroon": {
+  "elo": 1724.1086420363,
+  "form5_pts": 1.8,
+  "form10_pts": 1.7,
+  "gf5": 1.2,
+  "ga5": 1.0,
+  "exp": 616,
+  "last_match": "2026-03-31"
+ },
+ "Kernow": {
+  "elo": 1595.634379363286,
+  "form5_pts": 2.6,
+  "form10_pts": 2.3,
+  "gf5": 3.0,
+  "ga5": 1.0,
+  "exp": 12,
+  "last_match": "2023-07-16"
+ },
+ "Cambodia": {
+  "elo": 1054.9310849136832,
+  "form5_pts": 0.8,
+  "form10_pts": 0.8,
+  "gf5": 1.6,
+  "ga5": 1.4,
+  "exp": 294,
+  "last_match": "2026-06-04"
+ },
+ "Thailand": {
+  "elo": 1529.7287264958911,
+  "form5_pts": 2.6,
+  "form10_pts": 2.2,
+  "gf5": 3.4,
+  "ga5": 1.0,
+  "exp": 864,
+  "last_match": "2026-06-05"
+ },
+ "Vietnam Republic": {
+  "elo": 1347.3712981420472,
+  "form5_pts": 0.0,
+  "form10_pts": 0.8,
+  "gf5": 0.2,
+  "ga5": 2.4,
+  "exp": 195,
+  "last_match": "1975-03-23"
+ },
+ "Kyrgyzstan": {
+  "elo": 1451.7616436965918,
+  "form5_pts": 0.6,
+  "form10_pts": 0.9,
+  "gf5": 1.0,
+  "ga5": 1.8,
+  "exp": 190,
+  "last_match": "2026-06-06"
+ },
+ "Moldova": {
+  "elo": 1317.907289353295,
+  "form5_pts": 0.2,
+  "form10_pts": 0.2,
+  "gf5": 1.0,
+  "ga5": 2.6,
+  "exp": 298,
+  "last_match": "2026-06-05"
+ },
+ "North Vietnam": {
+  "elo": 1487.3224760266578,
+  "form5_pts": 1.4,
+  "form10_pts": 1.5,
+  "gf5": 1.8,
+  "ga5": 1.6,
+  "exp": 24,
+  "last_match": "1970-09-20"
+ },
+ "Togo": {
+  "elo": 1478.5280554432532,
+  "form5_pts": 1.2,
+  "form10_pts": 1.3,
+  "gf5": 0.8,
+  "ga5": 0.8,
+  "exp": 446,
+  "last_match": "2026-06-05"
+ },
+ "North Korea": {
+  "elo": 1493.513764404793,
+  "form5_pts": 0.4,
+  "form10_pts": 0.4,
+  "gf5": 1.0,
+  "ga5": 2.6,
+  "exp": 390,
+  "last_match": "2025-06-10"
+ },
+ "Sudan": {
+  "elo": 1475.0619512638111,
+  "form5_pts": 0.6,
+  "form10_pts": 0.7,
+  "gf5": 0.6,
+  "ga5": 2.2,
+  "exp": 469,
+  "last_match": "2026-01-03"
+ },
+ "Malta": {
+  "elo": 1350.243313893401,
+  "form5_pts": 1.2,
+  "form10_pts": 1.1,
+  "gf5": 1.4,
+  "ga5": 1.8,
+  "exp": 458,
+  "last_match": "2026-06-05"
+ },
+ "Tunisia": {
+  "elo": 1738.03648660067,
+  "form5_pts": 1.0,
+  "form10_pts": 1.3,
+  "gf5": 0.4,
+  "ga5": 1.4,
+  "exp": 678,
+  "last_match": "2026-06-06"
+ },
+ "Libya": {
+  "elo": 1530.2857629937014,
+  "form5_pts": 1.4,
+  "form10_pts": 1.5,
+  "gf5": 0.6,
+  "ga5": 0.4,
+  "exp": 384,
+  "last_match": "2026-03-31"
+ },
+ "Malawi": {
+  "elo": 1435.8492923019053,
+  "form5_pts": 0.8,
+  "form10_pts": 1.1,
+  "gf5": 0.2,
+  "ga5": 0.6,
+  "exp": 643,
+  "last_match": "2026-06-06"
+ },
+ "Morocco": {
+  "elo": 1984.9283256066992,
+  "form5_pts": 2.2,
+  "form10_pts": 2.4,
+  "gf5": 2.6,
+  "ga5": 0.6,
+  "exp": 617,
+  "last_match": "2026-06-07"
+ },
+ "Benin": {
+  "elo": 1556.7050240419917,
+  "form5_pts": 1.4,
+  "form10_pts": 1.3,
+  "gf5": 0.8,
+  "ga5": 1.4,
+  "exp": 324,
+  "last_match": "2026-06-05"
+ },
+ "Cape Verde": {
+  "elo": 1653.4894624362666,
+  "form5_pts": 1.0,
+  "form10_pts": 1.6,
+  "gf5": 1.4,
+  "ga5": 1.8,
+  "exp": 235,
+  "last_match": "2026-06-06"
+ },
+ "Ivory Coast": {
+  "elo": 1814.9002211634497,
+  "form5_pts": 2.4,
+  "form10_pts": 2.2,
+  "gf5": 2.4,
+  "ga5": 0.8,
+  "exp": 636,
+  "last_match": "2026-06-04"
+ },
+ "Burkina Faso": {
+  "elo": 1650.5896789657468,
+  "form5_pts": 1.4,
+  "form10_pts": 1.9,
+  "gf5": 1.6,
+  "ga5": 1.4,
+  "exp": 463,
+  "last_match": "2026-06-05"
+ },
+ "Gabon": {
+  "elo": 1521.5144167806993,
+  "form5_pts": 0.2,
+  "form10_pts": 1.1,
+  "gf5": 1.4,
+  "ga5": 2.4,
+  "exp": 405,
+  "last_match": "2026-03-30"
+ },
+ "Congo": {
+  "elo": 1329.437699579369,
+  "form5_pts": 0.2,
+  "form10_pts": 0.5,
+  "gf5": 0.8,
+  "ga5": 1.8,
+  "exp": 406,
+  "last_match": "2025-10-14"
+ },
+ "Mali": {
+  "elo": 1708.0434596146627,
+  "form5_pts": 0.6,
+  "form10_pts": 1.4,
+  "gf5": 0.2,
+  "ga5": 0.8,
+  "exp": 569,
+  "last_match": "2026-06-04"
+ },
+ "Central African Republic": {
+  "elo": 1369.4402945373126,
+  "form5_pts": 0.8,
+  "form10_pts": 0.8,
+  "gf5": 0.8,
+  "ga5": 2.4,
+  "exp": 137,
+  "last_match": "2026-06-05"
+ },
+ "Iraq": {
+  "elo": 1750.595761484136,
+  "form5_pts": 1.4,
+  "form10_pts": 1.8,
+  "gf5": 0.8,
+  "ga5": 1.0,
+  "exp": 654,
+  "last_match": "2026-06-04"
+ },
+ "Saint Vincent and the Grenadines": {
+  "elo": 1351.2978268603822,
+  "form5_pts": 1.8,
+  "form10_pts": 1.9,
+  "gf5": 1.6,
+  "ga5": 1.6,
+  "exp": 236,
+  "last_match": "2026-03-29"
+ },
+ "Senegal": {
+  "elo": 1919.4638911338566,
+  "form5_pts": 1.8,
+  "form10_pts": 2.2,
+  "gf5": 1.6,
+  "ga5": 1.4,
+  "exp": 637,
+  "last_match": "2026-05-31"
+ },
+ "Laos": {
+  "elo": 938.6158409575688,
+  "form5_pts": 0.6,
+  "form10_pts": 0.5,
+  "gf5": 0.6,
+  "ga5": 3.2,
+  "exp": 224,
+  "last_match": "2025-11-19"
+ },
+ "Mauritania": {
+  "elo": 1444.470240244252,
+  "form5_pts": 0.8,
+  "form10_pts": 1.0,
+  "gf5": 0.6,
+  "ga5": 1.2,
+  "exp": 273,
+  "last_match": "2026-06-08"
+ },
+ "Liberia": {
+  "elo": 1423.6553682744768,
+  "form5_pts": 0.4,
+  "form10_pts": 0.9,
+  "gf5": 0.6,
+  "ga5": 1.4,
+  "exp": 301,
+  "last_match": "2026-06-06"
+ },
+ "Chad": {
+  "elo": 1245.9442037193076,
+  "form5_pts": 0.2,
+  "form10_pts": 0.3,
+  "gf5": 1.2,
+  "ga5": 2.4,
+  "exp": 138,
+  "last_match": "2025-11-17"
+ },
+ "Niger": {
+  "elo": 1498.270871424332,
+  "form5_pts": 0.6,
+  "form10_pts": 1.2,
+  "gf5": 0.4,
+  "ga5": 0.8,
+  "exp": 260,
+  "last_match": "2026-06-08"
+ },
+ "Guinea": {
+  "elo": 1577.1961282649822,
+  "form5_pts": 1.0,
+  "form10_pts": 1.3,
+  "gf5": 1.0,
+  "ga5": 1.0,
+  "exp": 539,
+  "last_match": "2026-06-04"
+ },
+ "Algeria": {
+  "elo": 1872.8548141671254,
+  "form5_pts": 2.0,
+  "form10_pts": 2.3,
+  "gf5": 1.8,
+  "ga5": 0.4,
+  "exp": 616,
+  "last_match": "2026-06-03"
+ },
+ "Kuwait": {
+  "elo": 1475.0149922088397,
+  "form5_pts": 1.0,
+  "form10_pts": 1.0,
+  "gf5": 1.4,
+  "ga5": 1.8,
+  "exp": 684,
+  "last_match": "2026-06-05"
+ },
+ "Jordan": {
+  "elo": 1775.5229018818873,
+  "form5_pts": 0.4,
+  "form10_pts": 1.7,
+  "gf5": 1.4,
+  "ga5": 2.6,
+  "exp": 485,
+  "last_match": "2026-06-07"
+ },
+ "Papua New Guinea": {
+  "elo": 1442.787341855624,
+  "form5_pts": 2.6,
+  "form10_pts": 1.8,
+  "gf5": 2.0,
+  "ga5": 1.0,
+  "exp": 155,
+  "last_match": "2025-11-23"
+ },
+ "Solomon Islands": {
+  "elo": 1348.2423573622084,
+  "form5_pts": 0.0,
+  "form10_pts": 0.6,
+  "gf5": 1.2,
+  "ga5": 4.0,
+  "exp": 214,
+  "last_match": "2026-03-30"
+ },
+ "Somalia": {
+  "elo": 1060.2325309688051,
+  "form5_pts": 0.8,
+  "form10_pts": 0.5,
+  "gf5": 0.4,
+  "ga5": 1.4,
+  "exp": 124,
+  "last_match": "2025-11-26"
+ },
+ "Saudi Arabia": {
+  "elo": 1687.2670909337312,
+  "form5_pts": 0.6,
+  "form10_pts": 1.2,
+  "gf5": 1.0,
+  "ga5": 1.8,
+  "exp": 740,
+  "last_match": "2026-06-05"
+ },
+ "Bermuda": {
+  "elo": 1335.2039286003692,
+  "form5_pts": 0.8,
+  "form10_pts": 1.0,
+  "gf5": 1.0,
+  "ga5": 3.0,
+  "exp": 198,
+  "last_match": "2026-06-06"
+ },
+ "Palestine": {
+  "elo": 1589.3256103187637,
+  "form5_pts": 1.2,
+  "form10_pts": 1.1,
+  "gf5": 0.8,
+  "ga5": 0.8,
+  "exp": 248,
+  "last_match": "2026-06-06"
+ },
+ "Bahrain": {
+  "elo": 1541.2207426141429,
+  "form5_pts": 1.2,
+  "form10_pts": 0.7,
+  "gf5": 1.2,
+  "ga5": 2.0,
+  "exp": 584,
+  "last_match": "2026-06-05"
+ },
+ "Yemen": {
+  "elo": 1306.911170134563,
+  "form5_pts": 2.2,
+  "form10_pts": 1.8,
+  "gf5": 4.4,
+  "ga5": 1.0,
+  "exp": 266,
+  "last_match": "2025-11-26"
+ },
+ "Oman": {
+  "elo": 1573.9469678628607,
+  "form5_pts": 1.0,
+  "form10_pts": 1.0,
+  "gf5": 0.6,
+  "ga5": 1.2,
+  "exp": 543,
+  "last_match": "2026-06-05"
+ },
+ "Wallis Islands and Futuna": {
+  "elo": 1291.9327161141046,
+  "form5_pts": 0.6,
+  "form10_pts": 0.3,
+  "gf5": 1.4,
+  "ga5": 7.4,
+  "exp": 24,
+  "last_match": "1995-08-20"
+ },
+ "Corsica": {
+  "elo": 1555.8325164007028,
+  "form5_pts": 1.8,
+  "form10_pts": 1.7777777777777777,
+  "gf5": 1.0,
+  "ga5": 0.6,
+  "exp": 9,
+  "last_match": "2017-05-26"
+ },
+ "Western Australia": {
+  "elo": 1395.4475067375358,
+  "form5_pts": 1.0,
+  "form10_pts": 1.1,
+  "gf5": 1.4,
+  "ga5": 1.6,
+  "exp": 32,
+  "last_match": "1980-11-25"
+ },
+ "Eswatini": {
+  "elo": 1315.9944054531384,
+  "form5_pts": 0.4,
+  "form10_pts": 0.5,
+  "gf5": 1.0,
+  "ga5": 2.6,
+  "exp": 274,
+  "last_match": "2025-10-13"
+ },
+ "Botswana": {
+  "elo": 1386.7738047454295,
+  "form5_pts": 0.6,
+  "form10_pts": 0.7,
+  "gf5": 0.2,
+  "ga5": 2.0,
+  "exp": 332,
+  "last_match": "2026-03-31"
+ },
+ "Qatar": {
+  "elo": 1566.2357610741915,
+  "form5_pts": 0.4,
+  "form10_pts": 0.7,
+  "gf5": 0.2,
+  "ga5": 1.2,
+  "exp": 635,
+  "last_match": "2026-06-06"
+ },
+ "Lesotho": {
+  "elo": 1418.12254340361,
+  "form5_pts": 1.0,
+  "form10_pts": 0.9,
+  "gf5": 0.6,
+  "ga5": 0.8,
+  "exp": 296,
+  "last_match": "2026-06-04"
+ },
+ "Bahamas": {
+  "elo": 942.9785516722274,
+  "form5_pts": 0.0,
+  "form10_pts": 0.4,
+  "gf5": 0.4,
+  "ga5": 4.0,
+  "exp": 67,
+  "last_match": "2026-03-29"
+ },
+ "Brunei": {
+  "elo": 890.9774043890227,
+  "form5_pts": 0.6,
+  "form10_pts": 0.7,
+  "gf5": 0.4,
+  "ga5": 3.2,
+  "exp": 137,
+  "last_match": "2025-11-18"
+ },
+ "Cook Islands": {
+  "elo": 1130.6556413713445,
+  "form5_pts": 0.6,
+  "form10_pts": 0.6,
+  "gf5": 0.4,
+  "ga5": 2.0,
+  "exp": 53,
+  "last_match": "2024-09-06"
+ },
+ "Yemen DPR": {
+  "elo": 1354.607233729681,
+  "form5_pts": 0.8,
+  "form10_pts": 0.6,
+  "gf5": 0.8,
+  "ga5": 2.2,
+  "exp": 25,
+  "last_match": "1989-11-05"
+ },
+ "United Arab Emirates": {
+  "elo": 1665.412696052779,
+  "form5_pts": 1.0,
+  "form10_pts": 1.2,
+  "gf5": 1.2,
+  "ga5": 1.6,
+  "exp": 612,
+  "last_match": "2025-12-15"
+ },
+ "Faroe Islands": {
+  "elo": 1426.1708094673038,
+  "form5_pts": 1.8,
+  "form10_pts": 1.8,
+  "gf5": 1.2,
+  "ga5": 1.2,
+  "exp": 286,
+  "last_match": "2026-06-06"
+ },
+ "Nepal": {
+  "elo": 1103.2953820004384,
+  "form5_pts": 0.4,
+  "form10_pts": 0.9,
+  "gf5": 0.6,
+  "ga5": 1.4,
+  "exp": 268,
+  "last_match": "2025-11-18"
+ },
+ "Antigua and Barbuda": {
+  "elo": 1101.9629091428055,
+  "form5_pts": 0.4,
+  "form10_pts": 0.2,
+  "gf5": 0.2,
+  "ga5": 1.4,
+  "exp": 231,
+  "last_match": "2025-11-18"
+ },
+ "Bangladesh": {
+  "elo": 1132.2128056003073,
+  "form5_pts": 1.6,
+  "form10_pts": 1.3,
+  "gf5": 1.2,
+  "ga5": 1.4,
+  "exp": 305,
+  "last_match": "2026-06-05"
+ },
+ "Seychelles": {
+  "elo": 1010.6045646222025,
+  "form5_pts": 0.0,
+  "form10_pts": 0.0,
+  "gf5": 0.0,
+  "ga5": 5.6,
+  "exp": 176,
+  "last_match": "2025-10-14"
+ },
+ "Equatorial Guinea": {
+  "elo": 1453.4137130795718,
+  "form5_pts": 0.8,
+  "form10_pts": 0.8,
+  "gf5": 0.8,
+  "ga5": 1.4,
+  "exp": 178,
+  "last_match": "2026-03-31"
+ },
+ "Mozambique": {
+  "elo": 1501.4808911808277,
+  "form5_pts": 0.8,
+  "form10_pts": 1.0,
+  "gf5": 1.2,
+  "ga5": 2.2,
+  "exp": 374,
+  "last_match": "2026-01-05"
+ },
+ "Guam": {
+  "elo": 974.9019523249972,
+  "form5_pts": 0.6,
+  "form10_pts": 0.7,
+  "gf5": 1.6,
+  "ga5": 4.0,
+  "exp": 123,
+  "last_match": "2026-06-06"
+ },
+ "Angola": {
+  "elo": 1580.652552746033,
+  "form5_pts": 1.2,
+  "form10_pts": 1.1,
+  "gf5": 1.2,
+  "ga5": 1.2,
+  "exp": 414,
+  "last_match": "2026-06-05"
+ },
+ "S\u00e3o Tom\u00e9 and Pr\u00edncipe": {
+  "elo": 1181.1511696318494,
+  "form5_pts": 0.6,
+  "form10_pts": 0.5,
+  "gf5": 0.8,
+  "ga5": 2.8,
+  "exp": 71,
+  "last_match": "2025-10-13"
+ },
+ "Rwanda": {
+  "elo": 1447.5314597301235,
+  "form5_pts": 1.8,
+  "form10_pts": 1.0,
+  "gf5": 1.4,
+  "ga5": 0.8,
+  "exp": 280,
+  "last_match": "2026-03-30"
+ },
+ "Northern Cyprus": {
+  "elo": 1689.455247029909,
+  "form5_pts": 2.2,
+  "form10_pts": 2.0,
+  "gf5": 3.2,
+  "ga5": 1.0,
+  "exp": 34,
+  "last_match": "2018-06-09"
+ },
+ "Armenia": {
+  "elo": 1434.3020223628716,
+  "form5_pts": 0.2,
+  "form10_pts": 0.5,
+  "gf5": 0.6,
+  "ga5": 2.8,
+  "exp": 271,
+  "last_match": "2026-06-06"
+ },
+ "Georgia": {
+  "elo": 1710.608690750843,
+  "form5_pts": 1.6,
+  "form10_pts": 1.1,
+  "gf5": 1.6,
+  "ga5": 1.0,
+  "exp": 307,
+  "last_match": "2026-06-05"
+ },
+ "Azerbaijan": {
+  "elo": 1390.1105171206152,
+  "form5_pts": 0.8,
+  "form10_pts": 0.5,
+  "gf5": 1.6,
+  "ga5": 1.8,
+  "exp": 309,
+  "last_match": "2026-06-05"
+ },
+ "Kazakhstan": {
+  "elo": 1510.3032949344379,
+  "form5_pts": 1.6,
+  "form10_pts": 1.2,
+  "gf5": 1.0,
+  "ga5": 0.6,
+  "exp": 268,
+  "last_match": "2026-06-06"
+ },
+ "Comoros": {
+  "elo": 1476.5976310617325,
+  "form5_pts": 0.6,
+  "form10_pts": 0.7,
+  "gf5": 0.0,
+  "ga5": 0.6,
+  "exp": 150,
+  "last_match": "2026-03-31"
+ },
+ "Maldives": {
+  "elo": 998.1013560935952,
+  "form5_pts": 0.0,
+  "form10_pts": 0.4,
+  "gf5": 0.0,
+  "ga5": 2.2,
+  "exp": 233,
+  "last_match": "2026-06-01"
+ },
+ "Tonga": {
+  "elo": 1056.2594856708417,
+  "form5_pts": 1.2,
+  "form10_pts": 0.6,
+  "gf5": 2.2,
+  "ga5": 2.0,
+  "exp": 68,
+  "last_match": "2024-09-09"
+ },
+ "Kiribati": {
+  "elo": 1224.7213946393013,
+  "form5_pts": 0.0,
+  "form10_pts": 0.1,
+  "gf5": 0.4,
+  "ga5": 12.8,
+  "exp": 11,
+  "last_match": "2011-09-05"
+ },
+ "Tuvalu": {
+  "elo": 1207.085527378856,
+  "form5_pts": 1.2,
+  "form10_pts": 0.7,
+  "gf5": 1.6,
+  "ga5": 4.2,
+  "exp": 39,
+  "last_match": "2023-11-30"
+ },
+ "Samoa": {
+  "elo": 1216.0543004399328,
+  "form5_pts": 1.2,
+  "form10_pts": 1.2,
+  "gf5": 1.0,
+  "ga5": 3.2,
+  "exp": 71,
+  "last_match": "2024-11-18"
+ },
+ "Greenland": {
+  "elo": 1465.3620821724812,
+  "form5_pts": 0.8,
+  "form10_pts": 1.5,
+  "gf5": 1.0,
+  "ga5": 3.6,
+  "exp": 77,
+  "last_match": "2024-06-01"
+ },
+ "Liechtenstein": {
+  "elo": 974.8229304744311,
+  "form5_pts": 0.6,
+  "form10_pts": 0.3,
+  "gf5": 0.4,
+  "ga5": 3.0,
+  "exp": 259,
+  "last_match": "2026-06-07"
+ },
+ "Bhutan": {
+  "elo": 860.2500460425024,
+  "form5_pts": 0.0,
+  "form10_pts": 0.4,
+  "gf5": 0.4,
+  "ga5": 3.8,
+  "exp": 110,
+  "last_match": "2026-06-04"
+ },
+ "South Yemen": {
+  "elo": 1468.9269102996877,
+  "form5_pts": 0.0,
+  "form10_pts": 0.0,
+  "gf5": 0.3333333333333333,
+  "ga5": 2.6666666666666665,
+  "exp": 3,
+  "last_match": "1982-11-25"
+ },
+ "American Samoa": {
+  "elo": 921.6092241410485,
+  "form5_pts": 0.0,
+  "form10_pts": 0.1,
+  "gf5": 0.8,
+  "ga5": 4.6,
+  "exp": 55,
+  "last_match": "2026-03-28"
+ },
+ "Niue": {
+  "elo": 1425.8060706911754,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "1983-08-22"
+ },
+ "Belize": {
+  "elo": 1285.5058055970962,
+  "form5_pts": 1.2,
+  "form10_pts": 1.0,
+  "gf5": 2.0,
+  "ga5": 2.0,
+  "exp": 121,
+  "last_match": "2026-03-30"
+ },
+ "Cayman Islands": {
+  "elo": 1028.0711010537339,
+  "form5_pts": 1.4,
+  "form10_pts": 0.7,
+  "gf5": 1.6,
+  "ga5": 1.8,
+  "exp": 120,
+  "last_match": "2026-06-06"
+ },
+ "Anguilla": {
+  "elo": 890.2113900795049,
+  "form5_pts": 1.2,
+  "form10_pts": 0.6,
+  "gf5": 1.0,
+  "ga5": 2.6,
+  "exp": 91,
+  "last_match": "2026-03-29"
+ },
+ "British Virgin Islands": {
+  "elo": 1020.7224597463506,
+  "form5_pts": 2.0,
+  "form10_pts": 1.4,
+  "gf5": 2.6,
+  "ga5": 1.0,
+  "exp": 123,
+  "last_match": "2026-06-06"
+ },
+ "Palau": {
+  "elo": 1420.752487156786,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "1998-08-01"
+ },
+ "Sint Maarten": {
+  "elo": 1296.0762757592659,
+  "form5_pts": 2.2,
+  "form10_pts": 1.7,
+  "gf5": 1.4,
+  "ga5": 0.8,
+  "exp": 60,
+  "last_match": "2026-03-30"
+ },
+ "Namibia": {
+  "elo": 1423.2758124274787,
+  "form5_pts": 0.2,
+  "form10_pts": 0.8,
+  "gf5": 0.0,
+  "ga5": 2.0,
+  "exp": 279,
+  "last_match": "2026-03-28"
+ },
+ "Ynys M\u00f4n": {
+  "elo": 1639.6881371862864,
+  "form5_pts": 2.4,
+  "form10_pts": 2.7,
+  "gf5": 2.2,
+  "ga5": 1.4,
+  "exp": 67,
+  "last_match": "2025-07-17"
+ },
+ "Shetland": {
+  "elo": 1503.2374683970418,
+  "form5_pts": 1.6,
+  "form10_pts": 1.1,
+  "gf5": 2.6,
+  "ga5": 1.4,
+  "exp": 58,
+  "last_match": "2025-07-17"
+ },
+ "\u00c5land Islands": {
+  "elo": 1473.6305304505256,
+  "form5_pts": 0.8,
+  "form10_pts": 1.0,
+  "gf5": 0.8,
+  "ga5": 1.8,
+  "exp": 51,
+  "last_match": "2023-07-13"
+ },
+ "Saint Martin": {
+  "elo": 1308.937337182314,
+  "form5_pts": 1.8,
+  "form10_pts": 1.5,
+  "gf5": 1.8,
+  "ga5": 1.0,
+  "exp": 68,
+  "last_match": "2026-03-29"
+ },
+ "San Marino": {
+  "elo": 909.6989396583583,
+  "form5_pts": 0.2,
+  "form10_pts": 0.1,
+  "gf5": 0.6,
+  "ga5": 2.4,
+  "exp": 224,
+  "last_match": "2026-06-05"
+ },
+ "Montserrat": {
+  "elo": 1227.902640288633,
+  "form5_pts": 0.6,
+  "form10_pts": 0.6,
+  "gf5": 0.4,
+  "ga5": 1.4,
+  "exp": 66,
+  "last_match": "2025-06-10"
+ },
+ "Slovenia": {
+  "elo": 1738.3489086039915,
+  "form5_pts": 1.0,
+  "form10_pts": 0.8,
+  "gf5": 1.2,
+  "ga5": 1.4,
+  "exp": 317,
+  "last_match": "2026-06-07"
+ },
+ "Isle of Wight": {
+  "elo": 1660.2798480529957,
+  "form5_pts": 1.8,
+  "form10_pts": 2.2,
+  "gf5": 1.6,
+  "ga5": 1.2,
+  "exp": 48,
+  "last_match": "2023-07-13"
+ },
+ "Turkmenistan": {
+  "elo": 1387.146712102435,
+  "form5_pts": 2.4,
+  "form10_pts": 1.6,
+  "gf5": 2.0,
+  "ga5": 1.0,
+  "exp": 175,
+  "last_match": "2025-11-18"
+ },
+ "Tajikistan": {
+  "elo": 1444.7823848080227,
+  "form5_pts": 2.6,
+  "form10_pts": 2.5,
+  "gf5": 3.0,
+  "ga5": 0.6,
+  "exp": 200,
+  "last_match": "2026-06-05"
+ },
+ "Uzbekistan": {
+  "elo": 1820.6389913367225,
+  "form5_pts": 1.0,
+  "form10_pts": 1.5,
+  "gf5": 1.2,
+  "ga5": 1.4,
+  "exp": 354,
+  "last_match": "2026-06-08"
+ },
+ "Eritrea": {
+  "elo": 1196.5193625398485,
+  "form5_pts": 0.0,
+  "form10_pts": 0.1,
+  "gf5": 0.4,
+  "ga5": 2.0,
+  "exp": 71,
+  "last_match": "2019-09-10"
+ },
+ "Isle of Man": {
+  "elo": 1709.1119474197546,
+  "form5_pts": 2.4,
+  "form10_pts": 2.1,
+  "gf5": 4.6,
+  "ga5": 1.4,
+  "exp": 58,
+  "last_match": "2025-07-18"
+ },
+ "Gibraltar": {
+  "elo": 1136.6415408388882,
+  "form5_pts": 1.8,
+  "form10_pts": 0.9,
+  "gf5": 2.6,
+  "ga5": 2.0,
+  "exp": 160,
+  "last_match": "2026-06-06"
+ },
+ "North Macedonia": {
+  "elo": 1649.4412944655037,
+  "form5_pts": 0.4,
+  "form10_pts": 0.8,
+  "gf5": 0.2,
+  "ga5": 3.0,
+  "exp": 306,
+  "last_match": "2026-06-01"
+ },
+ "Czech Republic": {
+  "elo": 1802.041492135339,
+  "form5_pts": 2.2,
+  "form10_pts": 1.9,
+  "gf5": 3.4,
+  "ga5": 1.2,
+  "exp": 360,
+  "last_match": "2026-06-04"
+ },
+ "Bosnia and Herzegovina": {
+  "elo": 1651.7436366013833,
+  "form5_pts": 1.0,
+  "form10_pts": 1.5,
+  "gf5": 0.8,
+  "ga5": 0.8,
+  "exp": 283,
+  "last_match": "2026-06-06"
+ },
+ "Canary Islands": {
+  "elo": 1515.1300229423887,
+  "form5_pts": 2.25,
+  "form10_pts": 2.25,
+  "gf5": 2.75,
+  "ga5": 0.75,
+  "exp": 4,
+  "last_match": "2007-12-29"
+ },
+ "Andorra": {
+  "elo": 1143.490828111767,
+  "form5_pts": 0.8,
+  "form10_pts": 0.6,
+  "gf5": 0.4,
+  "ga5": 1.2,
+  "exp": 229,
+  "last_match": "2026-06-07"
+ },
+ "Hitra": {
+  "elo": 1343.4846765658724,
+  "form5_pts": 1.2,
+  "form10_pts": 1.3,
+  "gf5": 2.8,
+  "ga5": 2.6,
+  "exp": 23,
+  "last_match": "2025-07-17"
+ },
+ "Fr\u00f8ya": {
+  "elo": 1194.2414334759203,
+  "form5_pts": 0.6,
+  "form10_pts": 0.4,
+  "gf5": 1.0,
+  "ga5": 4.8,
+  "exp": 37,
+  "last_match": "2025-07-17"
+ },
+ "United States Virgin Islands": {
+  "elo": 963.1087986378856,
+  "form5_pts": 1.4,
+  "form10_pts": 1.0,
+  "gf5": 2.2,
+  "ga5": 1.6,
+  "exp": 78,
+  "last_match": "2026-03-28"
+ },
+ "Northern Mariana Islands": {
+  "elo": 967.9918530078995,
+  "form5_pts": 1.4,
+  "form10_pts": 0.8,
+  "gf5": 1.8,
+  "ga5": 2.4,
+  "exp": 30,
+  "last_match": "2024-04-07"
+ },
+ "Turks and Caicos Islands": {
+  "elo": 974.435546968976,
+  "form5_pts": 1.4,
+  "form10_pts": 1.0,
+  "gf5": 1.2,
+  "ga5": 2.2,
+  "exp": 52,
+  "last_match": "2025-08-16"
+ },
+ "Micronesia": {
+  "elo": 1320.492283178525,
+  "form5_pts": 0.6,
+  "form10_pts": 0.42857142857142855,
+  "gf5": 1.4,
+  "ga5": 10.4,
+  "exp": 7,
+  "last_match": "2003-07-07"
+ },
+ "Saare County": {
+  "elo": 1340.8003628372155,
+  "form5_pts": 1.6,
+  "form10_pts": 1.1,
+  "gf5": 2.4,
+  "ga5": 2.0,
+  "exp": 35,
+  "last_match": "2017-06-29"
+ },
+ "Rhodes": {
+  "elo": 1591.4453477999439,
+  "form5_pts": 1.8,
+  "form10_pts": 2.1,
+  "gf5": 1.8,
+  "ga5": 0.8,
+  "exp": 18,
+  "last_match": "2011-06-27"
+ },
+ "Gotland": {
+  "elo": 1443.218918963476,
+  "form5_pts": 1.2,
+  "form10_pts": 0.9,
+  "gf5": 3.8,
+  "ga5": 1.6,
+  "exp": 30,
+  "last_match": "2017-06-29"
+ },
+ "Monaco": {
+  "elo": 1452.0570748473178,
+  "form5_pts": 1.4,
+  "form10_pts": 1.1,
+  "gf5": 1.0,
+  "ga5": 3.2,
+  "exp": 24,
+  "last_match": "2017-04-29"
+ },
+ "Western Sahara": {
+  "elo": 1400.196810972283,
+  "form5_pts": 1.2,
+  "form10_pts": 0.7777777777777778,
+  "gf5": 2.2,
+  "ga5": 4.4,
+  "exp": 9,
+  "last_match": "2013-06-28"
+ },
+ "Tibet": {
+  "elo": 1267.1521805657649,
+  "form5_pts": 0.2,
+  "form10_pts": 0.2,
+  "gf5": 2.4,
+  "ga5": 4.2,
+  "exp": 21,
+  "last_match": "2025-07-03"
+ },
+ "Orkney": {
+  "elo": 1397.3057515180208,
+  "form5_pts": 1.8,
+  "form10_pts": 1.6,
+  "gf5": 2.0,
+  "ga5": 1.6,
+  "exp": 28,
+  "last_match": "2025-07-17"
+ },
+ "Falkland Islands": {
+  "elo": 1214.3576277612858,
+  "form5_pts": 0.2,
+  "form10_pts": 0.1,
+  "gf5": 0.6,
+  "ga5": 3.2,
+  "exp": 33,
+  "last_match": "2023-07-13"
+ },
+ "Mayotte": {
+  "elo": 1454.9994042576382,
+  "form5_pts": 1.6,
+  "form10_pts": 1.7,
+  "gf5": 1.2,
+  "ga5": 0.6,
+  "exp": 38,
+  "last_match": "2023-08-26"
+ },
+ "Vatican City": {
+  "elo": 1419.0390711430202,
+  "form5_pts": 0.4,
+  "form10_pts": 0.42857142857142855,
+  "gf5": 0.6,
+  "ga5": 3.0,
+  "exp": 7,
+  "last_match": "2019-03-23"
+ },
+ "Timor-Leste": {
+  "elo": 905.3619780672832,
+  "form5_pts": 0.6,
+  "form10_pts": 0.3,
+  "gf5": 0.6,
+  "ga5": 2.6,
+  "exp": 86,
+  "last_match": "2025-11-18"
+ },
+ "Sark": {
+  "elo": 1327.8744011845326,
+  "form5_pts": 0.0,
+  "form10_pts": 0.0,
+  "gf5": 0.0,
+  "ga5": 17.5,
+  "exp": 4,
+  "last_match": "2003-07-03"
+ },
+ "Sealand": {
+  "elo": 1483.9491089562698,
+  "form5_pts": 2.2,
+  "form10_pts": 1.6,
+  "gf5": 3.2,
+  "ga5": 1.6,
+  "exp": 12,
+  "last_match": "2014-08-10"
+ },
+ "Occitania": {
+  "elo": 1686.797565385048,
+  "form5_pts": 2.2,
+  "form10_pts": 2.4,
+  "gf5": 1.8,
+  "ga5": 0.6,
+  "exp": 33,
+  "last_match": "2014-12-30"
+ },
+ "Chechnya": {
+  "elo": 1451.2804851222631,
+  "form5_pts": 0.3333333333333333,
+  "form10_pts": 0.3333333333333333,
+  "gf5": 1.0,
+  "ga5": 9.666666666666666,
+  "exp": 3,
+  "last_match": "2006-02-18"
+ },
+ "Ambazonia": {
+  "elo": 1392.2012734283026,
+  "form5_pts": 0.0,
+  "form10_pts": 0.16666666666666666,
+  "gf5": 0.2,
+  "ga5": 3.0,
+  "exp": 6,
+  "last_match": "2007-06-07"
+ },
+ "Western Isles": {
+  "elo": 1436.0024438537043,
+  "form5_pts": 1.4,
+  "form10_pts": 1.0,
+  "gf5": 1.4,
+  "ga5": 1.2,
+  "exp": 34,
+  "last_match": "2025-07-17"
+ },
+ "Kosovo": {
+  "elo": 1771.6871781379257,
+  "form5_pts": 1.4,
+  "form10_pts": 1.7,
+  "gf5": 1.8,
+  "ga5": 1.4,
+  "exp": 104,
+  "last_match": "2026-06-07"
+ },
+ "Republic of St. Pauli": {
+  "elo": 1480.8325042846323,
+  "form5_pts": 1.0,
+  "form10_pts": 1.0,
+  "gf5": 2.5,
+  "ga5": 1.25,
+  "exp": 4,
+  "last_match": "2006-06-03"
+ },
+ "G\u0103g\u0103uzia": {
+  "elo": 1429.5908201403984,
+  "form5_pts": 0.3333333333333333,
+  "form10_pts": 0.3333333333333333,
+  "gf5": 0.6666666666666666,
+  "ga5": 3.0,
+  "exp": 3,
+  "last_match": "2006-11-21"
+ },
+ "Crimea": {
+  "elo": 1504.850878749586,
+  "form5_pts": 1.8,
+  "form10_pts": 1.8,
+  "gf5": 1.4,
+  "ga5": 2.2,
+  "exp": 5,
+  "last_match": "2006-11-25"
+ },
+ "S\u00e1pmi": {
+  "elo": 1487.228457890435,
+  "form5_pts": 0.6,
+  "form10_pts": 0.9,
+  "gf5": 0.8,
+  "ga5": 2.6,
+  "exp": 29,
+  "last_match": "2023-07-16"
+ },
+ "Romani people": {
+  "elo": 1463.776812582336,
+  "form5_pts": 0.6,
+  "form10_pts": 0.8571428571428571,
+  "gf5": 1.6,
+  "ga5": 2.8,
+  "exp": 7,
+  "last_match": "2016-05-16"
+ },
+ "Menorca": {
+  "elo": 1566.1828274360423,
+  "form5_pts": 0.6,
+  "form10_pts": 1.4,
+  "gf5": 1.2,
+  "ga5": 1.6,
+  "exp": 25,
+  "last_match": "2023-07-13"
+ },
+ "Iraqi Kurdistan": {
+  "elo": 1645.2891512025683,
+  "form5_pts": 1.8,
+  "form10_pts": 1.5,
+  "gf5": 1.8,
+  "ga5": 0.6,
+  "exp": 27,
+  "last_match": "2016-06-04"
+ },
+ "Padania": {
+  "elo": 1686.2511089658722,
+  "form5_pts": 1.4,
+  "form10_pts": 1.7,
+  "gf5": 2.0,
+  "ga5": 1.0,
+  "exp": 45,
+  "last_match": "2019-06-08"
+ },
+ "Arameans Suryoye": {
+  "elo": 1546.3359791351395,
+  "form5_pts": 2.0,
+  "form10_pts": 1.7,
+  "gf5": 1.8,
+  "ga5": 1.2,
+  "exp": 10,
+  "last_match": "2014-06-08"
+ },
+ "Gozo": {
+  "elo": 1469.3052367860669,
+  "form5_pts": 1.0,
+  "form10_pts": 1.4,
+  "gf5": 0.8,
+  "ga5": 1.2,
+  "exp": 14,
+  "last_match": "2025-07-17"
+ },
+ "Two Sicilies": {
+  "elo": 1404.9004874680315,
+  "form5_pts": 0.6,
+  "form10_pts": 0.5,
+  "gf5": 0.4,
+  "ga5": 2.8,
+  "exp": 6,
+  "last_match": "2023-07-02"
+ },
+ "Saint Barth\u00e9lemy": {
+  "elo": 1412.2919433807815,
+  "form5_pts": 1.4,
+  "form10_pts": 1.3,
+  "gf5": 3.0,
+  "ga5": 2.4,
+  "exp": 10,
+  "last_match": "2023-03-10"
+ },
+ "Saint Pierre and Miquelon": {
+  "elo": 1287.1458546408633,
+  "form5_pts": 0.0,
+  "form10_pts": 0.0,
+  "gf5": 0.4,
+  "ga5": 12.0,
+  "exp": 7,
+  "last_match": "2012-09-28"
+ },
+ "Bonaire": {
+  "elo": 1114.3762193260861,
+  "form5_pts": 0.6,
+  "form10_pts": 0.6,
+  "gf5": 1.2,
+  "ga5": 2.2,
+  "exp": 44,
+  "last_match": "2026-06-06"
+ },
+ "Chagos Islands": {
+  "elo": 1359.4860850212533,
+  "form5_pts": 0.0,
+  "form10_pts": 0.4,
+  "gf5": 1.2,
+  "ga5": 6.2,
+  "exp": 16,
+  "last_match": "2019-12-29"
+ },
+ "Raetia": {
+  "elo": 1408.0543867526394,
+  "form5_pts": 1.6,
+  "form10_pts": 1.0,
+  "gf5": 3.4,
+  "ga5": 2.2,
+  "exp": 26,
+  "last_match": "2023-08-06"
+ },
+ "Cilento": {
+  "elo": 1490.6493197233167,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 1,
+  "last_match": "2011-12-29"
+ },
+ "Kurdistan": {
+  "elo": 1567.2535642280832,
+  "form5_pts": 2.6,
+  "form10_pts": 2.6,
+  "gf5": 2.4,
+  "ga5": 0.4,
+  "exp": 5,
+  "last_match": "2013-06-28"
+ },
+ "Darfur": {
+  "elo": 1274.7866258609702,
+  "form5_pts": 0.0,
+  "form10_pts": 0.0,
+  "gf5": 0.2,
+  "ga5": 13.2,
+  "exp": 7,
+  "last_match": "2014-06-07"
+ },
+ "Tamil Eelam": {
+  "elo": 1586.8380773552367,
+  "form5_pts": 3.0,
+  "form10_pts": 2.4,
+  "gf5": 3.4,
+  "ga5": 0.6,
+  "exp": 28,
+  "last_match": "2025-07-04"
+ },
+ "South Sudan": {
+  "elo": 1270.1980402512315,
+  "form5_pts": 0.4,
+  "form10_pts": 0.6,
+  "gf5": 0.2,
+  "ga5": 2.2,
+  "exp": 78,
+  "last_match": "2025-11-25"
+ },
+ "Abkhazia": {
+  "elo": 1628.1711824325882,
+  "form5_pts": 1.8,
+  "form10_pts": 1.9,
+  "gf5": 1.2,
+  "ga5": 0.6,
+  "exp": 33,
+  "last_match": "2019-06-08"
+ },
+ "Artsakh": {
+  "elo": 1557.3081731884608,
+  "form5_pts": 2.0,
+  "form10_pts": 1.9,
+  "gf5": 1.8,
+  "ga5": 1.6,
+  "exp": 11,
+  "last_match": "2019-06-08"
+ },
+ "Madrid": {
+  "elo": 1489.4839488169532,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 1,
+  "last_match": "2013-06-07"
+ },
+ "Quebec": {
+  "elo": 1546.1730064969713,
+  "form5_pts": 2.0,
+  "form10_pts": 2.0,
+  "gf5": 8.0,
+  "ga5": 0.6666666666666666,
+  "exp": 3,
+  "last_match": "2013-06-27"
+ },
+ "Saugeais": {
+  "elo": 1494.740160521255,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 1,
+  "last_match": "2013-06-29"
+ },
+ "South Ossetia": {
+  "elo": 1475.6101995881454,
+  "form5_pts": 1.6,
+  "form10_pts": 1.4,
+  "gf5": 1.6,
+  "ga5": 1.2,
+  "exp": 17,
+  "last_match": "2019-12-08"
+ },
+ "Ellan Vannin": {
+  "elo": 1569.8119861269333,
+  "form5_pts": 2.0,
+  "form10_pts": 1.5,
+  "gf5": 1.8,
+  "ga5": 1.0,
+  "exp": 22,
+  "last_match": "2018-06-03"
+ },
+ "Somaliland": {
+  "elo": 1477.6883566934912,
+  "form5_pts": 1.2,
+  "form10_pts": 1.1666666666666667,
+  "gf5": 2.4,
+  "ga5": 3.6,
+  "exp": 6,
+  "last_match": "2019-05-04"
+ },
+ "Franconia": {
+  "elo": 1478.157965714,
+  "form5_pts": 2.0,
+  "form10_pts": 2.0,
+  "gf5": 2.6666666666666665,
+  "ga5": 3.6666666666666665,
+  "exp": 3,
+  "last_match": "2019-06-25"
+ },
+ "County of Nice": {
+  "elo": 1591.0146647249026,
+  "form5_pts": 2.0,
+  "form10_pts": 2.111111111111111,
+  "gf5": 2.2,
+  "ga5": 1.6,
+  "exp": 9,
+  "last_match": "2015-06-21"
+ },
+ "Seborga": {
+  "elo": 1486.4332633052654,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 1,
+  "last_match": "2014-08-10"
+ },
+ "Sz\u00e9kely Land": {
+  "elo": 1494.7135458792957,
+  "form5_pts": 1.4,
+  "form10_pts": 1.1,
+  "gf5": 3.0,
+  "ga5": 1.8,
+  "exp": 27,
+  "last_match": "2023-07-02"
+ },
+ "Luhansk PR": {
+  "elo": 1489.1605554612152,
+  "form5_pts": 1.4,
+  "form10_pts": 1.1666666666666667,
+  "gf5": 1.8,
+  "ga5": 2.2,
+  "exp": 6,
+  "last_match": "2019-12-08"
+ },
+ "Donetsk PR": {
+  "elo": 1511.8361073382375,
+  "form5_pts": 1.6,
+  "form10_pts": 1.3333333333333333,
+  "gf5": 1.6,
+  "ga5": 1.2,
+  "exp": 6,
+  "last_match": "2017-08-31"
+ },
+ "Felvid\u00e9k": {
+  "elo": 1507.4808828736698,
+  "form5_pts": 1.8,
+  "form10_pts": 1.4,
+  "gf5": 1.0,
+  "ga5": 0.8,
+  "exp": 12,
+  "last_match": "2017-06-09"
+ },
+ "Panjab": {
+  "elo": 1585.6834072419545,
+  "form5_pts": 1.4,
+  "form10_pts": 1.4,
+  "gf5": 3.6,
+  "ga5": 2.0,
+  "exp": 19,
+  "last_match": "2019-12-29"
+ },
+ "United Koreans in Japan": {
+  "elo": 1501.1387145584736,
+  "form5_pts": 1.2,
+  "form10_pts": 1.2,
+  "gf5": 1.4,
+  "ga5": 0.8,
+  "exp": 12,
+  "last_match": "2018-06-09"
+ },
+ "Western Armenia": {
+  "elo": 1518.6088094941547,
+  "form5_pts": 1.0,
+  "form10_pts": 1.4,
+  "gf5": 1.6,
+  "ga5": 1.0,
+  "exp": 16,
+  "last_match": "2019-06-09"
+ },
+ "K\u00e1rp\u00e1talja": {
+  "elo": 1606.7598331870831,
+  "form5_pts": 2.6,
+  "form10_pts": 1.9,
+  "gf5": 2.8,
+  "ga5": 0.8,
+  "exp": 11,
+  "last_match": "2018-06-09"
+ },
+ "D\u00e9lvid\u00e9k": {
+  "elo": 1500.224405899539,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "2016-08-03"
+ },
+ "Barawa": {
+  "elo": 1358.3998819472838,
+  "form5_pts": 0.6,
+  "form10_pts": 0.9,
+  "gf5": 0.4,
+  "ga5": 5.0,
+  "exp": 12,
+  "last_match": "2019-05-25"
+ },
+ "Ry\u016bky\u016b": {
+  "elo": 1474.4367893609137,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 1,
+  "last_match": "2016-11-26"
+ },
+ "Yorkshire": {
+  "elo": 1553.3016718842414,
+  "form5_pts": 2.4,
+  "form10_pts": 2.2857142857142856,
+  "gf5": 4.0,
+  "ga5": 2.0,
+  "exp": 7,
+  "last_match": "2019-06-01"
+ },
+ "Surrey": {
+  "elo": 1516.2130238270815,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 1,
+  "last_match": "2018-05-06"
+ },
+ "Kabylia": {
+  "elo": 1455.797875547349,
+  "form5_pts": 1.0,
+  "form10_pts": 0.8333333333333334,
+  "gf5": 1.6,
+  "ga5": 1.4,
+  "exp": 6,
+  "last_match": "2018-06-09"
+ },
+ "Matabeleland": {
+  "elo": 1482.0721060735025,
+  "form5_pts": 1.6,
+  "form10_pts": 1.375,
+  "gf5": 0.6,
+  "ga5": 0.4,
+  "exp": 8,
+  "last_match": "2022-05-25"
+ },
+ "Cascadia": {
+  "elo": 1545.3329386739747,
+  "form5_pts": 2.0,
+  "form10_pts": 1.8571428571428572,
+  "gf5": 4.0,
+  "ga5": 1.8,
+  "exp": 7,
+  "last_match": "2019-05-25"
+ },
+ "Parishes of Jersey": {
+  "elo": 1513.8864089233373,
+  "form5_pts": 2.0,
+  "form10_pts": 2.0,
+  "gf5": 3.6666666666666665,
+  "ga5": 1.3333333333333333,
+  "exp": 3,
+  "last_match": "2019-06-02"
+ },
+ "Chameria": {
+  "elo": 1553.9104548873345,
+  "form5_pts": 1.6,
+  "form10_pts": 1.5714285714285714,
+  "gf5": 1.8,
+  "ga5": 0.8,
+  "exp": 7,
+  "last_match": "2023-07-01"
+ },
+ "Saint Helena": {
+  "elo": 1348.6118618747164,
+  "form5_pts": 0.0,
+  "form10_pts": 0.0,
+  "gf5": 0.6,
+  "ga5": 3.8,
+  "exp": 8,
+  "last_match": "2023-07-13"
+ },
+ "West Papua": {
+  "elo": 1474.3182932415646,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "2022-11-13"
+ },
+ "East Turkestan": {
+  "elo": 1455.1573629111188,
+  "form5_pts": 1.2,
+  "form10_pts": 1.2,
+  "gf5": 3.0,
+  "ga5": 3.2,
+  "exp": 5,
+  "last_match": "2025-07-04"
+ },
+ "Yoruba Nation": {
+  "elo": 1483.5040621923679,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "2022-05-23"
+ },
+ "Biafra": {
+  "elo": 1514.7073826064413,
+  "form5_pts": 2.0,
+  "form10_pts": 2.0,
+  "gf5": 0.6666666666666666,
+  "ga5": 0.3333333333333333,
+  "exp": 3,
+  "last_match": "2022-05-25"
+ },
+ "Mapuche": {
+  "elo": 1508.4707999873015,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "2022-06-18"
+ },
+ "Maule Sur": {
+  "elo": 1528.345836909456,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "2022-06-19"
+ },
+ "Aymara": {
+  "elo": 1463.1833631032425,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "2022-06-19"
+ },
+ "Elba Island": {
+  "elo": 1506.7555197931943,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 1,
+  "last_match": "2022-07-16"
+ },
+ "Ticino": {
+  "elo": 1409.6890810437396,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "2023-08-06"
+ },
+ "Hmong": {
+  "elo": 1461.0556503012435,
+  "form5_pts": 1.0,
+  "form10_pts": 1.0,
+  "gf5": 2.0,
+  "ga5": 3.3333333333333335,
+  "exp": 3,
+  "last_match": "2023-08-08"
+ },
+ "Marshall Islands": {
+  "elo": 1416.9064502232939,
+  "form5_pts": NaN,
+  "form10_pts": NaN,
+  "gf5": NaN,
+  "ga5": NaN,
+  "exp": 2,
+  "last_match": "2025-08-16"
+ }
+}

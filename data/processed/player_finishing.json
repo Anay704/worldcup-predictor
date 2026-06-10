@@ -1,0 +1,4130 @@
+{
+ "players": [
+  {
+   "player": "Luis Alberto Su\u00e1rez D\u00edaz",
+   "team": "Barcelona",
+   "shots": 134,
+   "goals": 37,
+   "xg": 27.63,
+   "g_minus_xg": 9.37
+  },
+  {
+   "player": "Gonzalo Gerardo Higua\u00edn",
+   "team": "Napoli",
+   "shots": 179,
+   "goals": 33,
+   "xg": 24.08,
+   "g_minus_xg": 8.92
+  },
+  {
+   "player": "Zlatan Ibrahimovi\u0107",
+   "team": "Paris Saint-Germain",
+   "shots": 142,
+   "goals": 31,
+   "xg": 22.34,
+   "g_minus_xg": 8.66
+  },
+  {
+   "player": "Gareth Frank Bale",
+   "team": "Real Madrid",
+   "shots": 81,
+   "goals": 19,
+   "xg": 10.79,
+   "g_minus_xg": 8.21
+  },
+  {
+   "player": "Antoine Griezmann",
+   "team": "Atl\u00e9tico Madrid",
+   "shots": 90,
+   "goals": 21,
+   "xg": 14.25,
+   "g_minus_xg": 6.75
+  },
+  {
+   "player": "Sergio Leonel Ag\u00fcero del Castillo",
+   "team": "Manchester City",
+   "shots": 113,
+   "goals": 20,
+   "xg": 14.38,
+   "g_minus_xg": 5.62
+  },
+  {
+   "player": "Riyad Mahrez",
+   "team": "Leicester City",
+   "shots": 81,
+   "goals": 13,
+   "xg": 7.74,
+   "g_minus_xg": 5.26
+  },
+  {
+   "player": "Sofiane Boufal",
+   "team": "Lille",
+   "shots": 51,
+   "goals": 9,
+   "xg": 3.95,
+   "g_minus_xg": 5.05
+  },
+  {
+   "player": "Hatem Ben Arfa",
+   "team": "OGC Nice",
+   "shots": 87,
+   "goals": 12,
+   "xg": 7.13,
+   "g_minus_xg": 4.87
+  },
+  {
+   "player": "I\u00f1aki Williams Arthuer",
+   "team": "Athletic Club",
+   "shots": 45,
+   "goals": 8,
+   "xg": 3.51,
+   "g_minus_xg": 4.49
+  },
+  {
+   "player": "Kylian Mbapp\u00e9 Lottin",
+   "team": "Paris Saint-Germain",
+   "shots": 124,
+   "goals": 25,
+   "xg": 20.52,
+   "g_minus_xg": 4.48
+  },
+  {
+   "player": "Alejandro Grimaldo Garc\u00eda",
+   "team": "Bayer Leverkusen",
+   "shots": 71,
+   "goals": 10,
+   "xg": 5.58,
+   "g_minus_xg": 4.42
+  },
+  {
+   "player": "Kamil Grosicki",
+   "team": "Rennes",
+   "shots": 52,
+   "goals": 9,
+   "xg": 4.66,
+   "g_minus_xg": 4.34
+  },
+  {
+   "player": "Ousmane Demb\u00e9l\u00e9",
+   "team": "Rennes",
+   "shots": 55,
+   "goals": 11,
+   "xg": 6.7,
+   "g_minus_xg": 4.3
+  },
+  {
+   "player": "Karim Benzema",
+   "team": "Real Madrid",
+   "shots": 98,
+   "goals": 24,
+   "xg": 19.71,
+   "g_minus_xg": 4.29
+  },
+  {
+   "player": "Anthony Martial",
+   "team": "Manchester United",
+   "shots": 57,
+   "goals": 11,
+   "xg": 6.73,
+   "g_minus_xg": 4.27
+  },
+  {
+   "player": "Mohamed Salah",
+   "team": "AS Roma",
+   "shots": 73,
+   "goals": 14,
+   "xg": 9.74,
+   "g_minus_xg": 4.26
+  },
+  {
+   "player": "James David Rodr\u00edguez Rubio",
+   "team": "Real Madrid",
+   "shots": 39,
+   "goals": 7,
+   "xg": 2.78,
+   "g_minus_xg": 4.22
+  },
+  {
+   "player": "Mohamed Larbi",
+   "team": "Gaz\u00e9lec Ajaccio",
+   "shots": 40,
+   "goals": 7,
+   "xg": 2.8,
+   "g_minus_xg": 4.2
+  },
+  {
+   "player": "Imanol Agirretxe Arruti",
+   "team": "Real Sociedad",
+   "shots": 45,
+   "goals": 13,
+   "xg": 8.93,
+   "g_minus_xg": 4.07
+  },
+  {
+   "player": "Jes\u00fas Joaqu\u00edn Fern\u00e1ndez S\u00e1ez de la Torre",
+   "team": "Genoa",
+   "shots": 37,
+   "goals": 6,
+   "xg": 1.95,
+   "g_minus_xg": 4.05
+  },
+  {
+   "player": "Julian Brandt",
+   "team": "Bayer Leverkusen",
+   "shots": 30,
+   "goals": 9,
+   "xg": 5.04,
+   "g_minus_xg": 3.96
+  },
+  {
+   "player": "Manuel Agudo Dur\u00e1n",
+   "team": "Celta Vigo",
+   "shots": 79,
+   "goals": 11,
+   "xg": 7.09,
+   "g_minus_xg": 3.91
+  },
+  {
+   "player": "Javier Hern\u00e1ndez Balc\u00e1zar",
+   "team": "Bayer Leverkusen",
+   "shots": 63,
+   "goals": 16,
+   "xg": 12.09,
+   "g_minus_xg": 3.91
+  },
+  {
+   "player": "Mauro Emanuel Icardi Rivero",
+   "team": "Inter Milan",
+   "shots": 57,
+   "goals": 15,
+   "xg": 11.12,
+   "g_minus_xg": 3.88
+  },
+  {
+   "player": "Jozabed S\u00e1nchez Ruiz",
+   "team": "Rayo Vallecano",
+   "shots": 45,
+   "goals": 9,
+   "xg": 5.18,
+   "g_minus_xg": 3.82
+  },
+  {
+   "player": "Cheick Tidiane Diabat\u00e9",
+   "team": "Bordeaux",
+   "shots": 35,
+   "goals": 8,
+   "xg": 4.26,
+   "g_minus_xg": 3.74
+  },
+  {
+   "player": "Andr\u00e9 Ayew Pel\u00e9",
+   "team": "Swansea City",
+   "shots": 69,
+   "goals": 12,
+   "xg": 8.27,
+   "g_minus_xg": 3.73
+  },
+  {
+   "player": "Neymar da Silva Santos Junior",
+   "team": "Paris Saint-Germain",
+   "shots": 31,
+   "goals": 10,
+   "xg": 6.4,
+   "g_minus_xg": 3.6
+  },
+  {
+   "player": "Dimitri Payet",
+   "team": "West Ham United",
+   "shots": 69,
+   "goals": 9,
+   "xg": 5.4,
+   "g_minus_xg": 3.6
+  },
+  {
+   "player": "Leonardo Pavoletti",
+   "team": "Genoa",
+   "shots": 67,
+   "goals": 14,
+   "xg": 10.49,
+   "g_minus_xg": 3.51
+  },
+  {
+   "player": "Graziano Pell\u00e8",
+   "team": "Southampton",
+   "shots": 82,
+   "goals": 11,
+   "xg": 7.5,
+   "g_minus_xg": 3.5
+  },
+  {
+   "player": "Alessandro Florenzi",
+   "team": "AS Roma",
+   "shots": 48,
+   "goals": 7,
+   "xg": 3.51,
+   "g_minus_xg": 3.49
+  },
+  {
+   "player": "Miralem Pjani\u0107",
+   "team": "AS Roma",
+   "shots": 67,
+   "goals": 9,
+   "xg": 5.67,
+   "g_minus_xg": 3.33
+  },
+  {
+   "player": "Emanuele Giaccherini",
+   "team": "Bologna",
+   "shots": 46,
+   "goals": 7,
+   "xg": 3.77,
+   "g_minus_xg": 3.23
+  },
+  {
+   "player": "Lionel Andr\u00e9s Messi Cuccittini",
+   "team": "Barcelona",
+   "shots": 151,
+   "goals": 23,
+   "xg": 19.8,
+   "g_minus_xg": 3.2
+  },
+  {
+   "player": "Roberto Soriano",
+   "team": "Sampdoria",
+   "shots": 54,
+   "goals": 8,
+   "xg": 4.8,
+   "g_minus_xg": 3.2
+  },
+  {
+   "player": "Eder Citadin Martins",
+   "team": "Sampdoria",
+   "shots": 54,
+   "goals": 9,
+   "xg": 5.9,
+   "g_minus_xg": 3.1
+  },
+  {
+   "player": "Ronny Rodelin",
+   "team": "Stade Malherbe Caen",
+   "shots": 58,
+   "goals": 8,
+   "xg": 4.97,
+   "g_minus_xg": 3.03
+  },
+  {
+   "player": "Younousse Sankhar\u00e9",
+   "team": "Guingamp",
+   "shots": 30,
+   "goals": 6,
+   "xg": 2.98,
+   "g_minus_xg": 3.02
+  },
+  {
+   "player": "Paulo Bruno Exequiel Dybala",
+   "team": "Juventus",
+   "shots": 100,
+   "goals": 13,
+   "xg": 9.99,
+   "g_minus_xg": 3.01
+  },
+  {
+   "player": "Yannis Salibur",
+   "team": "Guingamp",
+   "shots": 78,
+   "goals": 7,
+   "xg": 4.01,
+   "g_minus_xg": 2.99
+  },
+  {
+   "player": "Georginio Wijnaldum",
+   "team": "Newcastle United",
+   "shots": 53,
+   "goals": 10,
+   "xg": 7.11,
+   "g_minus_xg": 2.89
+  },
+  {
+   "player": "Nathan Redmond",
+   "team": "Norwich City",
+   "shots": 53,
+   "goals": 6,
+   "xg": 3.13,
+   "g_minus_xg": 2.87
+  },
+  {
+   "player": "Pablo Sarabia Garc\u00eda",
+   "team": "Getafe",
+   "shots": 65,
+   "goals": 7,
+   "xg": 4.15,
+   "g_minus_xg": 2.85
+  },
+  {
+   "player": "\u00c1ngel Fabi\u00e1n Di Mar\u00eda Hern\u00e1ndez",
+   "team": "Paris Saint-Germain",
+   "shots": 68,
+   "goals": 10,
+   "xg": 7.16,
+   "g_minus_xg": 2.84
+  },
+  {
+   "player": "C\u00e9dric Bakambu",
+   "team": "Villarreal",
+   "shots": 49,
+   "goals": 12,
+   "xg": 9.25,
+   "g_minus_xg": 2.75
+  },
+  {
+   "player": "Ivan Peri\u0161i\u0107",
+   "team": "Croatia",
+   "shots": 51,
+   "goals": 6,
+   "xg": 3.27,
+   "g_minus_xg": 2.73
+  },
+  {
+   "player": "Florian Wirtz",
+   "team": "Bayer Leverkusen",
+   "shots": 70,
+   "goals": 10,
+   "xg": 7.28,
+   "g_minus_xg": 2.72
+  },
+  {
+   "player": "Kylian Mbapp\u00e9 Lottin",
+   "team": "France",
+   "shots": 74,
+   "goals": 10,
+   "xg": 7.28,
+   "g_minus_xg": 2.72
+  },
+  {
+   "player": "Daniel Parejo Mu\u00f1oz",
+   "team": "Valencia",
+   "shots": 44,
+   "goals": 6,
+   "xg": 3.3,
+   "g_minus_xg": 2.7
+  },
+  {
+   "player": "Rachid Ghezzal",
+   "team": "Lyon",
+   "shots": 55,
+   "goals": 8,
+   "xg": 5.32,
+   "g_minus_xg": 2.68
+  },
+  {
+   "player": "Gylfi \u00de\u00f3r Sigur\u00f0sson",
+   "team": "Swansea City",
+   "shots": 86,
+   "goals": 8,
+   "xg": 5.33,
+   "g_minus_xg": 2.67
+  },
+  {
+   "player": "Rub\u00e9n Rochina Naixes",
+   "team": "Granada",
+   "shots": 78,
+   "goals": 6,
+   "xg": 3.36,
+   "g_minus_xg": 2.64
+  },
+  {
+   "player": "Massimo Maccarone",
+   "team": "Empoli",
+   "shots": 81,
+   "goals": 12,
+   "xg": 9.38,
+   "g_minus_xg": 2.62
+  },
+  {
+   "player": "Jonathan Rodr\u00edguez Men\u00e9ndez",
+   "team": "Sporting Gij\u00f3n",
+   "shots": 55,
+   "goals": 5,
+   "xg": 2.38,
+   "g_minus_xg": 2.62
+  },
+  {
+   "player": "Willian Jos\u00e9 da Silva",
+   "team": "Las Palmas",
+   "shots": 54,
+   "goals": 9,
+   "xg": 6.39,
+   "g_minus_xg": 2.61
+  },
+  {
+   "player": "Thomas Lemar",
+   "team": "AS Monaco",
+   "shots": 36,
+   "goals": 5,
+   "xg": 2.43,
+   "g_minus_xg": 2.57
+  },
+  {
+   "player": "Mikel Oyarzabal Ugarte",
+   "team": "Real Sociedad",
+   "shots": 32,
+   "goals": 6,
+   "xg": 3.5,
+   "g_minus_xg": 2.5
+  },
+  {
+   "player": "Gnaly Maxwell Cornet",
+   "team": "Lyon",
+   "shots": 30,
+   "goals": 8,
+   "xg": 5.51,
+   "g_minus_xg": 2.49
+  },
+  {
+   "player": "Roberto Firmino Barbosa de Oliveira",
+   "team": "Liverpool",
+   "shots": 65,
+   "goals": 10,
+   "xg": 7.52,
+   "g_minus_xg": 2.48
+  },
+  {
+   "player": "Federico Dionisi",
+   "team": "Frosinone",
+   "shots": 85,
+   "goals": 8,
+   "xg": 5.54,
+   "g_minus_xg": 2.46
+  },
+  {
+   "player": "Cristiano Ronaldo dos Santos Aveiro",
+   "team": "Real Madrid",
+   "shots": 219,
+   "goals": 29,
+   "xg": 26.54,
+   "g_minus_xg": 2.46
+  },
+  {
+   "player": "Ivan Rakiti\u0107",
+   "team": "Barcelona",
+   "shots": 44,
+   "goals": 7,
+   "xg": 4.55,
+   "g_minus_xg": 2.45
+  },
+  {
+   "player": "Harry Kane",
+   "team": "Tottenham Hotspur",
+   "shots": 153,
+   "goals": 20,
+   "xg": 17.6,
+   "g_minus_xg": 2.4
+  },
+  {
+   "player": "Carlos Arturo Bacca Ahumada",
+   "team": "AC Milan",
+   "shots": 79,
+   "goals": 16,
+   "xg": 13.64,
+   "g_minus_xg": 2.36
+  },
+  {
+   "player": "Hern\u00e1n Arsenio P\u00e9rez Gonz\u00e1lez",
+   "team": "Espanyol",
+   "shots": 47,
+   "goals": 7,
+   "xg": 4.65,
+   "g_minus_xg": 2.35
+  },
+  {
+   "player": "Michail Antonio",
+   "team": "West Ham United",
+   "shots": 56,
+   "goals": 8,
+   "xg": 5.66,
+   "g_minus_xg": 2.34
+  },
+  {
+   "player": "Rub\u00e9n Castro Mart\u00edn",
+   "team": "Real Betis",
+   "shots": 99,
+   "goals": 16,
+   "xg": 13.69,
+   "g_minus_xg": 2.31
+  },
+  {
+   "player": "Scott Dann",
+   "team": "Crystal Palace",
+   "shots": 32,
+   "goals": 5,
+   "xg": 2.7,
+   "g_minus_xg": 2.3
+  },
+  {
+   "player": "Mark Noble",
+   "team": "West Ham United",
+   "shots": 31,
+   "goals": 4,
+   "xg": 1.71,
+   "g_minus_xg": 2.29
+  },
+  {
+   "player": "Jordan Ayew",
+   "team": "Aston Villa",
+   "shots": 60,
+   "goals": 6,
+   "xg": 3.79,
+   "g_minus_xg": 2.21
+  },
+  {
+   "player": "Harry Kane",
+   "team": "England",
+   "shots": 53,
+   "goals": 10,
+   "xg": 7.8,
+   "g_minus_xg": 2.2
+  },
+  {
+   "player": "Andy Carroll",
+   "team": "West Ham United",
+   "shots": 54,
+   "goals": 8,
+   "xg": 5.81,
+   "g_minus_xg": 2.19
+  },
+  {
+   "player": "Matteo Politano",
+   "team": "Sassuolo",
+   "shots": 43,
+   "goals": 5,
+   "xg": 2.85,
+   "g_minus_xg": 2.15
+  },
+  {
+   "player": "Felipe Anderson Pereira Gomes",
+   "team": "Lazio",
+   "shots": 50,
+   "goals": 7,
+   "xg": 4.86,
+   "g_minus_xg": 2.14
+  },
+  {
+   "player": "Pedro Taunaus\u00fa Dom\u00ednguez Placeres",
+   "team": "Las Palmas",
+   "shots": 31,
+   "goals": 5,
+   "xg": 2.86,
+   "g_minus_xg": 2.14
+  },
+  {
+   "player": "Josip Ili\u010di\u0107",
+   "team": "Fiorentina",
+   "shots": 67,
+   "goals": 6,
+   "xg": 3.91,
+   "g_minus_xg": 2.09
+  },
+  {
+   "player": "Kevin De Bruyne",
+   "team": "Manchester City",
+   "shots": 48,
+   "goals": 7,
+   "xg": 4.92,
+   "g_minus_xg": 2.08
+  },
+  {
+   "player": "Bernardo Mota Veiga de Carvalho e Silva",
+   "team": "AS Monaco",
+   "shots": 40,
+   "goals": 7,
+   "xg": 4.95,
+   "g_minus_xg": 2.05
+  },
+  {
+   "player": "Ayoze P\u00e9rez Guti\u00e9rrez",
+   "team": "Newcastle United",
+   "shots": 51,
+   "goals": 6,
+   "xg": 3.95,
+   "g_minus_xg": 2.05
+  },
+  {
+   "player": "Val\u00e8re Germain",
+   "team": "OGC Nice",
+   "shots": 66,
+   "goals": 14,
+   "xg": 11.98,
+   "g_minus_xg": 2.02
+  },
+  {
+   "player": "Cheikh N''Doye",
+   "team": "Angers",
+   "shots": 64,
+   "goals": 9,
+   "xg": 7.01,
+   "g_minus_xg": 1.99
+  },
+  {
+   "player": "Mauro Mat\u00edas Z\u00e1rate",
+   "team": "West Ham United",
+   "shots": 30,
+   "goals": 4,
+   "xg": 2.02,
+   "g_minus_xg": 1.98
+  },
+  {
+   "player": "Fay\u00e7al Fajr",
+   "team": "RC Deportivo La Coru\u00f1a",
+   "shots": 45,
+   "goals": 5,
+   "xg": 3.07,
+   "g_minus_xg": 1.93
+  },
+  {
+   "player": "Sergio Enrich Ametller",
+   "team": "Eibar",
+   "shots": 44,
+   "goals": 9,
+   "xg": 7.07,
+   "g_minus_xg": 1.93
+  },
+  {
+   "player": "Mauricio Ricardo Pinilla Ferreira",
+   "team": "Atalanta",
+   "shots": 41,
+   "goals": 5,
+   "xg": 3.13,
+   "g_minus_xg": 1.87
+  },
+  {
+   "player": "Jos\u00e9 Luis Morales Nogales",
+   "team": "Levante UD",
+   "shots": 72,
+   "goals": 7,
+   "xg": 5.13,
+   "g_minus_xg": 1.87
+  },
+  {
+   "player": "Daniel Andre Sturridge",
+   "team": "Liverpool",
+   "shots": 48,
+   "goals": 8,
+   "xg": 6.14,
+   "g_minus_xg": 1.86
+  },
+  {
+   "player": "Simone Zaza",
+   "team": "Juventus",
+   "shots": 31,
+   "goals": 5,
+   "xg": 3.18,
+   "g_minus_xg": 1.82
+  },
+  {
+   "player": "Riccardo Meggiorini",
+   "team": "Chievo",
+   "shots": 39,
+   "goals": 5,
+   "xg": 3.21,
+   "g_minus_xg": 1.79
+  },
+  {
+   "player": "Federico Viviani",
+   "team": "Hellas Verona",
+   "shots": 32,
+   "goals": 3,
+   "xg": 1.22,
+   "g_minus_xg": 1.78
+  },
+  {
+   "player": "Nicola Sansone",
+   "team": "Sassuolo",
+   "shots": 62,
+   "goals": 7,
+   "xg": 5.25,
+   "g_minus_xg": 1.75
+  },
+  {
+   "player": "Adam Ounas",
+   "team": "Bordeaux",
+   "shots": 44,
+   "goals": 5,
+   "xg": 3.29,
+   "g_minus_xg": 1.71
+  },
+  {
+   "player": "Alberto Gilardino",
+   "team": "Palermo",
+   "shots": 49,
+   "goals": 10,
+   "xg": 8.31,
+   "g_minus_xg": 1.69
+  },
+  {
+   "player": "Mario Mand\u017euki\u0107",
+   "team": "Juventus",
+   "shots": 40,
+   "goals": 10,
+   "xg": 8.32,
+   "g_minus_xg": 1.68
+  },
+  {
+   "player": "Dries Mertens",
+   "team": "Napoli",
+   "shots": 55,
+   "goals": 5,
+   "xg": 3.34,
+   "g_minus_xg": 1.66
+  },
+  {
+   "player": "Manuel Lanzini",
+   "team": "West Ham United",
+   "shots": 48,
+   "goals": 5,
+   "xg": 3.38,
+   "g_minus_xg": 1.62
+  },
+  {
+   "player": "Fernando Jos\u00e9 Torres Sanz",
+   "team": "Atl\u00e9tico Madrid",
+   "shots": 57,
+   "goals": 11,
+   "xg": 9.38,
+   "g_minus_xg": 1.62
+  },
+  {
+   "player": "\u00c1ngel Mart\u00edn Correa",
+   "team": "Atl\u00e9tico Madrid",
+   "shots": 30,
+   "goals": 5,
+   "xg": 3.39,
+   "g_minus_xg": 1.61
+  },
+  {
+   "player": "Nicola Rigoni",
+   "team": "Chievo",
+   "shots": 30,
+   "goals": 3,
+   "xg": 1.41,
+   "g_minus_xg": 1.59
+  },
+  {
+   "player": "Bamidele Alli",
+   "team": "Tottenham Hotspur",
+   "shots": 73,
+   "goals": 10,
+   "xg": 8.44,
+   "g_minus_xg": 1.56
+  },
+  {
+   "player": "Jorge Resurrecci\u00f3n Merodio",
+   "team": "Atl\u00e9tico Madrid",
+   "shots": 42,
+   "goals": 5,
+   "xg": 3.44,
+   "g_minus_xg": 1.56
+  },
+  {
+   "player": "Bryan Dabo",
+   "team": "Montpellier",
+   "shots": 35,
+   "goals": 5,
+   "xg": 3.46,
+   "g_minus_xg": 1.54
+  },
+  {
+   "player": "Shane Long",
+   "team": "Southampton",
+   "shots": 63,
+   "goals": 10,
+   "xg": 8.46,
+   "g_minus_xg": 1.54
+  },
+  {
+   "player": "Eden Hazard",
+   "team": "Chelsea",
+   "shots": 36,
+   "goals": 4,
+   "xg": 2.47,
+   "g_minus_xg": 1.53
+  },
+  {
+   "player": "Radja Nainggolan",
+   "team": "AS Roma",
+   "shots": 66,
+   "goals": 6,
+   "xg": 4.49,
+   "g_minus_xg": 1.51
+  },
+  {
+   "player": "Bojan Krk\u00edc P\u00e9rez",
+   "team": "Stoke City",
+   "shots": 35,
+   "goals": 5,
+   "xg": 3.49,
+   "g_minus_xg": 1.51
+  },
+  {
+   "player": "Georges-K\u00e9vin Nkoudou Mbida",
+   "team": "Olympique de Marseille",
+   "shots": 38,
+   "goals": 5,
+   "xg": 3.5,
+   "g_minus_xg": 1.5
+  },
+  {
+   "player": "Yacine Bammou",
+   "team": "Nantes",
+   "shots": 43,
+   "goals": 4,
+   "xg": 2.53,
+   "g_minus_xg": 1.47
+  },
+  {
+   "player": "\u00c9derzito Ant\u00f3nio Macedo Lopes",
+   "team": "Lille",
+   "shots": 30,
+   "goals": 5,
+   "xg": 3.53,
+   "g_minus_xg": 1.47
+  },
+  {
+   "player": "Granit Xhaka",
+   "team": "Bayer Leverkusen",
+   "shots": 44,
+   "goals": 3,
+   "xg": 1.55,
+   "g_minus_xg": 1.45
+  },
+  {
+   "player": "\u00c1lvaro Borja Morata Mart\u00edn",
+   "team": "Spain",
+   "shots": 39,
+   "goals": 7,
+   "xg": 5.6,
+   "g_minus_xg": 1.4
+  },
+  {
+   "player": "Valentin Eysseric",
+   "team": "Saint-\u00c9tienne",
+   "shots": 37,
+   "goals": 4,
+   "xg": 2.64,
+   "g_minus_xg": 1.36
+  },
+  {
+   "player": "Juan Guillermo Cuadrado Bello",
+   "team": "Juventus",
+   "shots": 36,
+   "goals": 4,
+   "xg": 2.65,
+   "g_minus_xg": 1.35
+  },
+  {
+   "player": "Giuseppe Rossi",
+   "team": "Levante UD",
+   "shots": 32,
+   "goals": 5,
+   "xg": 3.65,
+   "g_minus_xg": 1.35
+  },
+  {
+   "player": "Ga\u00ebl Danic",
+   "team": "Bastia",
+   "shots": 40,
+   "goals": 4,
+   "xg": 2.67,
+   "g_minus_xg": 1.33
+  },
+  {
+   "player": "Fernando Lucas Martins",
+   "team": "Sampdoria",
+   "shots": 48,
+   "goals": 4,
+   "xg": 2.67,
+   "g_minus_xg": 1.33
+  },
+  {
+   "player": "Patrick van Aanholt",
+   "team": "Sunderland",
+   "shots": 46,
+   "goals": 4,
+   "xg": 2.68,
+   "g_minus_xg": 1.32
+  },
+  {
+   "player": "\u00c9ver Maximiliano David Banega",
+   "team": "Sevilla",
+   "shots": 38,
+   "goals": 4,
+   "xg": 2.68,
+   "g_minus_xg": 1.32
+  },
+  {
+   "player": "Edinson Roberto Cavani G\u00f3mez",
+   "team": "Paris Saint-Germain",
+   "shots": 85,
+   "goals": 19,
+   "xg": 17.69,
+   "g_minus_xg": 1.31
+  },
+  {
+   "player": "Floyd Ayit\u00e9",
+   "team": "Bastia",
+   "shots": 68,
+   "goals": 6,
+   "xg": 4.7,
+   "g_minus_xg": 1.3
+  },
+  {
+   "player": "Felipe Salvador Caicedo Corozo",
+   "team": "Espanyol",
+   "shots": 41,
+   "goals": 8,
+   "xg": 6.72,
+   "g_minus_xg": 1.28
+  },
+  {
+   "player": "Romain Alessandrini",
+   "team": "Olympique de Marseille",
+   "shots": 36,
+   "goals": 4,
+   "xg": 2.75,
+   "g_minus_xg": 1.25
+  },
+  {
+   "player": "Blerim D\u017eemaili",
+   "team": "Genoa",
+   "shots": 37,
+   "goals": 3,
+   "xg": 1.79,
+   "g_minus_xg": 1.21
+  },
+  {
+   "player": "Olivier Giroud",
+   "team": "Arsenal",
+   "shots": 102,
+   "goals": 15,
+   "xg": 13.79,
+   "g_minus_xg": 1.21
+  },
+  {
+   "player": "Deyverson Brum Silva Acosta",
+   "team": "Levante UD",
+   "shots": 72,
+   "goals": 9,
+   "xg": 7.79,
+   "g_minus_xg": 1.21
+  },
+  {
+   "player": "Sa\u00fal \u00d1\u00edguez Esclapez",
+   "team": "Atl\u00e9tico Madrid",
+   "shots": 47,
+   "goals": 4,
+   "xg": 2.81,
+   "g_minus_xg": 1.19
+  },
+  {
+   "player": "Benjamin Moukandjo Bil\u00e9",
+   "team": "Lorient",
+   "shots": 52,
+   "goals": 8,
+   "xg": 6.85,
+   "g_minus_xg": 1.15
+  },
+  {
+   "player": "Denis Su\u00e1rez Fern\u00e1ndez",
+   "team": "Villarreal",
+   "shots": 37,
+   "goals": 4,
+   "xg": 2.86,
+   "g_minus_xg": 1.14
+  },
+  {
+   "player": "Lucas P\u00e9rez Mart\u00ednez",
+   "team": "RC Deportivo La Coru\u00f1a",
+   "shots": 97,
+   "goals": 16,
+   "xg": 14.89,
+   "g_minus_xg": 1.11
+  },
+  {
+   "player": "Rodrigue Casimir Ninga",
+   "team": "Montpellier",
+   "shots": 43,
+   "goals": 7,
+   "xg": 5.89,
+   "g_minus_xg": 1.11
+  },
+  {
+   "player": "Dieumerci Mbokani Bezua",
+   "team": "Norwich City",
+   "shots": 37,
+   "goals": 7,
+   "xg": 5.9,
+   "g_minus_xg": 1.1
+  },
+  {
+   "player": "Jessy Pi",
+   "team": "Troyes",
+   "shots": 54,
+   "goals": 3,
+   "xg": 1.9,
+   "g_minus_xg": 1.1
+  },
+  {
+   "player": "Michy Batshuayi Tunga",
+   "team": "Marseille",
+   "shots": 38,
+   "goals": 6,
+   "xg": 4.91,
+   "g_minus_xg": 1.09
+  },
+  {
+   "player": "Jermain Defoe",
+   "team": "Sunderland",
+   "shots": 87,
+   "goals": 14,
+   "xg": 12.92,
+   "g_minus_xg": 1.08
+  },
+  {
+   "player": "Javier Guerra Rodr\u00edguez",
+   "team": "Rayo Vallecano",
+   "shots": 71,
+   "goals": 12,
+   "xg": 10.93,
+   "g_minus_xg": 1.07
+  },
+  {
+   "player": "Federico Nicol\u00e1s Cartabia",
+   "team": "RC Deportivo La Coru\u00f1a",
+   "shots": 52,
+   "goals": 3,
+   "xg": 1.95,
+   "g_minus_xg": 1.05
+  },
+  {
+   "player": "Ra\u00fal Garc\u00eda Escudero",
+   "team": "Athletic Club",
+   "shots": 78,
+   "goals": 7,
+   "xg": 5.95,
+   "g_minus_xg": 1.05
+  },
+  {
+   "player": "Daniele Baselli",
+   "team": "Torino",
+   "shots": 33,
+   "goals": 4,
+   "xg": 2.97,
+   "g_minus_xg": 1.03
+  },
+  {
+   "player": "Franco Brienza",
+   "team": "Bologna",
+   "shots": 41,
+   "goals": 3,
+   "xg": 1.98,
+   "g_minus_xg": 1.02
+  },
+  {
+   "player": "Stephan El Shaarawy",
+   "team": "AS Roma",
+   "shots": 46,
+   "goals": 8,
+   "xg": 6.98,
+   "g_minus_xg": 1.02
+  },
+  {
+   "player": "R\u00e9my Cabella",
+   "team": "Olympique de Marseille",
+   "shots": 36,
+   "goals": 4,
+   "xg": 2.99,
+   "g_minus_xg": 1.01
+  },
+  {
+   "player": "Jonathan Tah",
+   "team": "Bayer Leverkusen",
+   "shots": 41,
+   "goals": 4,
+   "xg": 2.99,
+   "g_minus_xg": 1.01
+  },
+  {
+   "player": "Eric Dier",
+   "team": "Tottenham Hotspur",
+   "shots": 30,
+   "goals": 3,
+   "xg": 1.99,
+   "g_minus_xg": 1.01
+  },
+  {
+   "player": "Aleksandar Kolarov",
+   "team": "Manchester City",
+   "shots": 40,
+   "goals": 3,
+   "xg": 2.0,
+   "g_minus_xg": 1.0
+  },
+  {
+   "player": "Fabien Camus",
+   "team": "Troyes",
+   "shots": 65,
+   "goals": 5,
+   "xg": 4.0,
+   "g_minus_xg": 1.0
+  },
+  {
+   "player": "Willian Borges da Silva",
+   "team": "Chelsea",
+   "shots": 59,
+   "goals": 5,
+   "xg": 4.0,
+   "g_minus_xg": 1.0
+  },
+  {
+   "player": "Aritz Aduriz Zubeldia",
+   "team": "Athletic Club",
+   "shots": 91,
+   "goals": 17,
+   "xg": 16.03,
+   "g_minus_xg": 0.97
+  },
+  {
+   "player": "Marcel B\u00fcchel",
+   "team": "Empoli",
+   "shots": 36,
+   "goals": 2,
+   "xg": 1.03,
+   "g_minus_xg": 0.97
+  },
+  {
+   "player": "Bruno da Silva Peres",
+   "team": "Torino",
+   "shots": 40,
+   "goals": 3,
+   "xg": 2.04,
+   "g_minus_xg": 0.96
+  },
+  {
+   "player": "Lorenzo Insigne",
+   "team": "Napoli",
+   "shots": 133,
+   "goals": 10,
+   "xg": 9.04,
+   "g_minus_xg": 0.96
+  },
+  {
+   "player": "Sloan Privat",
+   "team": "Guingamp",
+   "shots": 34,
+   "goals": 7,
+   "xg": 6.08,
+   "g_minus_xg": 0.92
+  },
+  {
+   "player": "Prince Oniangu\u00e9",
+   "team": "Stade de Reims",
+   "shots": 32,
+   "goals": 4,
+   "xg": 3.09,
+   "g_minus_xg": 0.91
+  },
+  {
+   "player": "Djibril Sidib\u00e9",
+   "team": "Lille",
+   "shots": 41,
+   "goals": 4,
+   "xg": 3.1,
+   "g_minus_xg": 0.9
+  },
+  {
+   "player": "Valter Birsa",
+   "team": "Chievo",
+   "shots": 51,
+   "goals": 4,
+   "xg": 3.1,
+   "g_minus_xg": 0.9
+  },
+  {
+   "player": "Kevin De Bruyne",
+   "team": "Belgium",
+   "shots": 35,
+   "goals": 3,
+   "xg": 2.12,
+   "g_minus_xg": 0.88
+  },
+  {
+   "player": "Jonathan Howson",
+   "team": "Norwich City",
+   "shots": 35,
+   "goals": 3,
+   "xg": 2.12,
+   "g_minus_xg": 0.88
+  },
+  {
+   "player": "Gregoire Defrel",
+   "team": "Sassuolo",
+   "shots": 52,
+   "goals": 7,
+   "xg": 6.13,
+   "g_minus_xg": 0.87
+  },
+  {
+   "player": "Borja Valero Iglesias",
+   "team": "Fiorentina",
+   "shots": 36,
+   "goals": 4,
+   "xg": 3.13,
+   "g_minus_xg": 0.87
+  },
+  {
+   "player": "Andr\u00e9 Filipe Tavares Gomes",
+   "team": "Valencia",
+   "shots": 42,
+   "goals": 3,
+   "xg": 2.14,
+   "g_minus_xg": 0.86
+  },
+  {
+   "player": "Juan Pablo A\u00f1or Acosta",
+   "team": "M\u00e1laga",
+   "shots": 32,
+   "goals": 4,
+   "xg": 3.14,
+   "g_minus_xg": 0.86
+  },
+  {
+   "player": "Duv\u00e1n Esteban Zapata Banguera",
+   "team": "Udinese",
+   "shots": 52,
+   "goals": 8,
+   "xg": 7.14,
+   "g_minus_xg": 0.86
+  },
+  {
+   "player": "John Guidetti",
+   "team": "Celta Vigo",
+   "shots": 32,
+   "goals": 6,
+   "xg": 5.17,
+   "g_minus_xg": 0.83
+  },
+  {
+   "player": "Yannick Bolasie Yala",
+   "team": "Crystal Palace",
+   "shots": 58,
+   "goals": 5,
+   "xg": 4.17,
+   "g_minus_xg": 0.83
+  },
+  {
+   "player": "Artur Ioni\u0163\u0103",
+   "team": "Hellas Verona",
+   "shots": 40,
+   "goals": 4,
+   "xg": 3.19,
+   "g_minus_xg": 0.81
+  },
+  {
+   "player": "\u00d3scar Guido Trejo",
+   "team": "Toulouse",
+   "shots": 43,
+   "goals": 4,
+   "xg": 3.22,
+   "g_minus_xg": 0.78
+  },
+  {
+   "player": "Kevin Lasagna",
+   "team": "Carpi",
+   "shots": 42,
+   "goals": 5,
+   "xg": 4.23,
+   "g_minus_xg": 0.77
+  },
+  {
+   "player": "Patrik Schick",
+   "team": "Bayer Leverkusen",
+   "shots": 39,
+   "goals": 6,
+   "xg": 5.28,
+   "g_minus_xg": 0.72
+  },
+  {
+   "player": "Daniel Ciofani",
+   "team": "Frosinone",
+   "shots": 75,
+   "goals": 7,
+   "xg": 6.28,
+   "g_minus_xg": 0.72
+  },
+  {
+   "player": "Marcelo Brozovi\u0107",
+   "team": "Inter Milan",
+   "shots": 56,
+   "goals": 4,
+   "xg": 3.29,
+   "g_minus_xg": 0.71
+  },
+  {
+   "player": "Alejandro Dar\u00edo G\u00f3mez",
+   "team": "Atalanta",
+   "shots": 87,
+   "goals": 7,
+   "xg": 6.3,
+   "g_minus_xg": 0.7
+  },
+  {
+   "player": "Youssef El-Arabi",
+   "team": "Granada",
+   "shots": 65,
+   "goals": 9,
+   "xg": 8.31,
+   "g_minus_xg": 0.69
+  },
+  {
+   "player": "James Philip Milner",
+   "team": "Liverpool",
+   "shots": 38,
+   "goals": 4,
+   "xg": 3.33,
+   "g_minus_xg": 0.67
+  },
+  {
+   "player": "Lionel Andr\u00e9s Messi Cuccittini",
+   "team": "Paris Saint-Germain",
+   "shots": 129,
+   "goals": 16,
+   "xg": 15.33,
+   "g_minus_xg": 0.67
+  },
+  {
+   "player": "Manuel Trigueros Mu\u00f1oz",
+   "team": "Villarreal",
+   "shots": 30,
+   "goals": 2,
+   "xg": 1.34,
+   "g_minus_xg": 0.66
+  },
+  {
+   "player": "Jesse Lingard",
+   "team": "Manchester United",
+   "shots": 31,
+   "goals": 4,
+   "xg": 3.34,
+   "g_minus_xg": 0.66
+  },
+  {
+   "player": "Stefan \u0160\u0107epovi\u0107",
+   "team": "Getafe",
+   "shots": 30,
+   "goals": 6,
+   "xg": 5.34,
+   "g_minus_xg": 0.66
+  },
+  {
+   "player": "Pablo Hern\u00e1ndez Dom\u00ednguez",
+   "team": "Rayo Vallecano",
+   "shots": 35,
+   "goals": 3,
+   "xg": 2.35,
+   "g_minus_xg": 0.65
+  },
+  {
+   "player": "Vicente Iborra De La Fuente",
+   "team": "Sevilla",
+   "shots": 32,
+   "goals": 7,
+   "xg": 6.35,
+   "g_minus_xg": 0.65
+  },
+  {
+   "player": "Alexis Alejandro S\u00e1nchez S\u00e1nchez",
+   "team": "Arsenal",
+   "shots": 111,
+   "goals": 13,
+   "xg": 12.36,
+   "g_minus_xg": 0.64
+  },
+  {
+   "player": "Borja Gonz\u00e1lez Tom\u00e1s",
+   "team": "Eibar",
+   "shots": 91,
+   "goals": 15,
+   "xg": 14.36,
+   "g_minus_xg": 0.64
+  },
+  {
+   "player": "Kevin Mirallas",
+   "team": "Everton",
+   "shots": 41,
+   "goals": 4,
+   "xg": 3.36,
+   "g_minus_xg": 0.64
+  },
+  {
+   "player": "Billy Ketkeophomphone",
+   "team": "Angers",
+   "shots": 58,
+   "goals": 4,
+   "xg": 3.38,
+   "g_minus_xg": 0.62
+  },
+  {
+   "player": "Corentin Tolisso",
+   "team": "Lyon",
+   "shots": 63,
+   "goals": 5,
+   "xg": 4.4,
+   "g_minus_xg": 0.6
+  },
+  {
+   "player": "Jamie Vardy",
+   "team": "Leicester City",
+   "shots": 112,
+   "goals": 19,
+   "xg": 18.41,
+   "g_minus_xg": 0.59
+  },
+  {
+   "player": "Luis Fernando Muriel Fruto",
+   "team": "Sampdoria",
+   "shots": 56,
+   "goals": 6,
+   "xg": 5.41,
+   "g_minus_xg": 0.59
+  },
+  {
+   "player": "Adryan Oliveira Tavares",
+   "team": "Nantes",
+   "shots": 31,
+   "goals": 3,
+   "xg": 2.42,
+   "g_minus_xg": 0.58
+  },
+  {
+   "player": "Charles D\u00edas Barbosa de Oliveira",
+   "team": "M\u00e1laga",
+   "shots": 85,
+   "goals": 11,
+   "xg": 10.42,
+   "g_minus_xg": 0.58
+  },
+  {
+   "player": "Philippe Coutinho Correia",
+   "team": "Liverpool",
+   "shots": 111,
+   "goals": 8,
+   "xg": 7.42,
+   "g_minus_xg": 0.58
+  },
+  {
+   "player": "Craig Dawson",
+   "team": "West Bromwich Albion",
+   "shots": 38,
+   "goals": 4,
+   "xg": 3.43,
+   "g_minus_xg": 0.57
+  },
+  {
+   "player": "Leandro Daniel Paredes",
+   "team": "Empoli",
+   "shots": 53,
+   "goals": 2,
+   "xg": 1.44,
+   "g_minus_xg": 0.56
+  },
+  {
+   "player": "Takashi Inui",
+   "team": "Eibar",
+   "shots": 36,
+   "goals": 3,
+   "xg": 2.45,
+   "g_minus_xg": 0.55
+  },
+  {
+   "player": "Francesc F\u00e0bregas i Soler",
+   "team": "Chelsea",
+   "shots": 46,
+   "goals": 3,
+   "xg": 2.48,
+   "g_minus_xg": 0.52
+  },
+  {
+   "player": "Piotr Zieli\u0144ski",
+   "team": "Empoli",
+   "shots": 64,
+   "goals": 5,
+   "xg": 4.5,
+   "g_minus_xg": 0.5
+  },
+  {
+   "player": "Adri\u00e1n Gonz\u00e1lez Morales",
+   "team": "Eibar",
+   "shots": 47,
+   "goals": 5,
+   "xg": 4.51,
+   "g_minus_xg": 0.49
+  },
+  {
+   "player": "Cyril Th\u00e9r\u00e9au",
+   "team": "Udinese",
+   "shots": 76,
+   "goals": 11,
+   "xg": 10.53,
+   "g_minus_xg": 0.47
+  },
+  {
+   "player": "Junior Stanislas",
+   "team": "AFC Bournemouth",
+   "shots": 46,
+   "goals": 3,
+   "xg": 2.54,
+   "g_minus_xg": 0.46
+  },
+  {
+   "player": "Enner Remberto Valencia Lastra",
+   "team": "West Ham United",
+   "shots": 33,
+   "goals": 4,
+   "xg": 3.54,
+   "g_minus_xg": 0.46
+  },
+  {
+   "player": "Antonio Floro Flores",
+   "team": "Sassuolo",
+   "shots": 31,
+   "goals": 3,
+   "xg": 2.54,
+   "g_minus_xg": 0.46
+  },
+  {
+   "player": "Jos\u00e9 Salom\u00f3n Rond\u00f3n Gim\u00e9nez",
+   "team": "West Bromwich Albion",
+   "shots": 72,
+   "goals": 9,
+   "xg": 8.54,
+   "g_minus_xg": 0.46
+  },
+  {
+   "player": "Du\u0161an Tadi\u0107",
+   "team": "Southampton",
+   "shots": 55,
+   "goals": 6,
+   "xg": 5.54,
+   "g_minus_xg": 0.46
+  },
+  {
+   "player": "K\u00e9vin Mayi",
+   "team": "Gaz\u00e9lec Ajaccio",
+   "shots": 30,
+   "goals": 3,
+   "xg": 2.55,
+   "g_minus_xg": 0.45
+  },
+  {
+   "player": "Karim Bellarabi",
+   "team": "Bayer Leverkusen",
+   "shots": 72,
+   "goals": 6,
+   "xg": 5.58,
+   "g_minus_xg": 0.42
+  },
+  {
+   "player": "Robert Huth",
+   "team": "Leicester City",
+   "shots": 30,
+   "goals": 3,
+   "xg": 2.61,
+   "g_minus_xg": 0.39
+  },
+  {
+   "player": "Lorenzo Lollo",
+   "team": "Carpi",
+   "shots": 36,
+   "goals": 3,
+   "xg": 2.63,
+   "g_minus_xg": 0.37
+  },
+  {
+   "player": "Mario Gaspar P\u00e9rez Mart\u00ednez",
+   "team": "Villarreal",
+   "shots": 33,
+   "goals": 2,
+   "xg": 1.65,
+   "g_minus_xg": 0.35
+  },
+  {
+   "player": "Abdul Majeed Waris",
+   "team": "Lorient",
+   "shots": 53,
+   "goals": 9,
+   "xg": 8.66,
+   "g_minus_xg": 0.34
+  },
+  {
+   "player": "Rapha\u00ebl Adelino Jos\u00e9 Guerreiro",
+   "team": "Lorient",
+   "shots": 42,
+   "goals": 3,
+   "xg": 2.66,
+   "g_minus_xg": 0.34
+  },
+  {
+   "player": "Emiliano Sala",
+   "team": "Nantes",
+   "shots": 60,
+   "goals": 6,
+   "xg": 5.68,
+   "g_minus_xg": 0.32
+  },
+  {
+   "player": "Connor Wickham",
+   "team": "Crystal Palace",
+   "shots": 34,
+   "goals": 4,
+   "xg": 3.68,
+   "g_minus_xg": 0.32
+  },
+  {
+   "player": "Marco Benassi",
+   "team": "Torino",
+   "shots": 47,
+   "goals": 3,
+   "xg": 2.69,
+   "g_minus_xg": 0.31
+  },
+  {
+   "player": "Troy Deeney",
+   "team": "Watford",
+   "shots": 87,
+   "goals": 7,
+   "xg": 6.69,
+   "g_minus_xg": 0.31
+  },
+  {
+   "player": "Christian Dannemann Eriksen",
+   "team": "Tottenham Hotspur",
+   "shots": 99,
+   "goals": 6,
+   "xg": 5.72,
+   "g_minus_xg": 0.28
+  },
+  {
+   "player": "Tiago Manuel Dias Correia",
+   "team": "Rayo Vallecano",
+   "shots": 80,
+   "goals": 3,
+   "xg": 2.72,
+   "g_minus_xg": 0.28
+  },
+  {
+   "player": "Luka Modri\u0107",
+   "team": "Real Madrid",
+   "shots": 35,
+   "goals": 2,
+   "xg": 1.72,
+   "g_minus_xg": 0.28
+  },
+  {
+   "player": "Yassine Benzia",
+   "team": "Lille",
+   "shots": 37,
+   "goals": 5,
+   "xg": 4.74,
+   "g_minus_xg": 0.26
+  },
+  {
+   "player": "Didier Ndong Ibrahim",
+   "team": "Lorient",
+   "shots": 33,
+   "goals": 2,
+   "xg": 1.74,
+   "g_minus_xg": 0.26
+  },
+  {
+   "player": "\u00c1lvaro Medr\u00e1n Just",
+   "team": "Getafe",
+   "shots": 31,
+   "goals": 2,
+   "xg": 1.75,
+   "g_minus_xg": 0.25
+  },
+  {
+   "player": "Jonathan Viera Ramos",
+   "team": "Las Palmas",
+   "shots": 83,
+   "goals": 6,
+   "xg": 5.76,
+   "g_minus_xg": 0.24
+  },
+  {
+   "player": "Fabio Borini",
+   "team": "Sunderland",
+   "shots": 48,
+   "goals": 4,
+   "xg": 3.78,
+   "g_minus_xg": 0.22
+  },
+  {
+   "player": "Leonardo Carrilho Baptist\u00e3o",
+   "team": "Villarreal",
+   "shots": 32,
+   "goals": 3,
+   "xg": 2.78,
+   "g_minus_xg": 0.22
+  },
+  {
+   "player": "Pedro Eliezer Rodr\u00edguez Ledesma",
+   "team": "Chelsea",
+   "shots": 59,
+   "goals": 7,
+   "xg": 6.78,
+   "g_minus_xg": 0.22
+  },
+  {
+   "player": "Pedro Henrique Konzen Medina da Silva",
+   "team": "Rennes",
+   "shots": 36,
+   "goals": 3,
+   "xg": 2.79,
+   "g_minus_xg": 0.21
+  },
+  {
+   "player": "Mat\u00edas Vecino Falero",
+   "team": "Fiorentina",
+   "shots": 48,
+   "goals": 2,
+   "xg": 1.79,
+   "g_minus_xg": 0.21
+  },
+  {
+   "player": "Mame Biram Diouf",
+   "team": "Stoke City",
+   "shots": 32,
+   "goals": 5,
+   "xg": 4.79,
+   "g_minus_xg": 0.21
+  },
+  {
+   "player": "Toby Alderweireld",
+   "team": "Tottenham Hotspur",
+   "shots": 41,
+   "goals": 4,
+   "xg": 3.83,
+   "g_minus_xg": 0.17
+  },
+  {
+   "player": "Bruno Miguel Borges Fernandes",
+   "team": "Udinese",
+   "shots": 51,
+   "goals": 2,
+   "xg": 1.85,
+   "g_minus_xg": 0.15
+  },
+  {
+   "player": "Antonio Di Gaudio",
+   "team": "Carpi",
+   "shots": 36,
+   "goals": 3,
+   "xg": 2.85,
+   "g_minus_xg": 0.15
+  },
+  {
+   "player": "Roberto Inglese",
+   "team": "Chievo",
+   "shots": 35,
+   "goals": 3,
+   "xg": 2.88,
+   "g_minus_xg": 0.12
+  },
+  {
+   "player": "Xherdan Shaqiri",
+   "team": "Stoke City",
+   "shots": 39,
+   "goals": 3,
+   "xg": 2.89,
+   "g_minus_xg": 0.11
+  },
+  {
+   "player": "Diego da Silva Costa",
+   "team": "Chelsea",
+   "shots": 70,
+   "goals": 12,
+   "xg": 11.9,
+   "g_minus_xg": 0.1
+  },
+  {
+   "player": "Souleymane Camara",
+   "team": "Montpellier",
+   "shots": 47,
+   "goals": 7,
+   "xg": 6.9,
+   "g_minus_xg": 0.1
+  },
+  {
+   "player": "Mauro Mat\u00edas Z\u00e1rate",
+   "team": "Fiorentina",
+   "shots": 40,
+   "goals": 3,
+   "xg": 2.91,
+   "g_minus_xg": 0.09
+  },
+  {
+   "player": "Anderson Hernanes de Carvalho Andrade",
+   "team": "Juventus",
+   "shots": 30,
+   "goals": 1,
+   "xg": 0.93,
+   "g_minus_xg": 0.07
+  },
+  {
+   "player": "Benjamin Jeannot",
+   "team": "Lorient",
+   "shots": 64,
+   "goals": 7,
+   "xg": 6.94,
+   "g_minus_xg": 0.06
+  },
+  {
+   "player": "Robert Brady",
+   "team": "Norwich City",
+   "shots": 54,
+   "goals": 3,
+   "xg": 2.94,
+   "g_minus_xg": 0.06
+  },
+  {
+   "player": "Diego Sebasti\u00e1n Laxalt Su\u00e1rez",
+   "team": "Genoa",
+   "shots": 34,
+   "goals": 3,
+   "xg": 2.94,
+   "g_minus_xg": 0.06
+  },
+  {
+   "player": "Jeremie Frimpong",
+   "team": "Bayer Leverkusen",
+   "shots": 56,
+   "goals": 9,
+   "xg": 8.95,
+   "g_minus_xg": 0.05
+  },
+  {
+   "player": "Yevhen Konoplyanka",
+   "team": "Sevilla",
+   "shots": 50,
+   "goals": 3,
+   "xg": 2.96,
+   "g_minus_xg": 0.04
+  },
+  {
+   "player": "Lucas Nahuel Castro",
+   "team": "Chievo",
+   "shots": 44,
+   "goals": 3,
+   "xg": 2.96,
+   "g_minus_xg": 0.04
+  },
+  {
+   "player": "Rudy Gestede",
+   "team": "Aston Villa",
+   "shots": 63,
+   "goals": 5,
+   "xg": 4.96,
+   "g_minus_xg": 0.04
+  },
+  {
+   "player": "Jordan Ferri",
+   "team": "Lyon",
+   "shots": 32,
+   "goals": 2,
+   "xg": 1.97,
+   "g_minus_xg": 0.03
+  },
+  {
+   "player": "Isaac Ajayi Success",
+   "team": "Granada",
+   "shots": 57,
+   "goals": 6,
+   "xg": 5.99,
+   "g_minus_xg": 0.01
+  },
+  {
+   "player": "Wayne Mark Rooney",
+   "team": "Manchester United",
+   "shots": 70,
+   "goals": 7,
+   "xg": 7.0,
+   "g_minus_xg": -0.0
+  },
+  {
+   "player": "Oliver Kragl",
+   "team": "Frosinone",
+   "shots": 31,
+   "goals": 1,
+   "xg": 1.01,
+   "g_minus_xg": -0.01
+  },
+  {
+   "player": "Gn\u00e9gn\u00e9ri Yaya Tour\u00e9",
+   "team": "Manchester City",
+   "shots": 73,
+   "goals": 5,
+   "xg": 5.01,
+   "g_minus_xg": -0.01
+  },
+  {
+   "player": "Roberto Soldado Rillo",
+   "team": "Villarreal",
+   "shots": 41,
+   "goals": 5,
+   "xg": 5.01,
+   "g_minus_xg": -0.01
+  },
+  {
+   "player": "Adam David Lallana",
+   "team": "Liverpool",
+   "shots": 42,
+   "goals": 4,
+   "xg": 4.07,
+   "g_minus_xg": -0.07
+  },
+  {
+   "player": "Ashley Westwood",
+   "team": "Aston Villa",
+   "shots": 38,
+   "goals": 2,
+   "xg": 2.07,
+   "g_minus_xg": -0.07
+  },
+  {
+   "player": "\u00c1lvaro Cejudo Carmona",
+   "team": "Real Betis",
+   "shots": 36,
+   "goals": 1,
+   "xg": 1.1,
+   "g_minus_xg": -0.1
+  },
+  {
+   "player": "Matt Ritchie",
+   "team": "AFC Bournemouth",
+   "shots": 79,
+   "goals": 4,
+   "xg": 4.1,
+   "g_minus_xg": -0.1
+  },
+  {
+   "player": "Harry Arter",
+   "team": "AFC Bournemouth",
+   "shots": 36,
+   "goals": 1,
+   "xg": 1.11,
+   "g_minus_xg": -0.11
+  },
+  {
+   "player": "Roberto Trashorras Gayoso",
+   "team": "Rayo Vallecano",
+   "shots": 30,
+   "goals": 1,
+   "xg": 1.11,
+   "g_minus_xg": -0.11
+  },
+  {
+   "player": "Nemanja Mati\u0107",
+   "team": "Chelsea",
+   "shots": 34,
+   "goals": 2,
+   "xg": 2.11,
+   "g_minus_xg": -0.11
+  },
+  {
+   "player": "Yann Jouffre",
+   "team": "Lorient",
+   "shots": 38,
+   "goals": 2,
+   "xg": 2.14,
+   "g_minus_xg": -0.14
+  },
+  {
+   "player": "Aleksandar Trajkovski",
+   "team": "Palermo",
+   "shots": 39,
+   "goals": 3,
+   "xg": 3.14,
+   "g_minus_xg": -0.14
+  },
+  {
+   "player": "Luis Alberto Romero Alconchel",
+   "team": "RC Deportivo La Coru\u00f1a",
+   "shots": 79,
+   "goals": 6,
+   "xg": 6.14,
+   "g_minus_xg": -0.14
+  },
+  {
+   "player": "Danny Drinkwater",
+   "team": "Leicester City",
+   "shots": 42,
+   "goals": 2,
+   "xg": 2.15,
+   "g_minus_xg": -0.15
+  },
+  {
+   "player": "Nicol\u00e1s Ladislao Fedor Flores",
+   "team": "Rayo Vallecano",
+   "shots": 42,
+   "goals": 9,
+   "xg": 9.19,
+   "g_minus_xg": -0.19
+  },
+  {
+   "player": "Be\u00f1at Etxebarria Urkiaga",
+   "team": "Athletic Club",
+   "shots": 30,
+   "goals": 1,
+   "xg": 1.21,
+   "g_minus_xg": -0.21
+  },
+  {
+   "player": "Wahbi Khazri",
+   "team": "Bordeaux",
+   "shots": 40,
+   "goals": 5,
+   "xg": 5.21,
+   "g_minus_xg": -0.21
+  },
+  {
+   "player": "Dan Gosling",
+   "team": "AFC Bournemouth",
+   "shots": 40,
+   "goals": 3,
+   "xg": 3.21,
+   "g_minus_xg": -0.21
+  },
+  {
+   "player": "Diego Rigonato Rodrigues",
+   "team": "Stade de Reims",
+   "shots": 35,
+   "goals": 2,
+   "xg": 2.22,
+   "g_minus_xg": -0.22
+  },
+  {
+   "player": "James McClean",
+   "team": "West Bromwich Albion",
+   "shots": 31,
+   "goals": 2,
+   "xg": 2.23,
+   "g_minus_xg": -0.23
+  },
+  {
+   "player": "Craig Gardner",
+   "team": "West Bromwich Albion",
+   "shots": 49,
+   "goals": 3,
+   "xg": 3.24,
+   "g_minus_xg": -0.24
+  },
+  {
+   "player": "Ryad Boudebouz",
+   "team": "Montpellier",
+   "shots": 53,
+   "goals": 2,
+   "xg": 2.25,
+   "g_minus_xg": -0.25
+  },
+  {
+   "player": "Luca Siligardi",
+   "team": "Hellas Verona",
+   "shots": 46,
+   "goals": 2,
+   "xg": 2.26,
+   "g_minus_xg": -0.26
+  },
+  {
+   "player": "Alberto Paloschi",
+   "team": "Chievo",
+   "shots": 38,
+   "goals": 7,
+   "xg": 7.26,
+   "g_minus_xg": -0.26
+  },
+  {
+   "player": "Bakary Sako",
+   "team": "Crystal Palace",
+   "shots": 35,
+   "goals": 2,
+   "xg": 2.27,
+   "g_minus_xg": -0.27
+  },
+  {
+   "player": "Adrien Regattin",
+   "team": "Toulouse",
+   "shots": 33,
+   "goals": 1,
+   "xg": 1.28,
+   "g_minus_xg": -0.28
+  },
+  {
+   "player": "Jordon Ibe",
+   "team": "Liverpool",
+   "shots": 30,
+   "goals": 1,
+   "xg": 1.28,
+   "g_minus_xg": -0.28
+  },
+  {
+   "player": "Yannick Ferreira Carrasco",
+   "team": "Atl\u00e9tico Madrid",
+   "shots": 54,
+   "goals": 4,
+   "xg": 4.29,
+   "g_minus_xg": -0.29
+  },
+  {
+   "player": "Alexandre Lacazette",
+   "team": "Lyon",
+   "shots": 96,
+   "goals": 19,
+   "xg": 19.29,
+   "g_minus_xg": -0.29
+  },
+  {
+   "player": "Marc Albrighton",
+   "team": "Leicester City",
+   "shots": 42,
+   "goals": 2,
+   "xg": 2.3,
+   "g_minus_xg": -0.3
+  },
+  {
+   "player": "Joshua King",
+   "team": "AFC Bournemouth",
+   "shots": 56,
+   "goals": 6,
+   "xg": 6.3,
+   "g_minus_xg": -0.3
+  },
+  {
+   "player": "Iago Aspas Juncal",
+   "team": "Celta Vigo",
+   "shots": 81,
+   "goals": 13,
+   "xg": 13.3,
+   "g_minus_xg": -0.3
+  },
+  {
+   "player": "Carlos Joaqu\u00edn Correa",
+   "team": "Sampdoria",
+   "shots": 35,
+   "goals": 3,
+   "xg": 3.3,
+   "g_minus_xg": -0.3
+  },
+  {
+   "player": "Juan Manuel Mata Garc\u00eda",
+   "team": "Manchester United",
+   "shots": 57,
+   "goals": 5,
+   "xg": 5.31,
+   "g_minus_xg": -0.31
+  },
+  {
+   "player": "Heung-Min Son",
+   "team": "Tottenham Hotspur",
+   "shots": 38,
+   "goals": 4,
+   "xg": 4.36,
+   "g_minus_xg": -0.36
+  },
+  {
+   "player": "Wilfried Zaha",
+   "team": "Crystal Palace",
+   "shots": 33,
+   "goals": 2,
+   "xg": 2.38,
+   "g_minus_xg": -0.38
+  },
+  {
+   "player": "Robert Lewandowski",
+   "team": "Poland",
+   "shots": 35,
+   "goals": 4,
+   "xg": 4.38,
+   "g_minus_xg": -0.38
+  },
+  {
+   "player": "Adrien Thomasson",
+   "team": "Nantes",
+   "shots": 39,
+   "goals": 2,
+   "xg": 2.39,
+   "g_minus_xg": -0.39
+  },
+  {
+   "player": "Marcos Alonso Mendoza",
+   "team": "Fiorentina",
+   "shots": 56,
+   "goals": 3,
+   "xg": 3.39,
+   "g_minus_xg": -0.39
+  },
+  {
+   "player": "Ivan Peri\u0161i\u0107",
+   "team": "Inter Milan",
+   "shots": 71,
+   "goals": 7,
+   "xg": 7.4,
+   "g_minus_xg": -0.4
+  },
+  {
+   "player": "Almen Abdi",
+   "team": "Watford",
+   "shots": 39,
+   "goals": 2,
+   "xg": 2.4,
+   "g_minus_xg": -0.4
+  },
+  {
+   "player": "Franco Dami\u00e1n V\u00e1zquez",
+   "team": "Palermo",
+   "shots": 105,
+   "goals": 7,
+   "xg": 7.42,
+   "g_minus_xg": -0.42
+  },
+  {
+   "player": "Alberto Moreno P\u00e9rez",
+   "team": "Liverpool",
+   "shots": 34,
+   "goals": 1,
+   "xg": 1.44,
+   "g_minus_xg": -0.44
+  },
+  {
+   "player": "Wissam Ben Yedder",
+   "team": "Toulouse",
+   "shots": 89,
+   "goals": 15,
+   "xg": 15.45,
+   "g_minus_xg": -0.45
+  },
+  {
+   "player": "Fran\u00e7ois Kamano",
+   "team": "Bastia",
+   "shots": 41,
+   "goals": 3,
+   "xg": 3.46,
+   "g_minus_xg": -0.46
+  },
+  {
+   "player": "Roque Mesa Quevedo",
+   "team": "Las Palmas",
+   "shots": 33,
+   "goals": 1,
+   "xg": 1.47,
+   "g_minus_xg": -0.47
+  },
+  {
+   "player": "Kevin Gameiro",
+   "team": "Sevilla",
+   "shots": 68,
+   "goals": 12,
+   "xg": 12.48,
+   "g_minus_xg": -0.48
+  },
+  {
+   "player": "Arouna Kon\u00e9",
+   "team": "Everton",
+   "shots": 37,
+   "goals": 5,
+   "xg": 5.48,
+   "g_minus_xg": -0.48
+  },
+  {
+   "player": "\u00c1lvaro Negredo S\u00e1nchez",
+   "team": "Valencia",
+   "shots": 39,
+   "goals": 5,
+   "xg": 5.48,
+   "g_minus_xg": -0.48
+  },
+  {
+   "player": "Arnaldo Antonio Sanabria Ayala",
+   "team": "Sporting Gij\u00f3n",
+   "shots": 51,
+   "goals": 10,
+   "xg": 10.48,
+   "g_minus_xg": -0.48
+  },
+  {
+   "player": "Ibrahim Afellay",
+   "team": "Stoke City",
+   "shots": 39,
+   "goals": 2,
+   "xg": 2.5,
+   "g_minus_xg": -0.5
+  },
+  {
+   "player": "Gerard Moreno Balaguero",
+   "team": "Espanyol",
+   "shots": 53,
+   "goals": 6,
+   "xg": 6.5,
+   "g_minus_xg": -0.5
+  },
+  {
+   "player": "Daniel Olmo Carvajal",
+   "team": "Spain",
+   "shots": 51,
+   "goals": 4,
+   "xg": 4.52,
+   "g_minus_xg": -0.52
+  },
+  {
+   "player": "Lionel Andr\u00e9s Messi Cuccittini",
+   "team": "Argentina",
+   "shots": 57,
+   "goals": 5,
+   "xg": 5.53,
+   "g_minus_xg": -0.53
+  },
+  {
+   "player": "Sergio Gont\u00e1n Gallardo",
+   "team": "Eibar",
+   "shots": 36,
+   "goals": 3,
+   "xg": 3.54,
+   "g_minus_xg": -0.54
+  },
+  {
+   "player": "Danilo Soddimo",
+   "team": "Frosinone",
+   "shots": 43,
+   "goals": 1,
+   "xg": 1.55,
+   "g_minus_xg": -0.55
+  },
+  {
+   "player": "Adem Ljaji\u0107",
+   "team": "Inter Milan",
+   "shots": 39,
+   "goals": 3,
+   "xg": 3.56,
+   "g_minus_xg": -0.56
+  },
+  {
+   "player": "Jos\u00e9 Leonardo Ulloa",
+   "team": "Leicester City",
+   "shots": 32,
+   "goals": 5,
+   "xg": 5.59,
+   "g_minus_xg": -0.59
+  },
+  {
+   "player": "Damjan \u0110okovi\u0107",
+   "team": "Gaz\u00e9lec Ajaccio",
+   "shots": 41,
+   "goals": 2,
+   "xg": 2.61,
+   "g_minus_xg": -0.61
+  },
+  {
+   "player": "Francisco Rom\u00e1n Alarc\u00f3n Su\u00e1rez",
+   "team": "Real Madrid",
+   "shots": 42,
+   "goals": 3,
+   "xg": 3.61,
+   "g_minus_xg": -0.61
+  },
+  {
+   "player": "Alassane Pl\u00e9a",
+   "team": "OGC Nice",
+   "shots": 47,
+   "goals": 6,
+   "xg": 6.62,
+   "g_minus_xg": -0.62
+  },
+  {
+   "player": "Francisco Alc\u00e1cer Garc\u00eda",
+   "team": "Valencia",
+   "shots": 60,
+   "goals": 11,
+   "xg": 11.64,
+   "g_minus_xg": -0.64
+  },
+  {
+   "player": "Johan Audel",
+   "team": "Nantes",
+   "shots": 32,
+   "goals": 2,
+   "xg": 2.64,
+   "g_minus_xg": -0.64
+  },
+  {
+   "player": "Jonathan Walters",
+   "team": "Stoke City",
+   "shots": 33,
+   "goals": 5,
+   "xg": 5.65,
+   "g_minus_xg": -0.65
+  },
+  {
+   "player": "Jonathas Cristian de Jesus",
+   "team": "Real Sociedad",
+   "shots": 58,
+   "goals": 7,
+   "xg": 7.66,
+   "g_minus_xg": -0.66
+  },
+  {
+   "player": "Joseph Alfred Duncan",
+   "team": "Sassuolo",
+   "shots": 39,
+   "goals": 1,
+   "xg": 1.68,
+   "g_minus_xg": -0.68
+  },
+  {
+   "player": "Keita Bald\u00e9 Diao",
+   "team": "Lazio",
+   "shots": 63,
+   "goals": 4,
+   "xg": 4.7,
+   "g_minus_xg": -0.7
+  },
+  {
+   "player": "Khalid Bouta\u00efb",
+   "team": "Gaz\u00e9lec Ajaccio",
+   "shots": 52,
+   "goals": 5,
+   "xg": 5.7,
+   "g_minus_xg": -0.7
+  },
+  {
+   "player": "Emre Can",
+   "team": "Liverpool",
+   "shots": 31,
+   "goals": 1,
+   "xg": 1.71,
+   "g_minus_xg": -0.71
+  },
+  {
+   "player": "Riccardo Montolivo",
+   "team": "AC Milan",
+   "shots": 30,
+   "goals": 0,
+   "xg": 0.73,
+   "g_minus_xg": -0.73
+  },
+  {
+   "player": "Sergi Darder Moll",
+   "team": "Lyon",
+   "shots": 31,
+   "goals": 2,
+   "xg": 2.75,
+   "g_minus_xg": -0.75
+  },
+  {
+   "player": "John Tshibumbu",
+   "team": "Gaz\u00e9lec Ajaccio",
+   "shots": 32,
+   "goals": 3,
+   "xg": 3.75,
+   "g_minus_xg": -0.75
+  },
+  {
+   "player": "Ciro Immobile",
+   "team": "Torino",
+   "shots": 34,
+   "goals": 3,
+   "xg": 3.75,
+   "g_minus_xg": -0.75
+  },
+  {
+   "player": "Geoffrey Kondogbia",
+   "team": "Inter Milan",
+   "shots": 38,
+   "goals": 1,
+   "xg": 1.76,
+   "g_minus_xg": -0.76
+  },
+  {
+   "player": "Cheikhou Kouyat\u00e9",
+   "team": "West Ham United",
+   "shots": 46,
+   "goals": 5,
+   "xg": 5.76,
+   "g_minus_xg": -0.76
+  },
+  {
+   "player": "Federico Bernardeschi",
+   "team": "Fiorentina",
+   "shots": 54,
+   "goals": 2,
+   "xg": 2.77,
+   "g_minus_xg": -0.77
+  },
+  {
+   "player": "Jimmy Briand",
+   "team": "Guingamp",
+   "shots": 64,
+   "goals": 7,
+   "xg": 7.77,
+   "g_minus_xg": -0.77
+  },
+  {
+   "player": "Riccardo Saponara",
+   "team": "Empoli",
+   "shots": 72,
+   "goals": 5,
+   "xg": 5.78,
+   "g_minus_xg": -0.78
+  },
+  {
+   "player": "Victor Wanyama",
+   "team": "Southampton",
+   "shots": 31,
+   "goals": 1,
+   "xg": 1.78,
+   "g_minus_xg": -0.78
+  },
+  {
+   "player": "Leandro Bacuna",
+   "team": "Aston Villa",
+   "shots": 32,
+   "goals": 1,
+   "xg": 1.79,
+   "g_minus_xg": -0.79
+  },
+  {
+   "player": "Florent Balmont",
+   "team": "Lille",
+   "shots": 30,
+   "goals": 0,
+   "xg": 0.79,
+   "g_minus_xg": -0.79
+  },
+  {
+   "player": "\u00c1lvaro Borja Morata Mart\u00edn",
+   "team": "Juventus",
+   "shots": 48,
+   "goals": 6,
+   "xg": 6.8,
+   "g_minus_xg": -0.8
+  },
+  {
+   "player": "Marek Ham\u0161\u00edk",
+   "team": "Napoli",
+   "shots": 82,
+   "goals": 5,
+   "xg": 5.8,
+   "g_minus_xg": -0.8
+  },
+  {
+   "player": "M''Baye Babacar Niang",
+   "team": "AC Milan",
+   "shots": 36,
+   "goals": 3,
+   "xg": 3.82,
+   "g_minus_xg": -0.82
+  },
+  {
+   "player": "Romain Hamouma",
+   "team": "Saint-\u00c9tienne",
+   "shots": 38,
+   "goals": 3,
+   "xg": 3.84,
+   "g_minus_xg": -0.84
+  },
+  {
+   "player": "Aleksandar Tonev",
+   "team": "Frosinone",
+   "shots": 32,
+   "goals": 0,
+   "xg": 0.85,
+   "g_minus_xg": -0.85
+  },
+  {
+   "player": "Fernando Llorente Torres",
+   "team": "Sevilla",
+   "shots": 31,
+   "goals": 4,
+   "xg": 4.85,
+   "g_minus_xg": -0.85
+  },
+  {
+   "player": "Ross Barkley",
+   "team": "Everton",
+   "shots": 93,
+   "goals": 6,
+   "xg": 6.86,
+   "g_minus_xg": -0.86
+  },
+  {
+   "player": "Pedro Le\u00f3n S\u00e1nchez Gil",
+   "team": "Getafe",
+   "shots": 43,
+   "goals": 2,
+   "xg": 2.86,
+   "g_minus_xg": -0.86
+  },
+  {
+   "player": "Idrissa Gana Gueye",
+   "team": "Aston Villa",
+   "shots": 30,
+   "goals": 0,
+   "xg": 0.88,
+   "g_minus_xg": -0.88
+  },
+  {
+   "player": "Emmanuel Agyemang-Badu",
+   "team": "Udinese",
+   "shots": 41,
+   "goals": 4,
+   "xg": 4.89,
+   "g_minus_xg": -0.89
+  },
+  {
+   "player": "Gilles Sunu",
+   "team": "Angers",
+   "shots": 46,
+   "goals": 2,
+   "xg": 2.91,
+   "g_minus_xg": -0.91
+  },
+  {
+   "player": "Jefferson Andr\u00e9s Lerma Sol\u00eds",
+   "team": "Levante UD",
+   "shots": 37,
+   "goals": 1,
+   "xg": 1.92,
+   "g_minus_xg": -0.92
+  },
+  {
+   "player": "Mounir Obbadi",
+   "team": "Lille",
+   "shots": 31,
+   "goals": 1,
+   "xg": 1.94,
+   "g_minus_xg": -0.94
+  },
+  {
+   "player": "Armindo Tu\u00e9 Na Bangna",
+   "team": "Real Sociedad",
+   "shots": 48,
+   "goals": 2,
+   "xg": 2.94,
+   "g_minus_xg": -0.94
+  },
+  {
+   "player": "Neymar da Silva Santos Junior",
+   "team": "Barcelona",
+   "shots": 116,
+   "goals": 19,
+   "xg": 19.94,
+   "g_minus_xg": -0.94
+  },
+  {
+   "player": "Saido Berahino",
+   "team": "West Bromwich Albion",
+   "shots": 34,
+   "goals": 4,
+   "xg": 4.95,
+   "g_minus_xg": -0.95
+  },
+  {
+   "player": "Manuel Pucciarelli",
+   "team": "Empoli",
+   "shots": 58,
+   "goals": 6,
+   "xg": 6.95,
+   "g_minus_xg": -0.95
+  },
+  {
+   "player": "Ryder Matos Santos",
+   "team": "Carpi",
+   "shots": 30,
+   "goals": 2,
+   "xg": 2.95,
+   "g_minus_xg": -0.95
+  },
+  {
+   "player": "David Ducourtioux",
+   "team": "Gaz\u00e9lec Ajaccio",
+   "shots": 30,
+   "goals": 0,
+   "xg": 0.96,
+   "g_minus_xg": -0.96
+  },
+  {
+   "player": "Nolan Roux",
+   "team": "Saint-\u00c9tienne",
+   "shots": 58,
+   "goals": 8,
+   "xg": 8.96,
+   "g_minus_xg": -0.96
+  },
+  {
+   "player": "Domenico Berardi",
+   "team": "Sassuolo",
+   "shots": 83,
+   "goals": 4,
+   "xg": 4.96,
+   "g_minus_xg": -0.96
+  },
+  {
+   "player": "Olivier Giroud",
+   "team": "France",
+   "shots": 36,
+   "goals": 4,
+   "xg": 4.97,
+   "g_minus_xg": -0.97
+  },
+  {
+   "player": "Raheem Sterling",
+   "team": "Manchester City",
+   "shots": 51,
+   "goals": 6,
+   "xg": 6.98,
+   "g_minus_xg": -0.98
+  },
+  {
+   "player": "Kolbeinn Sig\u00fe\u00f3rsson",
+   "team": "Nantes",
+   "shots": 34,
+   "goals": 3,
+   "xg": 4.02,
+   "g_minus_xg": -1.02
+  },
+  {
+   "player": "Fabio Quagliarella",
+   "team": "Torino",
+   "shots": 49,
+   "goals": 4,
+   "xg": 5.02,
+   "g_minus_xg": -1.02
+  },
+  {
+   "player": "Seko Fofana",
+   "team": "Bastia",
+   "shots": 33,
+   "goals": 1,
+   "xg": 2.04,
+   "g_minus_xg": -1.04
+  },
+  {
+   "player": "Jasmin Kurti\u010d",
+   "team": "Atalanta",
+   "shots": 41,
+   "goals": 2,
+   "xg": 3.08,
+   "g_minus_xg": -1.08
+  },
+  {
+   "player": "Romelu Lukaku Menama",
+   "team": "Everton",
+   "shots": 114,
+   "goals": 17,
+   "xg": 18.1,
+   "g_minus_xg": -1.1
+  },
+  {
+   "player": "Adri\u00e1n Embarba Bl\u00e1zquez",
+   "team": "Rayo Vallecano",
+   "shots": 40,
+   "goals": 2,
+   "xg": 3.13,
+   "g_minus_xg": -1.13
+  },
+  {
+   "player": "Corentin Jean",
+   "team": "Troyes",
+   "shots": 55,
+   "goals": 3,
+   "xg": 4.14,
+   "g_minus_xg": -1.14
+  },
+  {
+   "player": "Sergej Milinkovi\u0107-Savi\u0107",
+   "team": "Lazio",
+   "shots": 36,
+   "goals": 1,
+   "xg": 2.14,
+   "g_minus_xg": -1.14
+  },
+  {
+   "player": "Lucas Rodrigues Moura da Silva",
+   "team": "Paris Saint-Germain",
+   "shots": 61,
+   "goals": 8,
+   "xg": 9.21,
+   "g_minus_xg": -1.21
+  },
+  {
+   "player": "Jason Puncheon",
+   "team": "Crystal Palace",
+   "shots": 53,
+   "goals": 2,
+   "xg": 3.27,
+   "g_minus_xg": -1.27
+  },
+  {
+   "player": "Jacques Zoua Daogari",
+   "team": "Gaz\u00e9lec Ajaccio",
+   "shots": 47,
+   "goals": 3,
+   "xg": 4.28,
+   "g_minus_xg": -1.28
+  },
+  {
+   "player": "Mattia Destro",
+   "team": "Bologna",
+   "shots": 64,
+   "goals": 6,
+   "xg": 7.29,
+   "g_minus_xg": -1.29
+  },
+  {
+   "player": "Jos\u00e9 Manuel Jurado Mar\u00edn",
+   "team": "Watford",
+   "shots": 36,
+   "goals": 0,
+   "xg": 1.3,
+   "g_minus_xg": -1.3
+  },
+  {
+   "player": "Alen Halilovi\u0107",
+   "team": "Sporting Gij\u00f3n",
+   "shots": 59,
+   "goals": 3,
+   "xg": 4.3,
+   "g_minus_xg": -1.3
+  },
+  {
+   "player": "Jonjo Shelvey",
+   "team": "Swansea City",
+   "shots": 34,
+   "goals": 0,
+   "xg": 1.35,
+   "g_minus_xg": -1.35
+  },
+  {
+   "player": "Pedro Mosquera Parada",
+   "team": "RC Deportivo La Coru\u00f1a",
+   "shots": 30,
+   "goals": 0,
+   "xg": 1.35,
+   "g_minus_xg": -1.35
+  },
+  {
+   "player": "Oscar dos Santos Emboaba J\u00fanior",
+   "team": "Chelsea",
+   "shots": 49,
+   "goals": 2,
+   "xg": 3.36,
+   "g_minus_xg": -1.36
+  },
+  {
+   "player": "Paul Pogba",
+   "team": "Juventus",
+   "shots": 122,
+   "goals": 7,
+   "xg": 8.37,
+   "g_minus_xg": -1.37
+  },
+  {
+   "player": "Nathaniel Edwin Clyne",
+   "team": "Liverpool",
+   "shots": 31,
+   "goals": 1,
+   "xg": 2.43,
+   "g_minus_xg": -1.43
+  },
+  {
+   "player": "Saphir Sliti Ta\u00efder",
+   "team": "Bologna",
+   "shots": 33,
+   "goals": 0,
+   "xg": 1.43,
+   "g_minus_xg": -1.43
+  },
+  {
+   "player": "K\u00e9vin Monnet-Paquet",
+   "team": "Saint-\u00c9tienne",
+   "shots": 44,
+   "goals": 2,
+   "xg": 3.43,
+   "g_minus_xg": -1.43
+  },
+  {
+   "player": "Luca Cigarini",
+   "team": "Atalanta",
+   "shots": 42,
+   "goals": 1,
+   "xg": 2.46,
+   "g_minus_xg": -1.46
+  },
+  {
+   "player": "Mario Barwuah Balotelli",
+   "team": "AC Milan",
+   "shots": 42,
+   "goals": 1,
+   "xg": 2.46,
+   "g_minus_xg": -1.46
+  },
+  {
+   "player": "Mathieu Valbuena",
+   "team": "Lyon",
+   "shots": 41,
+   "goals": 1,
+   "xg": 2.47,
+   "g_minus_xg": -1.47
+  },
+  {
+   "player": "Jos\u00e9 Mar\u00eda Callej\u00f3n Bueno",
+   "team": "Napoli",
+   "shots": 64,
+   "goals": 7,
+   "xg": 8.49,
+   "g_minus_xg": -1.49
+  },
+  {
+   "player": "Baf\u00e9timbi Gomis",
+   "team": "Swansea City",
+   "shots": 58,
+   "goals": 5,
+   "xg": 6.5,
+   "g_minus_xg": -1.5
+  },
+  {
+   "player": "Vincent Bessat",
+   "team": "Stade Malherbe Caen",
+   "shots": 30,
+   "goals": 0,
+   "xg": 1.51,
+   "g_minus_xg": -1.51
+  },
+  {
+   "player": "Duje \u010cop",
+   "team": "M\u00e1laga",
+   "shots": 48,
+   "goals": 6,
+   "xg": 7.52,
+   "g_minus_xg": -1.52
+  },
+  {
+   "player": "Aleksandar Mitrovi\u0107",
+   "team": "Serbia",
+   "shots": 36,
+   "goals": 3,
+   "xg": 4.53,
+   "g_minus_xg": -1.53
+  },
+  {
+   "player": "Romelu Lukaku Menama",
+   "team": "Belgium",
+   "shots": 42,
+   "goals": 7,
+   "xg": 8.54,
+   "g_minus_xg": -1.54
+  },
+  {
+   "player": "Fabio Quagliarella",
+   "team": "Sampdoria",
+   "shots": 51,
+   "goals": 3,
+   "xg": 4.55,
+   "g_minus_xg": -1.55
+  },
+  {
+   "player": "Mesut \u00d6zil",
+   "team": "Arsenal",
+   "shots": 49,
+   "goals": 6,
+   "xg": 7.56,
+   "g_minus_xg": -1.56
+  },
+  {
+   "player": "Kai Havertz",
+   "team": "Germany",
+   "shots": 33,
+   "goals": 4,
+   "xg": 5.58,
+   "g_minus_xg": -1.58
+  },
+  {
+   "player": "Jean Micha\u00ebl Seri",
+   "team": "OGC Nice",
+   "shots": 51,
+   "goals": 3,
+   "xg": 4.62,
+   "g_minus_xg": -1.62
+  },
+  {
+   "player": "V\u00edctor Rodr\u00edguez Romero",
+   "team": "Getafe",
+   "shots": 45,
+   "goals": 2,
+   "xg": 3.63,
+   "g_minus_xg": -1.63
+  },
+  {
+   "player": "Memphis Depay",
+   "team": "Netherlands",
+   "shots": 39,
+   "goals": 3,
+   "xg": 4.65,
+   "g_minus_xg": -1.65
+  },
+  {
+   "player": "Sa\u00fal Berj\u00f3n P\u00e9rez",
+   "team": "Eibar",
+   "shots": 30,
+   "goals": 1,
+   "xg": 2.65,
+   "g_minus_xg": -1.65
+  },
+  {
+   "player": "Juan Ignacio G\u00f3mez Taleb",
+   "team": "Hellas Verona",
+   "shots": 36,
+   "goals": 1,
+   "xg": 2.72,
+   "g_minus_xg": -1.72
+  },
+  {
+   "player": "Fabi\u00e1n Ariel Orellana Valenzuela",
+   "team": "Celta Vigo",
+   "shots": 76,
+   "goals": 6,
+   "xg": 7.76,
+   "g_minus_xg": -1.76
+  },
+  {
+   "player": "Yohan Cabaye",
+   "team": "Crystal Palace",
+   "shots": 65,
+   "goals": 2,
+   "xg": 3.78,
+   "g_minus_xg": -1.78
+  },
+  {
+   "player": "Erik Lamela",
+   "team": "Tottenham Hotspur",
+   "shots": 59,
+   "goals": 5,
+   "xg": 6.78,
+   "g_minus_xg": -1.78
+  },
+  {
+   "player": "Jorge And\u00fajar Moreno",
+   "team": "Sevilla",
+   "shots": 32,
+   "goals": 1,
+   "xg": 2.79,
+   "g_minus_xg": -1.79
+  },
+  {
+   "player": "Jonas Hofmann",
+   "team": "Bayer Leverkusen",
+   "shots": 62,
+   "goals": 4,
+   "xg": 5.86,
+   "g_minus_xg": -1.86
+  },
+  {
+   "player": "Marco Parolo",
+   "team": "Lazio",
+   "shots": 56,
+   "goals": 3,
+   "xg": 4.87,
+   "g_minus_xg": -1.87
+  },
+  {
+   "player": "Sadio Man\u00e9",
+   "team": "Southampton",
+   "shots": 85,
+   "goals": 11,
+   "xg": 12.95,
+   "g_minus_xg": -1.95
+  },
+  {
+   "player": "Giacomo Bonaventura",
+   "team": "AC Milan",
+   "shots": 106,
+   "goals": 6,
+   "xg": 7.96,
+   "g_minus_xg": -1.96
+  },
+  {
+   "player": "Mustapha Yatabar\u00e9",
+   "team": "Montpellier",
+   "shots": 33,
+   "goals": 4,
+   "xg": 5.97,
+   "g_minus_xg": -1.97
+  },
+  {
+   "player": "Antoine Griezmann",
+   "team": "France",
+   "shots": 44,
+   "goals": 2,
+   "xg": 4.05,
+   "g_minus_xg": -2.05
+  },
+  {
+   "player": "Daniel Wass",
+   "team": "Celta Vigo",
+   "shots": 49,
+   "goals": 2,
+   "xg": 4.05,
+   "g_minus_xg": -2.05
+  },
+  {
+   "player": "Theo Walcott",
+   "team": "Arsenal",
+   "shots": 46,
+   "goals": 5,
+   "xg": 7.05,
+   "g_minus_xg": -2.05
+  },
+  {
+   "player": "Stevan Joveti\u0107",
+   "team": "Inter Milan",
+   "shots": 69,
+   "goals": 5,
+   "xg": 7.07,
+   "g_minus_xg": -2.07
+  },
+  {
+   "player": "Guido Marcelo Carrillo",
+   "team": "AS Monaco",
+   "shots": 48,
+   "goals": 4,
+   "xg": 6.08,
+   "g_minus_xg": -2.08
+  },
+  {
+   "player": "Marco Asensio Willemsen",
+   "team": "Espanyol",
+   "shots": 59,
+   "goals": 4,
+   "xg": 6.15,
+   "g_minus_xg": -2.15
+  },
+  {
+   "player": "Sergio Ezequiel Ara\u00fajo",
+   "team": "Las Palmas",
+   "shots": 61,
+   "goals": 5,
+   "xg": 7.15,
+   "g_minus_xg": -2.15
+  },
+  {
+   "player": "Rub\u00e9n Pardo Guti\u00e9rrez",
+   "team": "Real Sociedad",
+   "shots": 37,
+   "goals": 0,
+   "xg": 2.15,
+   "g_minus_xg": -2.15
+  },
+  {
+   "player": "Claudio Beauvue",
+   "team": "Lyon",
+   "shots": 63,
+   "goals": 4,
+   "xg": 6.16,
+   "g_minus_xg": -2.16
+  },
+  {
+   "player": "Jos\u00e9 Luis Garc\u00eda del Pozo",
+   "team": "M\u00e1laga",
+   "shots": 36,
+   "goals": 0,
+   "xg": 2.2,
+   "g_minus_xg": -2.2
+  },
+  {
+   "player": "Josef Alexander Mart\u00ednez Mencia",
+   "team": "Torino",
+   "shots": 35,
+   "goals": 3,
+   "xg": 5.21,
+   "g_minus_xg": -2.21
+  },
+  {
+   "player": "Antonio Candreva",
+   "team": "Lazio",
+   "shots": 82,
+   "goals": 4,
+   "xg": 6.22,
+   "g_minus_xg": -2.22
+  },
+  {
+   "player": "St\u00e9phane Darbion",
+   "team": "Troyes",
+   "shots": 31,
+   "goals": 1,
+   "xg": 3.23,
+   "g_minus_xg": -2.23
+  },
+  {
+   "player": "Giovanni-Guy Yann Sio",
+   "team": "Rennes",
+   "shots": 70,
+   "goals": 7,
+   "xg": 9.24,
+   "g_minus_xg": -2.24
+  },
+  {
+   "player": "Jerry Uche Mbakogu",
+   "team": "Carpi",
+   "shots": 32,
+   "goals": 1,
+   "xg": 3.3,
+   "g_minus_xg": -2.3
+  },
+  {
+   "player": "Diafra Sakho",
+   "team": "West Ham United",
+   "shots": 46,
+   "goals": 5,
+   "xg": 7.36,
+   "g_minus_xg": -2.36
+  },
+  {
+   "player": "Christian Benteke Liolo",
+   "team": "Liverpool",
+   "shots": 63,
+   "goals": 8,
+   "xg": 10.37,
+   "g_minus_xg": -2.37
+  },
+  {
+   "player": "Tongo Hamed Doumbia",
+   "team": "Toulouse",
+   "shots": 32,
+   "goals": 1,
+   "xg": 3.41,
+   "g_minus_xg": -2.41
+  },
+  {
+   "player": "Nicolas de Roussel de Pr\u00e9ville",
+   "team": "Stade de Reims",
+   "shots": 91,
+   "goals": 6,
+   "xg": 8.45,
+   "g_minus_xg": -2.45
+  },
+  {
+   "player": "Etienne Capoue",
+   "team": "Watford",
+   "shots": 35,
+   "goals": 0,
+   "xg": 2.47,
+   "g_minus_xg": -2.47
+  },
+  {
+   "player": "Alejandro Bedoya",
+   "team": "Nantes",
+   "shots": 46,
+   "goals": 3,
+   "xg": 5.55,
+   "g_minus_xg": -2.55
+  },
+  {
+   "player": "Rodrigo Moreno Machado",
+   "team": "Valencia",
+   "shots": 38,
+   "goals": 2,
+   "xg": 4.6,
+   "g_minus_xg": -2.6
+  },
+  {
+   "player": "Odion Jude Ighalo",
+   "team": "Watford",
+   "shots": 111,
+   "goals": 15,
+   "xg": 17.63,
+   "g_minus_xg": -2.63
+  },
+  {
+   "player": "Moussa Sissoko",
+   "team": "Newcastle United",
+   "shots": 39,
+   "goals": 1,
+   "xg": 3.65,
+   "g_minus_xg": -2.65
+  },
+  {
+   "player": "Marko Arnautovi\u0107",
+   "team": "Stoke City",
+   "shots": 69,
+   "goals": 8,
+   "xg": 10.66,
+   "g_minus_xg": -2.66
+  },
+  {
+   "player": "Cristiano Ronaldo dos Santos Aveiro",
+   "team": "Portugal",
+   "shots": 64,
+   "goals": 5,
+   "xg": 7.67,
+   "g_minus_xg": -2.67
+  },
+  {
+   "player": "Juraj Kucka",
+   "team": "AC Milan",
+   "shots": 51,
+   "goals": 1,
+   "xg": 3.71,
+   "g_minus_xg": -2.71
+  },
+  {
+   "player": "Keisuke Honda",
+   "team": "AC Milan",
+   "shots": 48,
+   "goals": 1,
+   "xg": 3.73,
+   "g_minus_xg": -2.73
+  },
+  {
+   "player": "Hakan \u00c7alhano\u011flu",
+   "team": "Bayer Leverkusen",
+   "shots": 84,
+   "goals": 2,
+   "xg": 4.75,
+   "g_minus_xg": -2.75
+  },
+  {
+   "player": "\u00c9ric Bauth\u00e9ac",
+   "team": "Lille",
+   "shots": 54,
+   "goals": 2,
+   "xg": 4.75,
+   "g_minus_xg": -2.75
+  },
+  {
+   "player": "Jes\u00fas Navas Gonz\u00e1lez",
+   "team": "Manchester City",
+   "shots": 31,
+   "goals": 0,
+   "xg": 2.77,
+   "g_minus_xg": -2.77
+  },
+  {
+   "player": "Antonio Di Natale",
+   "team": "Udinese",
+   "shots": 31,
+   "goals": 1,
+   "xg": 3.81,
+   "g_minus_xg": -2.81
+  },
+  {
+   "player": "Andy Delort",
+   "team": "Stade Malherbe Caen",
+   "shots": 112,
+   "goals": 7,
+   "xg": 9.81,
+   "g_minus_xg": -2.81
+  },
+  {
+   "player": "Shinji Okazaki",
+   "team": "Leicester City",
+   "shots": 44,
+   "goals": 5,
+   "xg": 7.97,
+   "g_minus_xg": -2.97
+  },
+  {
+   "player": "Andrea Belotti",
+   "team": "Torino",
+   "shots": 69,
+   "goals": 8,
+   "xg": 10.98,
+   "g_minus_xg": -2.98
+  },
+  {
+   "player": "Diego Alejandro Rolan Silva",
+   "team": "Bordeaux",
+   "shots": 45,
+   "goals": 5,
+   "xg": 8.08,
+   "g_minus_xg": -3.08
+  },
+  {
+   "player": "Carlos Alberto Vela Garrido",
+   "team": "Real Sociedad",
+   "shots": 61,
+   "goals": 5,
+   "xg": 8.11,
+   "g_minus_xg": -3.11
+  },
+  {
+   "player": "Gadji Celi Carmen Junior Tallo",
+   "team": "Lille",
+   "shots": 36,
+   "goals": 0,
+   "xg": 3.17,
+   "g_minus_xg": -3.17
+  },
+  {
+   "player": "Victor Okoh Boniface",
+   "team": "Bayer Leverkusen",
+   "shots": 77,
+   "goals": 10,
+   "xg": 13.18,
+   "g_minus_xg": -3.18
+  },
+  {
+   "player": "Wilfried Guemiand Bony",
+   "team": "Manchester City",
+   "shots": 60,
+   "goals": 4,
+   "xg": 7.29,
+   "g_minus_xg": -3.29
+  },
+  {
+   "player": "Neymar da Silva Santos Junior",
+   "team": "Brazil",
+   "shots": 38,
+   "goals": 3,
+   "xg": 6.34,
+   "g_minus_xg": -3.34
+  },
+  {
+   "player": "Aleksandar Mitrovi\u0107",
+   "team": "Newcastle United",
+   "shots": 78,
+   "goals": 7,
+   "xg": 10.41,
+   "g_minus_xg": -3.41
+  },
+  {
+   "player": "Nikola Kalini\u0107",
+   "team": "Fiorentina",
+   "shots": 73,
+   "goals": 12,
+   "xg": 15.42,
+   "g_minus_xg": -3.42
+  },
+  {
+   "player": "Memphis Depay",
+   "team": "Manchester United",
+   "shots": 56,
+   "goals": 2,
+   "xg": 5.47,
+   "g_minus_xg": -3.47
+  },
+  {
+   "player": "Stefan Kie\u00dfling",
+   "team": "Bayer Leverkusen",
+   "shots": 40,
+   "goals": 5,
+   "xg": 8.58,
+   "g_minus_xg": -3.58
+  },
+  {
+   "player": "Aaron Ramsey",
+   "team": "Arsenal",
+   "shots": 67,
+   "goals": 5,
+   "xg": 8.66,
+   "g_minus_xg": -3.66
+  },
+  {
+   "player": "Michy Batshuayi Tunga",
+   "team": "Olympique de Marseille",
+   "shots": 83,
+   "goals": 9,
+   "xg": 12.84,
+   "g_minus_xg": -3.84
+  },
+  {
+   "player": "Martin Braithwaite Christensen",
+   "team": "Toulouse",
+   "shots": 105,
+   "goals": 9,
+   "xg": 13.22,
+   "g_minus_xg": -4.22
+  },
+  {
+   "player": "\u00c1lvaro V\u00e1zquez Garc\u00eda",
+   "team": "Getafe",
+   "shots": 47,
+   "goals": 4,
+   "xg": 8.26,
+   "g_minus_xg": -4.26
+  },
+  {
+   "player": "Luca Toni",
+   "team": "Hellas Verona",
+   "shots": 58,
+   "goals": 3,
+   "xg": 7.3,
+   "g_minus_xg": -4.3
+  },
+  {
+   "player": "Cameron Jerome",
+   "team": "Norwich City",
+   "shots": 49,
+   "goals": 3,
+   "xg": 8.21,
+   "g_minus_xg": -5.21
+  },
+  {
+   "player": "Giampaolo Pazzini",
+   "team": "Hellas Verona",
+   "shots": 76,
+   "goals": 3,
+   "xg": 8.39,
+   "g_minus_xg": -5.39
+  },
+  {
+   "player": "Edin D\u017eeko",
+   "team": "AS Roma",
+   "shots": 86,
+   "goals": 6,
+   "xg": 12.13,
+   "g_minus_xg": -6.13
+  }
+ ],
+ "teams_international": [
+  {
+   "team": "England",
+   "shots": 293,
+   "goals": 38,
+   "xg": 30.55,
+   "g_minus_xg": 7.45
+  },
+  {
+   "team": "Switzerland",
+   "shots": 217,
+   "goals": 26,
+   "xg": 20.15,
+   "g_minus_xg": 5.85
+  },
+  {
+   "team": "Equatorial Guinea",
+   "shots": 30,
+   "goals": 9,
+   "xg": 4.05,
+   "g_minus_xg": 4.95
+  },
+  {
+   "team": "Netherlands",
+   "shots": 177,
+   "goals": 26,
+   "xg": 21.18,
+   "g_minus_xg": 4.82
+  },
+  {
+   "team": "Colombia",
+   "shots": 117,
+   "goals": 15,
+   "xg": 10.97,
+   "g_minus_xg": 4.03
+  },
+  {
+   "team": "Russia",
+   "shots": 73,
+   "goals": 10,
+   "xg": 6.04,
+   "g_minus_xg": 3.96
+  },
+  {
+   "team": "Croatia",
+   "shots": 273,
+   "goals": 28,
+   "xg": 24.5,
+   "g_minus_xg": 3.5
+  },
+  {
+   "team": "Ghana",
+   "shots": 47,
+   "goals": 8,
+   "xg": 5.17,
+   "g_minus_xg": 2.83
+  },
+  {
+   "team": "Senegal",
+   "shots": 122,
+   "goals": 16,
+   "xg": 13.24,
+   "g_minus_xg": 2.76
+  },
+  {
+   "team": "Cameroon",
+   "shots": 65,
+   "goals": 8,
+   "xg": 5.94,
+   "g_minus_xg": 2.06
+  },
+  {
+   "team": "Japan",
+   "shots": 87,
+   "goals": 10,
+   "xg": 7.95,
+   "g_minus_xg": 2.05
+  },
+  {
+   "team": "South Korea",
+   "shots": 82,
+   "goals": 8,
+   "xg": 5.97,
+   "g_minus_xg": 2.03
+  },
+  {
+   "team": "Costa Rica",
+   "shots": 47,
+   "goals": 5,
+   "xg": 3.14,
+   "g_minus_xg": 1.86
+  },
+  {
+   "team": "Panama",
+   "shots": 74,
+   "goals": 7,
+   "xg": 5.35,
+   "g_minus_xg": 1.65
+  },
+  {
+   "team": "Angola",
+   "shots": 53,
+   "goals": 8,
+   "xg": 6.47,
+   "g_minus_xg": 1.53
+  },
+  {
+   "team": "Mozambique",
+   "shots": 27,
+   "goals": 3,
+   "xg": 1.6,
+   "g_minus_xg": 1.4
+  },
+  {
+   "team": "Venezuela",
+   "shots": 55,
+   "goals": 6,
+   "xg": 4.74,
+   "g_minus_xg": 1.26
+  },
+  {
+   "team": "Italy",
+   "shots": 171,
+   "goals": 15,
+   "xg": 14.26,
+   "g_minus_xg": 0.74
+  },
+  {
+   "team": "Cape Verde Islands",
+   "shots": 74,
+   "goals": 7,
+   "xg": 6.28,
+   "g_minus_xg": 0.72
+  },
+  {
+   "team": "Albania",
+   "shots": 32,
+   "goals": 3,
+   "xg": 2.3,
+   "g_minus_xg": 0.7
+  },
+  {
+   "team": "Zambia",
+   "shots": 25,
+   "goals": 2,
+   "xg": 1.53,
+   "g_minus_xg": 0.47
+  },
+  {
+   "team": "Tanzania",
+   "shots": 12,
+   "goals": 1,
+   "xg": 0.59,
+   "g_minus_xg": 0.41
+  },
+  {
+   "team": "Hungary",
+   "shots": 50,
+   "goals": 5,
+   "xg": 4.6,
+   "g_minus_xg": 0.4
+  },
+  {
+   "team": "Paraguay",
+   "shots": 43,
+   "goals": 3,
+   "xg": 2.73,
+   "g_minus_xg": 0.27
+  },
+  {
+   "team": "Spain",
+   "shots": 357,
+   "goals": 38,
+   "xg": 37.74,
+   "g_minus_xg": 0.26
+  },
+  {
+   "team": "Austria",
+   "shots": 102,
+   "goals": 10,
+   "xg": 9.81,
+   "g_minus_xg": 0.19
+  },
+  {
+   "team": "Saudi Arabia",
+   "shots": 62,
+   "goals": 4,
+   "xg": 3.81,
+   "g_minus_xg": 0.19
+  },
+  {
+   "team": "Turkey",
+   "shots": 113,
+   "goals": 9,
+   "xg": 8.87,
+   "g_minus_xg": 0.13
+  },
+  {
+   "team": "Bolivia",
+   "shots": 17,
+   "goals": 1,
+   "xg": 0.97,
+   "g_minus_xg": 0.03
+  },
+  {
+   "team": "Uruguay",
+   "shots": 181,
+   "goals": 19,
+   "xg": 19.12,
+   "g_minus_xg": -0.12
+  },
+  {
+   "team": "Ukraine",
+   "shots": 90,
+   "goals": 8,
+   "xg": 8.14,
+   "g_minus_xg": -0.14
+  },
+  {
+   "team": "C\u00f4te d'Ivoire",
+   "shots": 96,
+   "goals": 7,
+   "xg": 7.16,
+   "g_minus_xg": -0.16
+  },
+  {
+   "team": "Romania",
+   "shots": 37,
+   "goals": 3,
+   "xg": 3.2,
+   "g_minus_xg": -0.2
+  },
+  {
+   "team": "Qatar",
+   "shots": 20,
+   "goals": 1,
+   "xg": 1.26,
+   "g_minus_xg": -0.26
+  },
+  {
+   "team": "North Macedonia",
+   "shots": 32,
+   "goals": 2,
+   "xg": 2.37,
+   "g_minus_xg": -0.37
+  },
+  {
+   "team": "Slovakia",
+   "shots": 74,
+   "goals": 5,
+   "xg": 5.45,
+   "g_minus_xg": -0.45
+  },
+  {
+   "team": "France",
+   "shots": 331,
+   "goals": 29,
+   "xg": 29.52,
+   "g_minus_xg": -0.52
+  },
+  {
+   "team": "South Africa",
+   "shots": 73,
+   "goals": 5,
+   "xg": 5.53,
+   "g_minus_xg": -0.53
+  },
+  {
+   "team": "Serbia",
+   "shots": 93,
+   "goals": 8,
+   "xg": 8.61,
+   "g_minus_xg": -0.61
+  },
+  {
+   "team": "Jamaica",
+   "shots": 28,
+   "goals": 1,
+   "xg": 1.61,
+   "g_minus_xg": -0.61
+  },
+  {
+   "team": "Denmark",
+   "shots": 218,
+   "goals": 18,
+   "xg": 18.68,
+   "g_minus_xg": -0.68
+  },
+  {
+   "team": "Mali",
+   "shots": 63,
+   "goals": 5,
+   "xg": 5.7,
+   "g_minus_xg": -0.7
+  },
+  {
+   "team": "Mauritania",
+   "shots": 51,
+   "goals": 3,
+   "xg": 3.74,
+   "g_minus_xg": -0.74
+  },
+  {
+   "team": "Ecuador",
+   "shots": 77,
+   "goals": 6,
+   "xg": 6.75,
+   "g_minus_xg": -0.75
+  },
+  {
+   "team": "Guinea-Bissau",
+   "shots": 34,
+   "goals": 1,
+   "xg": 1.78,
+   "g_minus_xg": -0.78
+  },
+  {
+   "team": "Finland",
+   "shots": 19,
+   "goals": 1,
+   "xg": 1.8,
+   "g_minus_xg": -0.8
+  },
+  {
+   "team": "Georgia",
+   "shots": 28,
+   "goals": 2,
+   "xg": 2.84,
+   "g_minus_xg": -0.84
+  },
+  {
+   "team": "Portugal",
+   "shots": 255,
+   "goals": 22,
+   "xg": 22.88,
+   "g_minus_xg": -0.88
+  },
+  {
+   "team": "Egypt",
+   "shots": 99,
+   "goals": 6,
+   "xg": 7.05,
+   "g_minus_xg": -1.05
+  },
+  {
+   "team": "Gambia",
+   "shots": 34,
+   "goals": 2,
+   "xg": 3.06,
+   "g_minus_xg": -1.06
+  },
+  {
+   "team": "Czech Republic",
+   "shots": 99,
+   "goals": 8,
+   "xg": 9.07,
+   "g_minus_xg": -1.07
+  },
+  {
+   "team": "Algeria",
+   "shots": 47,
+   "goals": 3,
+   "xg": 4.13,
+   "g_minus_xg": -1.13
+  },
+  {
+   "team": "Belgium",
+   "shots": 242,
+   "goals": 24,
+   "xg": 25.24,
+   "g_minus_xg": -1.24
+  },
+  {
+   "team": "Argentina",
+   "shots": 235,
+   "goals": 26,
+   "xg": 27.3,
+   "g_minus_xg": -1.3
+  },
+  {
+   "team": "Slovenia",
+   "shots": 37,
+   "goals": 2,
+   "xg": 3.35,
+   "g_minus_xg": -1.35
+  },
+  {
+   "team": "Iran",
+   "shots": 54,
+   "goals": 3,
+   "xg": 4.41,
+   "g_minus_xg": -1.41
+  },
+  {
+   "team": "Peru",
+   "shots": 55,
+   "goals": 2,
+   "xg": 3.46,
+   "g_minus_xg": -1.46
+  },
+  {
+   "team": "Australia",
+   "shots": 58,
+   "goals": 3,
+   "xg": 4.48,
+   "g_minus_xg": -1.48
+  },
+  {
+   "team": "Iceland",
+   "shots": 34,
+   "goals": 1,
+   "xg": 2.58,
+   "g_minus_xg": -1.58
+  },
+  {
+   "team": "Burkina Faso",
+   "shots": 43,
+   "goals": 1,
+   "xg": 2.58,
+   "g_minus_xg": -1.58
+  },
+  {
+   "team": "United States",
+   "shots": 80,
+   "goals": 6,
+   "xg": 7.62,
+   "g_minus_xg": -1.62
+  },
+  {
+   "team": "Poland",
+   "shots": 138,
+   "goals": 10,
+   "xg": 11.64,
+   "g_minus_xg": -1.64
+  },
+  {
+   "team": "Chile",
+   "shots": 22,
+   "goals": 0,
+   "xg": 1.66,
+   "g_minus_xg": -1.66
+  },
+  {
+   "team": "Guinea",
+   "shots": 42,
+   "goals": 3,
+   "xg": 4.83,
+   "g_minus_xg": -1.83
+  },
+  {
+   "team": "Wales",
+   "shots": 61,
+   "goals": 3,
+   "xg": 5.1,
+   "g_minus_xg": -2.1
+  },
+  {
+   "team": "Scotland",
+   "shots": 58,
+   "goals": 2,
+   "xg": 4.1,
+   "g_minus_xg": -2.1
+  },
+  {
+   "team": "Sweden",
+   "shots": 96,
+   "goals": 7,
+   "xg": 9.6,
+   "g_minus_xg": -2.6
+  },
+  {
+   "team": "Namibia",
+   "shots": 34,
+   "goals": 1,
+   "xg": 3.61,
+   "g_minus_xg": -2.61
+  },
+  {
+   "team": "Tunisia",
+   "shots": 94,
+   "goals": 6,
+   "xg": 8.76,
+   "g_minus_xg": -2.76
+  },
+  {
+   "team": "Morocco",
+   "shots": 158,
+   "goals": 13,
+   "xg": 15.82,
+   "g_minus_xg": -2.82
+  },
+  {
+   "team": "Congo DR",
+   "shots": 90,
+   "goals": 5,
+   "xg": 9.7,
+   "g_minus_xg": -4.7
+  },
+  {
+   "team": "Nigeria",
+   "shots": 117,
+   "goals": 7,
+   "xg": 11.87,
+   "g_minus_xg": -4.87
+  },
+  {
+   "team": "Canada",
+   "shots": 97,
+   "goals": 5,
+   "xg": 10.23,
+   "g_minus_xg": -5.23
+  },
+  {
+   "team": "Mexico",
+   "shots": 159,
+   "goals": 5,
+   "xg": 11.69,
+   "g_minus_xg": -6.69
+  },
+  {
+   "team": "Germany",
+   "shots": 283,
+   "goals": 20,
+   "xg": 28.04,
+   "g_minus_xg": -8.04
+  },
+  {
+   "team": "Brazil",
+   "shots": 246,
+   "goals": 19,
+   "xg": 27.7,
+   "g_minus_xg": -8.7
+  }
+ ]
+}
