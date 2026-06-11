@@ -1,7 +1,7 @@
 {
  "meta": {
   "n_sims": 10000,
-  "generated": "2026-06-10T07:13:20+00:00",
+  "generated": "2026-06-11T02:09:00+00:00",
   "conditioned_matches": 0,
   "model": "blend(gbm_classifier, poisson_goals)",
   "note": "played matches fixed to actual results; scorer odds over confirmed 26-man squads; MOTM is a goal-involvement heuristic"
@@ -10,239 +10,239 @@
   "Algeria": {
    "group": "J",
    "elo": 1872.9,
-   "exp_points": 3.54,
-   "p_group_win": 0.0959,
-   "p_r32": 0.6268,
-   "p_r16": 0.2197,
-   "p_qf": 0.095,
-   "p_sf": 0.0364,
-   "p_final": 0.0135,
-   "p_champion": 0.0038
+   "exp_points": 3.55,
+   "p_group_win": 0.0972,
+   "p_r32": 0.6312,
+   "p_r16": 0.2191,
+   "p_qf": 0.0944,
+   "p_sf": 0.0339,
+   "p_final": 0.0109,
+   "p_champion": 0.0032
   },
   "Argentina": {
    "group": "J",
    "elo": 2188.8,
    "exp_points": 7.01,
-   "p_group_win": 0.7512,
-   "p_r32": 0.9757,
-   "p_r16": 0.6524,
-   "p_qf": 0.5118,
+   "p_group_win": 0.7532,
+   "p_r32": 0.9775,
+   "p_r16": 0.6501,
+   "p_qf": 0.5101,
    "p_sf": 0.3734,
-   "p_final": 0.2578,
-   "p_champion": 0.1617
+   "p_final": 0.2538,
+   "p_champion": 0.1606
   },
   "Australia": {
    "group": "D",
    "elo": 1902.1,
-   "exp_points": 3.91,
-   "p_group_win": 0.2151,
-   "p_r32": 0.668,
-   "p_r16": 0.3327,
-   "p_qf": 0.1316,
-   "p_sf": 0.0445,
-   "p_final": 0.0152,
-   "p_champion": 0.0053
+   "exp_points": 3.92,
+   "p_group_win": 0.2122,
+   "p_r32": 0.6667,
+   "p_r16": 0.3268,
+   "p_qf": 0.124,
+   "p_sf": 0.0398,
+   "p_final": 0.015,
+   "p_champion": 0.0054
   },
   "Austria": {
    "group": "J",
    "elo": 1890.1,
-   "exp_points": 3.89,
-   "p_group_win": 0.1221,
-   "p_r32": 0.6959,
-   "p_r16": 0.2425,
-   "p_qf": 0.1024,
-   "p_sf": 0.0373,
-   "p_final": 0.0141,
-   "p_champion": 0.0046
+   "exp_points": 3.87,
+   "p_group_win": 0.118,
+   "p_r32": 0.6885,
+   "p_r16": 0.2496,
+   "p_qf": 0.1046,
+   "p_sf": 0.0374,
+   "p_final": 0.0131,
+   "p_champion": 0.0038
   },
   "Belgium": {
    "group": "G",
    "elo": 1956.8,
-   "exp_points": 5.49,
-   "p_group_win": 0.4625,
-   "p_r32": 0.8919,
-   "p_r16": 0.55,
-   "p_qf": 0.2737,
-   "p_sf": 0.1051,
-   "p_final": 0.0468,
-   "p_champion": 0.0171
+   "exp_points": 5.55,
+   "p_group_win": 0.4754,
+   "p_r32": 0.8972,
+   "p_r16": 0.5566,
+   "p_qf": 0.283,
+   "p_sf": 0.1144,
+   "p_final": 0.0504,
+   "p_champion": 0.018
   },
   "Bosnia and Herzegovina": {
    "group": "B",
    "elo": 1651.7,
-   "exp_points": 2.58,
-   "p_group_win": 0.0377,
-   "p_r32": 0.4219,
-   "p_r16": 0.0844,
-   "p_qf": 0.0166,
-   "p_sf": 0.0016,
-   "p_final": 0.0,
+   "exp_points": 2.59,
+   "p_group_win": 0.0383,
+   "p_r32": 0.419,
+   "p_r16": 0.0893,
+   "p_qf": 0.0204,
+   "p_sf": 0.0026,
+   "p_final": 0.0006,
    "p_champion": 0.0
   },
   "Brazil": {
    "group": "C",
    "elo": 2069.1,
    "exp_points": 5.94,
-   "p_group_win": 0.5148,
-   "p_r32": 0.9312,
-   "p_r16": 0.5978,
-   "p_qf": 0.3673,
-   "p_sf": 0.2125,
-   "p_final": 0.1042,
-   "p_champion": 0.0501
+   "p_group_win": 0.5165,
+   "p_r32": 0.9341,
+   "p_r16": 0.5888,
+   "p_qf": 0.3676,
+   "p_sf": 0.2083,
+   "p_final": 0.1012,
+   "p_champion": 0.0493
   },
   "Canada": {
    "group": "B",
    "elo": 1898.9,
-   "exp_points": 6.02,
-   "p_group_win": 0.4289,
-   "p_r32": 0.9509,
-   "p_r16": 0.4963,
-   "p_qf": 0.1945,
-   "p_sf": 0.0665,
-   "p_final": 0.0231,
-   "p_champion": 0.0089
+   "exp_points": 6.01,
+   "p_group_win": 0.4291,
+   "p_r32": 0.9547,
+   "p_r16": 0.502,
+   "p_qf": 0.1936,
+   "p_sf": 0.0631,
+   "p_final": 0.0223,
+   "p_champion": 0.0053
   },
   "Cape Verde": {
    "group": "H",
    "elo": 1653.5,
    "exp_points": 1.79,
-   "p_group_win": 0.0091,
-   "p_r32": 0.2474,
-   "p_r16": 0.0362,
-   "p_qf": 0.007,
+   "p_group_win": 0.0082,
+   "p_r32": 0.2483,
+   "p_r16": 0.036,
+   "p_qf": 0.0065,
    "p_sf": 0.0011,
-   "p_final": 0.0002,
+   "p_final": 0.0,
    "p_champion": 0.0
   },
   "Colombia": {
    "group": "K",
    "elo": 2064.3,
-   "exp_points": 5.65,
-   "p_group_win": 0.4544,
-   "p_r32": 0.9075,
-   "p_r16": 0.5904,
-   "p_qf": 0.3406,
-   "p_sf": 0.1842,
-   "p_final": 0.0994,
-   "p_champion": 0.0491
+   "exp_points": 5.62,
+   "p_group_win": 0.4482,
+   "p_r32": 0.9077,
+   "p_r16": 0.5931,
+   "p_qf": 0.3461,
+   "p_sf": 0.1886,
+   "p_final": 0.0982,
+   "p_champion": 0.0472
   },
   "Croatia": {
    "group": "L",
    "elo": 1969.5,
-   "exp_points": 5.09,
-   "p_group_win": 0.277,
-   "p_r32": 0.8813,
-   "p_r16": 0.4448,
-   "p_qf": 0.1909,
-   "p_sf": 0.0842,
-   "p_final": 0.0323,
-   "p_champion": 0.011
+   "exp_points": 5.1,
+   "p_group_win": 0.2801,
+   "p_r32": 0.8812,
+   "p_r16": 0.4429,
+   "p_qf": 0.1878,
+   "p_sf": 0.0854,
+   "p_final": 0.033,
+   "p_champion": 0.0097
   },
   "Cura\u00e7ao": {
    "group": "E",
    "elo": 1605.9,
-   "exp_points": 1.27,
-   "p_group_win": 0.0076,
-   "p_r32": 0.1336,
-   "p_r16": 0.0194,
-   "p_qf": 0.0025,
-   "p_sf": 0.0002,
+   "exp_points": 1.28,
+   "p_group_win": 0.0085,
+   "p_r32": 0.1335,
+   "p_r16": 0.017,
+   "p_qf": 0.0027,
+   "p_sf": 0.0,
    "p_final": 0.0,
    "p_champion": 0.0
   },
   "Czech Republic": {
    "group": "A",
    "elo": 1802.0,
-   "exp_points": 3.8,
+   "exp_points": 3.75,
    "p_group_win": 0.1375,
-   "p_r32": 0.6806,
-   "p_r16": 0.2646,
-   "p_qf": 0.0816,
-   "p_sf": 0.021,
-   "p_final": 0.0048,
-   "p_champion": 0.0009
+   "p_r32": 0.6718,
+   "p_r16": 0.2541,
+   "p_qf": 0.0754,
+   "p_sf": 0.0175,
+   "p_final": 0.0044,
+   "p_champion": 0.0013
   },
   "DR Congo": {
    "group": "K",
    "elo": 1772.6,
-   "exp_points": 2.51,
-   "p_group_win": 0.0535,
-   "p_r32": 0.4029,
-   "p_r16": 0.118,
-   "p_qf": 0.0284,
-   "p_sf": 0.0076,
-   "p_final": 0.0017,
-   "p_champion": 0.0001
+   "exp_points": 2.46,
+   "p_group_win": 0.0502,
+   "p_r32": 0.3879,
+   "p_r16": 0.1128,
+   "p_qf": 0.0295,
+   "p_sf": 0.0091,
+   "p_final": 0.0021,
+   "p_champion": 0.0008
   },
   "Ecuador": {
    "group": "E",
    "elo": 2028.2,
-   "exp_points": 5.94,
-   "p_group_win": 0.4445,
-   "p_r32": 0.9524,
-   "p_r16": 0.6238,
-   "p_qf": 0.3342,
-   "p_sf": 0.1859,
-   "p_final": 0.0835,
-   "p_champion": 0.0381
+   "exp_points": 5.99,
+   "p_group_win": 0.4536,
+   "p_r32": 0.9539,
+   "p_r16": 0.6312,
+   "p_qf": 0.3429,
+   "p_sf": 0.1881,
+   "p_final": 0.0912,
+   "p_champion": 0.044
   },
   "Egypt": {
    "group": "G",
    "elo": 1810.3,
-   "exp_points": 3.66,
-   "p_group_win": 0.1561,
-   "p_r32": 0.641,
-   "p_r16": 0.2524,
-   "p_qf": 0.0739,
-   "p_sf": 0.0199,
+   "exp_points": 3.65,
+   "p_group_win": 0.1563,
+   "p_r32": 0.6394,
+   "p_r16": 0.2566,
+   "p_qf": 0.0729,
+   "p_sf": 0.0211,
    "p_final": 0.0059,
-   "p_champion": 0.0011
+   "p_champion": 0.0013
   },
   "England": {
    "group": "L",
    "elo": 2086.4,
-   "exp_points": 6.56,
-   "p_group_win": 0.6072,
-   "p_r32": 0.9709,
-   "p_r16": 0.6637,
-   "p_qf": 0.4164,
-   "p_sf": 0.2515,
-   "p_final": 0.1397,
-   "p_champion": 0.0738
+   "exp_points": 6.51,
+   "p_group_win": 0.6073,
+   "p_r32": 0.9649,
+   "p_r16": 0.6745,
+   "p_qf": 0.4282,
+   "p_sf": 0.2593,
+   "p_final": 0.1452,
+   "p_champion": 0.0772
   },
   "France": {
    "group": "I",
    "elo": 2125.1,
-   "exp_points": 6.11,
-   "p_group_win": 0.5718,
-   "p_r32": 0.9395,
-   "p_r16": 0.6732,
-   "p_qf": 0.4364,
-   "p_sf": 0.2805,
-   "p_final": 0.1599,
-   "p_champion": 0.0887
+   "exp_points": 6.15,
+   "p_group_win": 0.5782,
+   "p_r32": 0.9399,
+   "p_r16": 0.6771,
+   "p_qf": 0.4428,
+   "p_sf": 0.2765,
+   "p_final": 0.1551,
+   "p_champion": 0.0861
   },
   "Germany": {
    "group": "E",
    "elo": 2004.7,
-   "exp_points": 5.96,
-   "p_group_win": 0.4515,
-   "p_r32": 0.9479,
-   "p_r16": 0.5975,
-   "p_qf": 0.3095,
-   "p_sf": 0.1557,
-   "p_final": 0.0674,
-   "p_champion": 0.0291
+   "exp_points": 5.87,
+   "p_group_win": 0.4325,
+   "p_r32": 0.9508,
+   "p_r16": 0.5941,
+   "p_qf": 0.2979,
+   "p_sf": 0.1475,
+   "p_final": 0.062,
+   "p_champion": 0.0259
   },
   "Ghana": {
    "group": "L",
    "elo": 1625.3,
-   "exp_points": 1.41,
-   "p_group_win": 0.012,
-   "p_r32": 0.1697,
-   "p_r16": 0.016,
-   "p_qf": 0.0019,
+   "exp_points": 1.44,
+   "p_group_win": 0.0126,
+   "p_r32": 0.1763,
+   "p_r16": 0.0222,
+   "p_qf": 0.0037,
    "p_sf": 0.0004,
    "p_final": 0.0001,
    "p_champion": 0.0
@@ -250,347 +250,347 @@
   "Haiti": {
    "group": "C",
    "elo": 1707.4,
-   "exp_points": 2.03,
-   "p_group_win": 0.0342,
-   "p_r32": 0.2855,
-   "p_r16": 0.0627,
-   "p_qf": 0.0151,
-   "p_sf": 0.0031,
-   "p_final": 0.0006,
+   "exp_points": 1.98,
+   "p_group_win": 0.0335,
+   "p_r32": 0.2776,
+   "p_r16": 0.0542,
+   "p_qf": 0.0126,
+   "p_sf": 0.0024,
+   "p_final": 0.0007,
    "p_champion": 0.0
   },
   "Iran": {
    "group": "G",
    "elo": 1897.1,
    "exp_points": 4.7,
-   "p_group_win": 0.3081,
-   "p_r32": 0.7997,
-   "p_r16": 0.4154,
-   "p_qf": 0.1587,
-   "p_sf": 0.0503,
-   "p_final": 0.0184,
-   "p_champion": 0.0067
+   "p_group_win": 0.3003,
+   "p_r32": 0.8089,
+   "p_r16": 0.4153,
+   "p_qf": 0.1628,
+   "p_sf": 0.0532,
+   "p_final": 0.0193,
+   "p_champion": 0.0068
   },
   "Iraq": {
    "group": "I",
    "elo": 1750.6,
    "exp_points": 2.01,
-   "p_group_win": 0.0334,
+   "p_group_win": 0.0377,
    "p_r32": 0.2815,
-   "p_r16": 0.0746,
-   "p_qf": 0.0199,
-   "p_sf": 0.0043,
-   "p_final": 0.001,
-   "p_champion": 0.0001
+   "p_r16": 0.0789,
+   "p_qf": 0.0198,
+   "p_sf": 0.0049,
+   "p_final": 0.0013,
+   "p_champion": 0.0002
   },
   "Ivory Coast": {
    "group": "E",
    "elo": 1814.9,
-   "exp_points": 3.56,
-   "p_group_win": 0.0964,
-   "p_r32": 0.6509,
-   "p_r16": 0.2283,
-   "p_qf": 0.0712,
-   "p_sf": 0.0186,
-   "p_final": 0.0056,
-   "p_champion": 0.0018
+   "exp_points": 3.55,
+   "p_group_win": 0.1054,
+   "p_r32": 0.646,
+   "p_r16": 0.2375,
+   "p_qf": 0.0785,
+   "p_sf": 0.0218,
+   "p_final": 0.0049,
+   "p_champion": 0.0014
   },
   "Japan": {
    "group": "F",
    "elo": 1993.6,
-   "exp_points": 5.41,
-   "p_group_win": 0.4009,
-   "p_r32": 0.8907,
-   "p_r16": 0.4752,
-   "p_qf": 0.2674,
-   "p_sf": 0.1301,
-   "p_final": 0.0546,
-   "p_champion": 0.0203
+   "exp_points": 5.43,
+   "p_group_win": 0.4052,
+   "p_r32": 0.8945,
+   "p_r16": 0.4785,
+   "p_qf": 0.2673,
+   "p_sf": 0.1317,
+   "p_final": 0.0547,
+   "p_champion": 0.0224
   },
   "Jordan": {
    "group": "J",
    "elo": 1775.5,
-   "exp_points": 2.21,
-   "p_group_win": 0.0308,
-   "p_r32": 0.3285,
-   "p_r16": 0.0737,
-   "p_qf": 0.0184,
-   "p_sf": 0.004,
-   "p_final": 0.0011,
-   "p_champion": 0.0002
+   "exp_points": 2.23,
+   "p_group_win": 0.0316,
+   "p_r32": 0.3351,
+   "p_r16": 0.077,
+   "p_qf": 0.0237,
+   "p_sf": 0.0051,
+   "p_final": 0.0013,
+   "p_champion": 0.0004
   },
   "Mexico": {
    "group": "A",
    "elo": 1980.3,
-   "exp_points": 6.56,
-   "p_group_win": 0.6686,
-   "p_r32": 0.9631,
-   "p_r16": 0.6122,
-   "p_qf": 0.2996,
-   "p_sf": 0.147,
-   "p_final": 0.0651,
+   "exp_points": 6.58,
+   "p_group_win": 0.6651,
+   "p_r32": 0.9665,
+   "p_r16": 0.6051,
+   "p_qf": 0.2933,
+   "p_sf": 0.1482,
+   "p_final": 0.0641,
    "p_champion": 0.028
   },
   "Morocco": {
    "group": "C",
    "elo": 1984.9,
-   "exp_points": 5.11,
-   "p_group_win": 0.3322,
+   "exp_points": 5.16,
+   "p_group_win": 0.337,
    "p_r32": 0.8714,
-   "p_r16": 0.4551,
-   "p_qf": 0.2548,
-   "p_sf": 0.1236,
-   "p_final": 0.0528,
-   "p_champion": 0.0237
+   "p_r16": 0.4597,
+   "p_qf": 0.2509,
+   "p_sf": 0.1243,
+   "p_final": 0.0517,
+   "p_champion": 0.0216
   },
   "Netherlands": {
    "group": "F",
    "elo": 2010.8,
-   "exp_points": 5.6,
-   "p_group_win": 0.453,
-   "p_r32": 0.9037,
-   "p_r16": 0.5065,
-   "p_qf": 0.3041,
-   "p_sf": 0.159,
-   "p_final": 0.0743,
-   "p_champion": 0.0326
+   "exp_points": 5.66,
+   "p_group_win": 0.4621,
+   "p_r32": 0.9129,
+   "p_r16": 0.513,
+   "p_qf": 0.3137,
+   "p_sf": 0.1587,
+   "p_final": 0.0708,
+   "p_champion": 0.0322
   },
   "New Zealand": {
    "group": "G",
    "elo": 1731.9,
-   "exp_points": 2.52,
-   "p_group_win": 0.0733,
-   "p_r32": 0.3941,
-   "p_r16": 0.1105,
-   "p_qf": 0.0236,
-   "p_sf": 0.0032,
-   "p_final": 0.0003,
-   "p_champion": 0.0
+   "exp_points": 2.47,
+   "p_group_win": 0.068,
+   "p_r32": 0.3746,
+   "p_r16": 0.1066,
+   "p_qf": 0.0203,
+   "p_sf": 0.0033,
+   "p_final": 0.0006,
+   "p_champion": 0.0001
   },
   "Norway": {
    "group": "I",
    "elo": 1971.7,
-   "exp_points": 4.46,
-   "p_group_win": 0.234,
-   "p_r32": 0.7812,
-   "p_r16": 0.4412,
-   "p_qf": 0.231,
-   "p_sf": 0.1051,
-   "p_final": 0.0399,
-   "p_champion": 0.0158
+   "exp_points": 4.44,
+   "p_group_win": 0.2244,
+   "p_r32": 0.7833,
+   "p_r16": 0.4353,
+   "p_qf": 0.2251,
+   "p_sf": 0.1114,
+   "p_final": 0.0475,
+   "p_champion": 0.0189
   },
   "Panama": {
    "group": "L",
    "elo": 1854.2,
-   "exp_points": 3.67,
-   "p_group_win": 0.1038,
-   "p_r32": 0.6683,
-   "p_r16": 0.2126,
-   "p_qf": 0.0664,
-   "p_sf": 0.0203,
-   "p_final": 0.0051,
-   "p_champion": 0.001
+   "exp_points": 3.66,
+   "p_group_win": 0.1,
+   "p_r32": 0.6705,
+   "p_r16": 0.2072,
+   "p_qf": 0.0686,
+   "p_sf": 0.0193,
+   "p_final": 0.005,
+   "p_champion": 0.0015
   },
   "Paraguay": {
    "group": "D",
    "elo": 1918.8,
    "exp_points": 4.31,
-   "p_group_win": 0.2684,
-   "p_r32": 0.7332,
-   "p_r16": 0.3904,
-   "p_qf": 0.1628,
-   "p_sf": 0.0592,
-   "p_final": 0.0209,
-   "p_champion": 0.0071
+   "p_group_win": 0.2654,
+   "p_r32": 0.7369,
+   "p_r16": 0.389,
+   "p_qf": 0.1679,
+   "p_sf": 0.0614,
+   "p_final": 0.0235,
+   "p_champion": 0.0077
   },
   "Portugal": {
    "group": "K",
    "elo": 2042.7,
-   "exp_points": 5.54,
-   "p_group_win": 0.424,
-   "p_r32": 0.9047,
-   "p_r16": 0.5976,
-   "p_qf": 0.3417,
-   "p_sf": 0.1811,
-   "p_final": 0.0974,
-   "p_champion": 0.0439
+   "exp_points": 5.56,
+   "p_group_win": 0.4295,
+   "p_r32": 0.9062,
+   "p_r16": 0.5903,
+   "p_qf": 0.3304,
+   "p_sf": 0.178,
+   "p_final": 0.0958,
+   "p_champion": 0.0456
   },
   "Qatar": {
    "group": "B",
    "elo": 1566.2,
-   "exp_points": 1.81,
-   "p_group_win": 0.0144,
-   "p_r32": 0.2417,
-   "p_r16": 0.0316,
-   "p_qf": 0.0041,
-   "p_sf": 0.0006,
-   "p_final": 0.0,
+   "exp_points": 1.8,
+   "p_group_win": 0.0148,
+   "p_r32": 0.2421,
+   "p_r16": 0.0347,
+   "p_qf": 0.0049,
+   "p_sf": 0.0005,
+   "p_final": 0.0001,
    "p_champion": 0.0
   },
   "Saudi Arabia": {
    "group": "H",
    "elo": 1687.3,
-   "exp_points": 2.38,
-   "p_group_win": 0.0164,
-   "p_r32": 0.367,
-   "p_r16": 0.0654,
-   "p_qf": 0.0151,
-   "p_sf": 0.0026,
-   "p_final": 0.0004,
-   "p_champion": 0.0003
+   "exp_points": 2.4,
+   "p_group_win": 0.0181,
+   "p_r32": 0.3696,
+   "p_r16": 0.0682,
+   "p_qf": 0.0154,
+   "p_sf": 0.0022,
+   "p_final": 0.0003,
+   "p_champion": 0.0
   },
   "Scotland": {
    "group": "C",
    "elo": 1844.3,
-   "exp_points": 3.46,
-   "p_group_win": 0.1188,
-   "p_r32": 0.6045,
-   "p_r16": 0.2164,
-   "p_qf": 0.0866,
-   "p_sf": 0.0278,
-   "p_final": 0.0088,
-   "p_champion": 0.0018
+   "exp_points": 3.48,
+   "p_group_win": 0.113,
+   "p_r32": 0.6129,
+   "p_r16": 0.2138,
+   "p_qf": 0.0876,
+   "p_sf": 0.0287,
+   "p_final": 0.0087,
+   "p_champion": 0.0026
   },
   "Senegal": {
    "group": "I",
    "elo": 1919.5,
-   "exp_points": 3.91,
-   "p_group_win": 0.1608,
-   "p_r32": 0.6997,
-   "p_r16": 0.3246,
-   "p_qf": 0.1367,
-   "p_sf": 0.0506,
-   "p_final": 0.0151,
-   "p_champion": 0.0047
+   "exp_points": 3.9,
+   "p_group_win": 0.1597,
+   "p_r32": 0.6977,
+   "p_r16": 0.3237,
+   "p_qf": 0.1394,
+   "p_sf": 0.0464,
+   "p_final": 0.016,
+   "p_champion": 0.0044
   },
   "South Africa": {
    "group": "A",
    "elo": 1663.0,
-   "exp_points": 1.93,
-   "p_group_win": 0.026,
-   "p_r32": 0.269,
+   "exp_points": 1.96,
+   "p_group_win": 0.0246,
+   "p_r32": 0.2746,
    "p_r16": 0.0618,
-   "p_qf": 0.0127,
-   "p_sf": 0.0016,
+   "p_qf": 0.012,
+   "p_sf": 0.0017,
    "p_final": 0.0002,
-   "p_champion": 0.0
+   "p_champion": 0.0001
   },
   "South Korea": {
    "group": "A",
    "elo": 1881.2,
-   "exp_points": 4.25,
-   "p_group_win": 0.1679,
-   "p_r32": 0.7621,
-   "p_r16": 0.377,
-   "p_qf": 0.1477,
-   "p_sf": 0.0495,
-   "p_final": 0.0158,
-   "p_champion": 0.0049
+   "exp_points": 4.22,
+   "p_group_win": 0.1728,
+   "p_r32": 0.7531,
+   "p_r16": 0.3639,
+   "p_qf": 0.1313,
+   "p_sf": 0.0455,
+   "p_final": 0.0147,
+   "p_champion": 0.0043
   },
   "Spain": {
    "group": "H",
    "elo": 2219.0,
-   "exp_points": 7.41,
-   "p_group_win": 0.7602,
-   "p_r32": 0.9902,
-   "p_r16": 0.7413,
-   "p_qf": 0.5609,
-   "p_sf": 0.4376,
-   "p_final": 0.3099,
-   "p_champion": 0.2086
+   "exp_points": 7.43,
+   "p_group_win": 0.7629,
+   "p_r32": 0.9929,
+   "p_r16": 0.7453,
+   "p_qf": 0.5604,
+   "p_sf": 0.4301,
+   "p_final": 0.3088,
+   "p_champion": 0.2077
   },
   "Sweden": {
    "group": "F",
    "elo": 1770.6,
-   "exp_points": 2.96,
-   "p_group_win": 0.0872,
-   "p_r32": 0.4934,
-   "p_r16": 0.1402,
-   "p_qf": 0.041,
-   "p_sf": 0.0082,
+   "exp_points": 2.9,
+   "p_group_win": 0.0799,
+   "p_r32": 0.4874,
+   "p_r16": 0.1473,
+   "p_qf": 0.0415,
+   "p_sf": 0.0095,
    "p_final": 0.0018,
-   "p_champion": 0.0001
+   "p_champion": 0.0005
   },
   "Switzerland": {
    "group": "B",
    "elo": 1956.1,
-   "exp_points": 6.35,
-   "p_group_win": 0.519,
-   "p_r32": 0.9601,
-   "p_r16": 0.5983,
-   "p_qf": 0.2729,
-   "p_sf": 0.1178,
-   "p_final": 0.0477,
-   "p_champion": 0.018
+   "exp_points": 6.36,
+   "p_group_win": 0.5178,
+   "p_r32": 0.9623,
+   "p_r16": 0.5911,
+   "p_qf": 0.2658,
+   "p_sf": 0.1163,
+   "p_final": 0.0482,
+   "p_champion": 0.0193
   },
   "Tunisia": {
    "group": "F",
    "elo": 1738.0,
-   "exp_points": 2.48,
-   "p_group_win": 0.0589,
-   "p_r32": 0.3897,
-   "p_r16": 0.0905,
-   "p_qf": 0.0227,
-   "p_sf": 0.0044,
-   "p_final": 0.0009,
-   "p_champion": 0.0001
+   "exp_points": 2.47,
+   "p_group_win": 0.0528,
+   "p_r32": 0.3849,
+   "p_r16": 0.0908,
+   "p_qf": 0.0207,
+   "p_sf": 0.0048,
+   "p_final": 0.0006,
+   "p_champion": 0.0
   },
   "Turkey": {
    "group": "D",
    "elo": 1969.5,
-   "exp_points": 4.89,
-   "p_group_win": 0.3704,
-   "p_r32": 0.8198,
-   "p_r16": 0.4813,
-   "p_qf": 0.2334,
-   "p_sf": 0.0955,
-   "p_final": 0.0408,
-   "p_champion": 0.0162
+   "exp_points": 4.94,
+   "p_group_win": 0.3808,
+   "p_r32": 0.8196,
+   "p_r16": 0.4911,
+   "p_qf": 0.2358,
+   "p_sf": 0.0941,
+   "p_final": 0.0414,
+   "p_champion": 0.0168
   },
   "United States": {
    "group": "D",
    "elo": 1827.0,
-   "exp_points": 3.26,
-   "p_group_win": 0.1461,
-   "p_r32": 0.5346,
-   "p_r16": 0.1963,
-   "p_qf": 0.058,
-   "p_sf": 0.0145,
-   "p_final": 0.0037,
-   "p_champion": 0.0012
+   "exp_points": 3.22,
+   "p_group_win": 0.1416,
+   "p_r32": 0.5359,
+   "p_r16": 0.1884,
+   "p_qf": 0.0563,
+   "p_sf": 0.0134,
+   "p_final": 0.0029,
+   "p_champion": 0.0005
   },
   "Uruguay": {
    "group": "H",
    "elo": 1975.6,
-   "exp_points": 5.39,
-   "p_group_win": 0.2143,
-   "p_r32": 0.9174,
-   "p_r16": 0.4017,
-   "p_qf": 0.2148,
-   "p_sf": 0.0992,
-   "p_final": 0.0452,
-   "p_champion": 0.0191
+   "exp_points": 5.37,
+   "p_group_win": 0.2108,
+   "p_r32": 0.9161,
+   "p_r16": 0.3961,
+   "p_qf": 0.2161,
+   "p_sf": 0.1034,
+   "p_final": 0.0478,
+   "p_champion": 0.0171
   },
   "Uzbekistan": {
    "group": "K",
    "elo": 1820.6,
-   "exp_points": 2.77,
-   "p_group_win": 0.0681,
-   "p_r32": 0.4573,
-   "p_r16": 0.1418,
-   "p_qf": 0.0425,
-   "p_sf": 0.0117,
-   "p_final": 0.003,
-   "p_champion": 0.0004
+   "exp_points": 2.8,
+   "p_group_win": 0.0721,
+   "p_r32": 0.4605,
+   "p_r16": 0.1423,
+   "p_qf": 0.0438,
+   "p_sf": 0.0122,
+   "p_final": 0.0028,
+   "p_champion": 0.0008
   }
  },
  "fixtures": [
   {
    "motm": {
-    "player": "R. Jim\u00e9nez",
+    "player": "Ra\u00fal Jim\u00e9nez",
     "team": "Mexico",
-    "confidence": 0.118,
-    "photo": "https://media.api-sports.io/football/players/2887.png"
+    "confidence": 0.115,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg/500px-Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg"
    },
    "match": 1,
    "date": "2026-06-11",
@@ -624,10 +624,10 @@
   },
   {
    "motm": {
-    "player": "Son Heung-Min",
+    "player": "Son Heung-min",
     "team": "South Korea",
-    "confidence": 0.124,
-    "photo": "https://media.api-sports.io/football/players/186.png"
+    "confidence": 0.126,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg/500px-BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg"
    },
    "match": 2,
    "date": "2026-06-12",
@@ -661,10 +661,10 @@
   },
   {
    "motm": {
-    "player": "J. David",
+    "player": "Jonathan David",
     "team": "Canada",
-    "confidence": 0.14,
-    "photo": "https://media.api-sports.io/football/players/8489.png"
+    "confidence": 0.132,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Jonathan_David_asse_losc_2425_%28cropped%29.jpg/500px-Jonathan_David_asse_losc_2425_%28cropped%29.jpg"
    },
    "match": 3,
    "date": "2026-06-12",
@@ -698,10 +698,10 @@
   },
   {
    "motm": {
-    "player": "J. Enciso",
+    "player": "Antonio Sanabria",
     "team": "Paraguay",
     "confidence": 0.094,
-    "photo": "https://media.api-sports.io/football/players/70747.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Antonio_Sanabria%2C_2025_%28cropped%29.jpg/500px-Antonio_Sanabria%2C_2025_%28cropped%29.jpg"
    },
    "match": 4,
    "date": "2026-06-13",
@@ -735,10 +735,10 @@
   },
   {
    "motm": {
-    "player": "S. McTominay",
+    "player": "Scott McTominay",
     "team": "Scotland",
-    "confidence": 0.135,
-    "photo": "https://media.api-sports.io/football/players/903.png"
+    "confidence": 0.134,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Manchester_United_v_Liverpool%2C_22_August_2022_%2821%29_%28Scott_McTominay%29.jpg/500px-Manchester_United_v_Liverpool%2C_22_August_2022_%2821%29_%28Scott_McTominay%29.jpg"
    },
    "match": 5,
    "date": "2026-06-14",
@@ -772,10 +772,10 @@
   },
   {
    "motm": {
-    "player": "K. Akt\u00fcrkoglu",
+    "player": "Kerem Akt\u00fcrko\u011flu",
     "team": "Turkey",
-    "confidence": 0.105,
-    "photo": "https://media.api-sports.io/football/players/142959.png"
+    "confidence": 0.086,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Muhammed_Kerem_Akt%C3%BCrko%C4%9Flu.png/500px-Muhammed_Kerem_Akt%C3%BCrko%C4%9Flu.png"
    },
    "match": 6,
    "date": "2026-06-14",
@@ -811,8 +811,8 @@
    "motm": {
     "player": "Raphinha",
     "team": "Brazil",
-    "confidence": 0.093,
-    "photo": "https://media.api-sports.io/football/players/1496.png"
+    "confidence": 0.096,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Raphael_Dias_Belloli_2023.jpg/500px-Raphael_Dias_Belloli_2023.jpg"
    },
    "match": 7,
    "date": "2026-06-13",
@@ -846,10 +846,10 @@
   },
   {
    "motm": {
-    "player": "Z. Amdouni",
+    "player": "Zeki Amdouni",
     "team": "Switzerland",
-    "confidence": 0.147,
-    "photo": "https://media.api-sports.io/football/players/123469.png"
+    "confidence": 0.146,
+    "photo": null
    },
    "match": 8,
    "date": "2026-06-13",
@@ -883,10 +883,10 @@
   },
   {
    "motm": {
-    "player": "E. Valencia",
+    "player": "Enner Valencia",
     "team": "Ecuador",
-    "confidence": 0.169,
-    "photo": "https://media.api-sports.io/football/players/35533.png"
+    "confidence": 0.171,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Enner_Valencia_CONTINUACI%C3%93N_DE_LA_SESI%C3%93N_N.%C2%BA_056_DEL_PLENO_DE_LA_ASAMBLEA_NACIONAL._ECUADOR%2C_09_DE_DICIEMBRE_DE_2025_%28cropped%29.jpg/500px-Enner_Valencia_CONTINUACI%C3%93N_DE_LA_SESI%C3%93N_N.%C2%BA_056_DEL_PLENO_DE_LA_ASAMBLEA_NACIONAL._ECUADOR%2C_09_DE_DICIEMBRE_DE_2025_%28cropped%29.jpg"
    },
    "match": 9,
    "date": "2026-06-14",
@@ -920,10 +920,10 @@
   },
   {
    "motm": {
-    "player": "F. Wirtz",
+    "player": "Florian Wirtz",
     "team": "Germany",
-    "confidence": 0.146,
-    "photo": "https://media.api-sports.io/football/players/203224.png"
+    "confidence": 0.144,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Florian_Wirtz%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg/500px-Florian_Wirtz%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg"
    },
    "match": 10,
    "date": "2026-06-14",
@@ -957,10 +957,10 @@
   },
   {
    "motm": {
-    "player": "C. Gakpo",
+    "player": "Cody Gakpo",
     "team": "Netherlands",
-    "confidence": 0.074,
-    "photo": "https://media.api-sports.io/football/players/247.png"
+    "confidence": 0.075,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Cody_Gakpo_06042025_%282%29_%28cropped%29.jpg/500px-Cody_Gakpo_06042025_%282%29_%28cropped%29.jpg"
    },
    "match": 11,
    "date": "2026-06-14",
@@ -994,10 +994,10 @@
   },
   {
    "motm": {
-    "player": "V. Gy\u00f6keres",
+    "player": "Viktor Gy\u00f6keres",
     "team": "Sweden",
-    "confidence": 0.194,
-    "photo": "https://media.api-sports.io/football/players/18979.png"
+    "confidence": 0.197,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Viktor_Gy%C3%B6keres_2018.jpg/500px-Viktor_Gy%C3%B6keres_2018.jpg"
    },
    "match": 12,
    "date": "2026-06-15",
@@ -1031,10 +1031,10 @@
   },
   {
    "motm": {
-    "player": "D. N\u00fa\u00f1ez",
+    "player": "Darwin N\u00fa\u00f1ez",
     "team": "Uruguay",
-    "confidence": 0.148,
-    "photo": "https://media.api-sports.io/football/players/51617.png"
+    "confidence": 0.149,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg/500px-Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg"
    },
    "match": 13,
    "date": "2026-06-15",
@@ -1070,8 +1070,8 @@
    "motm": {
     "player": "Mikel Oyarzabal",
     "team": "Spain",
-    "confidence": 0.157,
-    "photo": "https://media.api-sports.io/football/players/47323.png"
+    "confidence": 0.156,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_108_%28cropped%29.jpg/500px-UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_108_%28cropped%29.jpg"
    },
    "match": 14,
    "date": "2026-06-15",
@@ -1105,10 +1105,10 @@
   },
   {
    "motm": {
-    "player": "M. Taremi",
+    "player": "Mehdi Taremi",
     "team": "Iran",
-    "confidence": 0.239,
-    "photo": "https://media.api-sports.io/football/players/42315.png"
+    "confidence": 0.197,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/74/Iran_-_Japan%2C_AFC_Asian_Cup_2019_42_%28cropped%29.jpg"
    },
    "match": 15,
    "date": "2026-06-16",
@@ -1142,10 +1142,10 @@
   },
   {
    "motm": {
-    "player": "R. Lukaku",
+    "player": "Romelu Lukaku",
     "team": "Belgium",
     "confidence": 0.137,
-    "photo": "https://media.api-sports.io/football/players/907.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Romelu_Lukaku_2021.jpg/500px-Romelu_Lukaku_2021.jpg"
    },
    "match": 16,
    "date": "2026-06-15",
@@ -1181,8 +1181,8 @@
    "motm": {
     "player": "Kylian Mbapp\u00e9",
     "team": "France",
-    "confidence": 0.219,
-    "photo": "https://media.api-sports.io/football/players/278.png"
+    "confidence": 0.213,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Picture_with_Mbapp%C3%A9_%28cropped_and_rotated%29.jpg/500px-Picture_with_Mbapp%C3%A9_%28cropped_and_rotated%29.jpg"
    },
    "match": 17,
    "date": "2026-06-16",
@@ -1216,10 +1216,10 @@
   },
   {
    "motm": {
-    "player": "E. Haaland",
+    "player": "Erling Haaland",
     "team": "Norway",
-    "confidence": 0.281,
-    "photo": "https://media.api-sports.io/football/players/1100.png"
+    "confidence": 0.28,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/500px-Erling_Haaland_June_2025.jpg"
    },
    "match": 18,
    "date": "2026-06-16",
@@ -1253,10 +1253,10 @@
   },
   {
    "motm": {
-    "player": "Lautaro Mart\u00ednez",
+    "player": "Lionel Messi",
     "team": "Argentina",
     "confidence": 0.145,
-    "photo": "https://media.api-sports.io/football/players/217.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Lionel_Messi_White_House_2026_%283x4_cropped%29.jpg/500px-Lionel_Messi_White_House_2026_%283x4_cropped%29.jpg"
    },
    "match": 19,
    "date": "2026-06-17",
@@ -1290,10 +1290,10 @@
   },
   {
    "motm": {
-    "player": "M. Arnautovic",
+    "player": "Marko Arnautovi\u0107",
     "team": "Austria",
-    "confidence": 0.139,
-    "photo": "https://media.api-sports.io/football/players/18830.png"
+    "confidence": 0.155,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg/500px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg"
    },
    "match": 20,
    "date": "2026-06-17",
@@ -1327,10 +1327,10 @@
   },
   {
    "motm": {
-    "player": "I. D\u00edaz",
+    "player": "Ismael D\u00edaz",
     "team": "Panama",
-    "confidence": 0.164,
-    "photo": "https://media.api-sports.io/football/players/96615.png"
+    "confidence": 0.163,
+    "photo": null
    },
    "match": 21,
    "date": "2026-06-17",
@@ -1364,10 +1364,10 @@
   },
   {
    "motm": {
-    "player": "H. Kane",
+    "player": "Harry Kane",
     "team": "England",
-    "confidence": 0.209,
-    "photo": "https://media.api-sports.io/football/players/184.png"
+    "confidence": 0.207,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Harry_Kane_on_October_10%2C_2023.jpg/500px-Harry_Kane_on_October_10%2C_2023.jpg"
    },
    "match": 22,
    "date": "2026-06-17",
@@ -1403,8 +1403,8 @@
    "motm": {
     "player": "Cristiano Ronaldo",
     "team": "Portugal",
-    "confidence": 0.178,
-    "photo": "https://media.api-sports.io/football/players/874.png"
+    "confidence": 0.177,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/President_Donald_Trump_meets_with_Cristiano_Ronaldo_in_the_Oval_Office_%2854933344262%29_%28cropped_and_rotated%29.jpg/500px-President_Donald_Trump_meets_with_Cristiano_Ronaldo_in_the_Oval_Office_%2854933344262%29_%28cropped_and_rotated%29.jpg"
    },
    "match": 23,
    "date": "2026-06-17",
@@ -1438,10 +1438,10 @@
   },
   {
    "motm": {
-    "player": "L. D\u00edaz",
+    "player": "Luis D\u00edaz",
     "team": "Colombia",
-    "confidence": 0.16,
-    "photo": "https://media.api-sports.io/football/players/2489.png"
+    "confidence": 0.162,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_40_%28Luiz_D%C3%ADaz%29.jpg/500px-FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_40_%28Luiz_D%C3%ADaz%29.jpg"
    },
    "match": 24,
    "date": "2026-06-18",
@@ -1475,10 +1475,10 @@
   },
   {
    "motm": {
-    "player": "T. Soucek",
+    "player": "Tom\u00e1\u0161 Sou\u010dek",
     "team": "Czech Republic",
-    "confidence": 0.095,
-    "photo": "https://media.api-sports.io/football/players/1243.png"
+    "confidence": 0.096,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Tom%C3%A1%C5%A1_Sou%C4%8Dek_WHU.jpeg/500px-Tom%C3%A1%C5%A1_Sou%C4%8Dek_WHU.jpeg"
    },
    "match": 25,
    "date": "2026-06-18",
@@ -1512,10 +1512,10 @@
   },
   {
    "motm": {
-    "player": "Z. Amdouni",
+    "player": "Zeki Amdouni",
     "team": "Switzerland",
-    "confidence": 0.132,
-    "photo": "https://media.api-sports.io/football/players/123469.png"
+    "confidence": 0.131,
+    "photo": null
    },
    "match": 26,
    "date": "2026-06-18",
@@ -1549,10 +1549,10 @@
   },
   {
    "motm": {
-    "player": "J. David",
+    "player": "Jonathan David",
     "team": "Canada",
-    "confidence": 0.151,
-    "photo": "https://media.api-sports.io/football/players/8489.png"
+    "confidence": 0.143,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Jonathan_David_asse_losc_2425_%28cropped%29.jpg/500px-Jonathan_David_asse_losc_2425_%28cropped%29.jpg"
    },
    "match": 27,
    "date": "2026-06-18",
@@ -1586,10 +1586,10 @@
   },
   {
    "motm": {
-    "player": "R. Jim\u00e9nez",
+    "player": "Ra\u00fal Jim\u00e9nez",
     "team": "Mexico",
-    "confidence": 0.089,
-    "photo": "https://media.api-sports.io/football/players/2887.png"
+    "confidence": 0.086,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg/500px-Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg"
    },
    "match": 28,
    "date": "2026-06-19",
@@ -1625,8 +1625,8 @@
    "motm": {
     "player": "Raphinha",
     "team": "Brazil",
-    "confidence": 0.17,
-    "photo": "https://media.api-sports.io/football/players/1496.png"
+    "confidence": 0.175,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Raphael_Dias_Belloli_2023.jpg/500px-Raphael_Dias_Belloli_2023.jpg"
    },
    "match": 29,
    "date": "2026-06-20",
@@ -1660,10 +1660,10 @@
   },
   {
    "motm": {
-    "player": "A. El Kaabi",
+    "player": "Ayoub El Kaabi",
     "team": "Morocco",
-    "confidence": 0.12,
-    "photo": "https://media.api-sports.io/football/players/2722.png"
+    "confidence": 0.119,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ayoub_El_Kaabi_vs_Niger_%28cropped%29.jpg/500px-Ayoub_El_Kaabi_vs_Niger_%28cropped%29.jpg"
    },
    "match": 30,
    "date": "2026-06-19",
@@ -1697,10 +1697,10 @@
   },
   {
    "motm": {
-    "player": "K. Akt\u00fcrkoglu",
+    "player": "Kerem Akt\u00fcrko\u011flu",
     "team": "Turkey",
-    "confidence": 0.096,
-    "photo": "https://media.api-sports.io/football/players/142959.png"
+    "confidence": 0.079,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Muhammed_Kerem_Akt%C3%BCrko%C4%9Flu.png/500px-Muhammed_Kerem_Akt%C3%BCrko%C4%9Flu.png"
    },
    "match": 31,
    "date": "2026-06-20",
@@ -1734,10 +1734,10 @@
   },
   {
    "motm": {
-    "player": "T. Yengi",
+    "player": "Tete Yengi",
     "team": "Australia",
-    "confidence": 0.095,
-    "photo": "https://media.api-sports.io/football/players/296645.png"
+    "confidence": 0.094,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Tete_Yengi_-_Kelty_Hearts_-_July_2024.jpg/500px-Tete_Yengi_-_Kelty_Hearts_-_July_2024.jpg"
    },
    "match": 32,
    "date": "2026-06-19",
@@ -1771,10 +1771,10 @@
   },
   {
    "motm": {
-    "player": "F. Wirtz",
+    "player": "Florian Wirtz",
     "team": "Germany",
-    "confidence": 0.1,
-    "photo": "https://media.api-sports.io/football/players/203224.png"
+    "confidence": 0.099,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Florian_Wirtz%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg/500px-Florian_Wirtz%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg"
    },
    "match": 33,
    "date": "2026-06-20",
@@ -1808,10 +1808,10 @@
   },
   {
    "motm": {
-    "player": "E. Valencia",
+    "player": "Enner Valencia",
     "team": "Ecuador",
-    "confidence": 0.252,
-    "photo": "https://media.api-sports.io/football/players/35533.png"
+    "confidence": 0.255,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Enner_Valencia_CONTINUACI%C3%93N_DE_LA_SESI%C3%93N_N.%C2%BA_056_DEL_PLENO_DE_LA_ASAMBLEA_NACIONAL._ECUADOR%2C_09_DE_DICIEMBRE_DE_2025_%28cropped%29.jpg/500px-Enner_Valencia_CONTINUACI%C3%93N_DE_LA_SESI%C3%93N_N.%C2%BA_056_DEL_PLENO_DE_LA_ASAMBLEA_NACIONAL._ECUADOR%2C_09_DE_DICIEMBRE_DE_2025_%28cropped%29.jpg"
    },
    "match": 34,
    "date": "2026-06-21",
@@ -1845,10 +1845,10 @@
   },
   {
    "motm": {
-    "player": "C. Gakpo",
+    "player": "Cody Gakpo",
     "team": "Netherlands",
-    "confidence": 0.128,
-    "photo": "https://media.api-sports.io/football/players/247.png"
+    "confidence": 0.129,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Cody_Gakpo_06042025_%282%29_%28cropped%29.jpg/500px-Cody_Gakpo_06042025_%282%29_%28cropped%29.jpg"
    },
    "match": 35,
    "date": "2026-06-20",
@@ -1882,10 +1882,10 @@
   },
   {
    "motm": {
-    "player": "A. Ueda",
+    "player": "Ayase Ueda",
     "team": "Japan",
-    "confidence": 0.16,
-    "photo": "https://media.api-sports.io/football/players/72155.png"
+    "confidence": 0.163,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg"
    },
    "match": 36,
    "date": "2026-06-21",
@@ -1919,10 +1919,10 @@
   },
   {
    "motm": {
-    "player": "D. N\u00fa\u00f1ez",
+    "player": "Darwin N\u00fa\u00f1ez",
     "team": "Uruguay",
-    "confidence": 0.158,
-    "photo": "https://media.api-sports.io/football/players/51617.png"
+    "confidence": 0.16,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg/500px-Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg"
    },
    "match": 37,
    "date": "2026-06-21",
@@ -1958,8 +1958,8 @@
    "motm": {
     "player": "Mikel Oyarzabal",
     "team": "Spain",
-    "confidence": 0.149,
-    "photo": "https://media.api-sports.io/football/players/47323.png"
+    "confidence": 0.147,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_108_%28cropped%29.jpg/500px-UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_108_%28cropped%29.jpg"
    },
    "match": 38,
    "date": "2026-06-21",
@@ -1993,10 +1993,10 @@
   },
   {
    "motm": {
-    "player": "R. Lukaku",
+    "player": "Romelu Lukaku",
     "team": "Belgium",
     "confidence": 0.105,
-    "photo": "https://media.api-sports.io/football/players/907.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Romelu_Lukaku_2021.jpg/500px-Romelu_Lukaku_2021.jpg"
    },
    "match": 39,
    "date": "2026-06-21",
@@ -2032,8 +2032,8 @@
    "motm": {
     "player": "Mohamed Salah",
     "team": "Egypt",
-    "confidence": 0.214,
-    "photo": "https://media.api-sports.io/football/players/306.png"
+    "confidence": 0.21,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mohamed_Salah_2018.jpg/500px-Mohamed_Salah_2018.jpg"
    },
    "match": 40,
    "date": "2026-06-22",
@@ -2067,10 +2067,10 @@
   },
   {
    "motm": {
-    "player": "E. Haaland",
+    "player": "Erling Haaland",
     "team": "Norway",
-    "confidence": 0.195,
-    "photo": "https://media.api-sports.io/football/players/1100.png"
+    "confidence": 0.194,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/500px-Erling_Haaland_June_2025.jpg"
    },
    "match": 41,
    "date": "2026-06-23",
@@ -2106,8 +2106,8 @@
    "motm": {
     "player": "Kylian Mbapp\u00e9",
     "team": "France",
-    "confidence": 0.269,
-    "photo": "https://media.api-sports.io/football/players/278.png"
+    "confidence": 0.262,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Picture_with_Mbapp%C3%A9_%28cropped_and_rotated%29.jpg/500px-Picture_with_Mbapp%C3%A9_%28cropped_and_rotated%29.jpg"
    },
    "match": 42,
    "date": "2026-06-22",
@@ -2141,10 +2141,10 @@
   },
   {
    "motm": {
-    "player": "Lautaro Mart\u00ednez",
+    "player": "Lionel Messi",
     "team": "Argentina",
     "confidence": 0.145,
-    "photo": "https://media.api-sports.io/football/players/217.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Lionel_Messi_White_House_2026_%283x4_cropped%29.jpg/500px-Lionel_Messi_White_House_2026_%283x4_cropped%29.jpg"
    },
    "match": 43,
    "date": "2026-06-22",
@@ -2178,10 +2178,10 @@
   },
   {
    "motm": {
-    "player": "M. Amoura",
+    "player": "Mohamed Amoura",
     "team": "Algeria",
     "confidence": 0.166,
-    "photo": "https://media.api-sports.io/football/players/200139.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/29/Mohammed_Amoura_training_against_Mozambique.png"
    },
    "match": 44,
    "date": "2026-06-23",
@@ -2215,10 +2215,10 @@
   },
   {
    "motm": {
-    "player": "H. Kane",
+    "player": "Harry Kane",
     "team": "England",
-    "confidence": 0.34,
-    "photo": "https://media.api-sports.io/football/players/184.png"
+    "confidence": 0.336,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Harry_Kane_on_October_10%2C_2023.jpg/500px-Harry_Kane_on_October_10%2C_2023.jpg"
    },
    "match": 45,
    "date": "2026-06-23",
@@ -2252,10 +2252,10 @@
   },
   {
    "motm": {
-    "player": "A. Kramaric",
+    "player": "Andrej Kramari\u0107",
     "team": "Croatia",
-    "confidence": 0.121,
-    "photo": "https://media.api-sports.io/football/players/726.png"
+    "confidence": 0.132,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Andrej_Kramari%C4%87_2018.jpg/500px-Andrej_Kramari%C4%87_2018.jpg"
    },
    "match": 46,
    "date": "2026-06-23",
@@ -2291,8 +2291,8 @@
    "motm": {
     "player": "Cristiano Ronaldo",
     "team": "Portugal",
-    "confidence": 0.169,
-    "photo": "https://media.api-sports.io/football/players/874.png"
+    "confidence": 0.168,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/President_Donald_Trump_meets_with_Cristiano_Ronaldo_in_the_Oval_Office_%2854933344262%29_%28cropped_and_rotated%29.jpg/500px-President_Donald_Trump_meets_with_Cristiano_Ronaldo_in_the_Oval_Office_%2854933344262%29_%28cropped_and_rotated%29.jpg"
    },
    "match": 47,
    "date": "2026-06-23",
@@ -2326,10 +2326,10 @@
   },
   {
    "motm": {
-    "player": "L. D\u00edaz",
+    "player": "Luis D\u00edaz",
     "team": "Colombia",
-    "confidence": 0.163,
-    "photo": "https://media.api-sports.io/football/players/2489.png"
+    "confidence": 0.165,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_40_%28Luiz_D%C3%ADaz%29.jpg/500px-FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_40_%28Luiz_D%C3%ADaz%29.jpg"
    },
    "match": 48,
    "date": "2026-06-24",
@@ -2365,8 +2365,8 @@
    "motm": {
     "player": "Raphinha",
     "team": "Brazil",
-    "confidence": 0.135,
-    "photo": "https://media.api-sports.io/football/players/1496.png"
+    "confidence": 0.139,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Raphael_Dias_Belloli_2023.jpg/500px-Raphael_Dias_Belloli_2023.jpg"
    },
    "match": 49,
    "date": "2026-06-24",
@@ -2400,10 +2400,10 @@
   },
   {
    "motm": {
-    "player": "A. El Kaabi",
+    "player": "Ayoub El Kaabi",
     "team": "Morocco",
-    "confidence": 0.172,
-    "photo": "https://media.api-sports.io/football/players/2722.png"
+    "confidence": 0.171,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ayoub_El_Kaabi_vs_Niger_%28cropped%29.jpg/500px-Ayoub_El_Kaabi_vs_Niger_%28cropped%29.jpg"
    },
    "match": 50,
    "date": "2026-06-24",
@@ -2437,10 +2437,10 @@
   },
   {
    "motm": {
-    "player": "Z. Amdouni",
+    "player": "Zeki Amdouni",
     "team": "Switzerland",
     "confidence": 0.079,
-    "photo": "https://media.api-sports.io/football/players/123469.png"
+    "photo": null
    },
    "match": 51,
    "date": "2026-06-24",
@@ -2474,10 +2474,10 @@
   },
   {
    "motm": {
-    "player": "E. Dzeko",
+    "player": "Edin D\u017eeko",
     "team": "Bosnia and Herzegovina",
-    "confidence": 0.155,
-    "photo": "https://media.api-sports.io/football/players/790.png"
+    "confidence": 0.154,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/20150331_2026_AUT_BIH_2177_Edin_D%C5%BEeko_%28cropped%29.jpg/500px-20150331_2026_AUT_BIH_2177_Edin_D%C5%BEeko_%28cropped%29.jpg"
    },
    "match": 52,
    "date": "2026-06-24",
@@ -2511,10 +2511,10 @@
   },
   {
    "motm": {
-    "player": "R. Jim\u00e9nez",
+    "player": "Ra\u00fal Jim\u00e9nez",
     "team": "Mexico",
-    "confidence": 0.08,
-    "photo": "https://media.api-sports.io/football/players/2887.png"
+    "confidence": 0.078,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg/500px-Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg"
    },
    "match": 53,
    "date": "2026-06-25",
@@ -2548,10 +2548,10 @@
   },
   {
    "motm": {
-    "player": "Son Heung-Min",
+    "player": "Son Heung-min",
     "team": "South Korea",
-    "confidence": 0.165,
-    "photo": "https://media.api-sports.io/football/players/186.png"
+    "confidence": 0.168,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg/500px-BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg"
    },
    "match": 54,
    "date": "2026-06-25",
@@ -2585,10 +2585,10 @@
   },
   {
    "motm": {
-    "player": "A. Diallo",
+    "player": "Amad Diallo",
     "team": "Ivory Coast",
-    "confidence": 0.075,
-    "photo": "https://media.api-sports.io/football/players/157997.png"
+    "confidence": 0.074,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Manchester_United_v_BSC_Young_Boys%2C_8_December_2021_%2817%29_%28cropped%29.jpg/500px-Manchester_United_v_BSC_Young_Boys%2C_8_December_2021_%2817%29_%28cropped%29.jpg"
    },
    "match": 55,
    "date": "2026-06-25",
@@ -2622,10 +2622,10 @@
   },
   {
    "motm": {
-    "player": "E. Valencia",
+    "player": "Enner Valencia",
     "team": "Ecuador",
-    "confidence": 0.111,
-    "photo": "https://media.api-sports.io/football/players/35533.png"
+    "confidence": 0.112,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Enner_Valencia_CONTINUACI%C3%93N_DE_LA_SESI%C3%93N_N.%C2%BA_056_DEL_PLENO_DE_LA_ASAMBLEA_NACIONAL._ECUADOR%2C_09_DE_DICIEMBRE_DE_2025_%28cropped%29.jpg/500px-Enner_Valencia_CONTINUACI%C3%93N_DE_LA_SESI%C3%93N_N.%C2%BA_056_DEL_PLENO_DE_LA_ASAMBLEA_NACIONAL._ECUADOR%2C_09_DE_DICIEMBRE_DE_2025_%28cropped%29.jpg"
    },
    "match": 56,
    "date": "2026-06-25",
@@ -2659,10 +2659,10 @@
   },
   {
    "motm": {
-    "player": "A. Ueda",
+    "player": "Ayase Ueda",
     "team": "Japan",
-    "confidence": 0.155,
-    "photo": "https://media.api-sports.io/football/players/72155.png"
+    "confidence": 0.157,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg"
    },
    "match": 57,
    "date": "2026-06-25",
@@ -2696,10 +2696,10 @@
   },
   {
    "motm": {
-    "player": "C. Gakpo",
+    "player": "Cody Gakpo",
     "team": "Netherlands",
     "confidence": 0.145,
-    "photo": "https://media.api-sports.io/football/players/247.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Cody_Gakpo_06042025_%282%29_%28cropped%29.jpg/500px-Cody_Gakpo_06042025_%282%29_%28cropped%29.jpg"
    },
    "match": 58,
    "date": "2026-06-25",
@@ -2733,10 +2733,10 @@
   },
   {
    "motm": {
-    "player": "K. Akt\u00fcrkoglu",
+    "player": "Kerem Akt\u00fcrko\u011flu",
     "team": "Turkey",
-    "confidence": 0.145,
-    "photo": "https://media.api-sports.io/football/players/142959.png"
+    "confidence": 0.119,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Muhammed_Kerem_Akt%C3%BCrko%C4%9Flu.png/500px-Muhammed_Kerem_Akt%C3%BCrko%C4%9Flu.png"
    },
    "match": 59,
    "date": "2026-06-26",
@@ -2770,10 +2770,10 @@
   },
   {
    "motm": {
-    "player": "J. Enciso",
+    "player": "Antonio Sanabria",
     "team": "Paraguay",
     "confidence": 0.079,
-    "photo": "https://media.api-sports.io/football/players/70747.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Antonio_Sanabria%2C_2025_%28cropped%29.jpg/500px-Antonio_Sanabria%2C_2025_%28cropped%29.jpg"
    },
    "match": 60,
    "date": "2026-06-26",
@@ -2809,8 +2809,8 @@
    "motm": {
     "player": "Kylian Mbapp\u00e9",
     "team": "France",
-    "confidence": 0.197,
-    "photo": "https://media.api-sports.io/football/players/278.png"
+    "confidence": 0.192,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Picture_with_Mbapp%C3%A9_%28cropped_and_rotated%29.jpg/500px-Picture_with_Mbapp%C3%A9_%28cropped_and_rotated%29.jpg"
    },
    "match": 61,
    "date": "2026-06-26",
@@ -2844,10 +2844,10 @@
   },
   {
    "motm": {
-    "player": "S. Man\u00e9",
+    "player": "Sadio Man\u00e9",
     "team": "Senegal",
-    "confidence": 0.111,
-    "photo": "https://media.api-sports.io/football/players/304.png"
+    "confidence": 0.112,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Sadio_Mane_Al-Nassr.jpg/500px-Sadio_Mane_Al-Nassr.jpg"
    },
    "match": 62,
    "date": "2026-06-26",
@@ -2881,10 +2881,10 @@
   },
   {
    "motm": {
-    "player": "M. Taremi",
+    "player": "Mehdi Taremi",
     "team": "Iran",
-    "confidence": 0.182,
-    "photo": "https://media.api-sports.io/football/players/42315.png"
+    "confidence": 0.151,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/74/Iran_-_Japan%2C_AFC_Asian_Cup_2019_42_%28cropped%29.jpg"
    },
    "match": 63,
    "date": "2026-06-27",
@@ -2918,10 +2918,10 @@
   },
   {
    "motm": {
-    "player": "R. Lukaku",
+    "player": "Romelu Lukaku",
     "team": "Belgium",
     "confidence": 0.166,
-    "photo": "https://media.api-sports.io/football/players/907.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Romelu_Lukaku_2021.jpg/500px-Romelu_Lukaku_2021.jpg"
    },
    "match": 64,
    "date": "2026-06-27",
@@ -2955,10 +2955,10 @@
   },
   {
    "motm": {
-    "player": "Saleh Al Shehri",
+    "player": "Firas Al-Buraikan",
     "team": "Saudi Arabia",
-    "confidence": 0.121,
-    "photo": "https://media.api-sports.io/football/players/44551.png"
+    "confidence": 0.111,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Firas_Al-Buraikan_2026.jpg/500px-Firas_Al-Buraikan_2026.jpg"
    },
    "match": 65,
    "date": "2026-06-27",
@@ -2994,8 +2994,8 @@
    "motm": {
     "player": "Mikel Oyarzabal",
     "team": "Spain",
-    "confidence": 0.11,
-    "photo": "https://media.api-sports.io/football/players/47323.png"
+    "confidence": 0.109,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_108_%28cropped%29.jpg/500px-UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_108_%28cropped%29.jpg"
    },
    "match": 66,
    "date": "2026-06-27",
@@ -3029,10 +3029,10 @@
   },
   {
    "motm": {
-    "player": "H. Kane",
+    "player": "Harry Kane",
     "team": "England",
-    "confidence": 0.27,
-    "photo": "https://media.api-sports.io/football/players/184.png"
+    "confidence": 0.267,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Harry_Kane_on_October_10%2C_2023.jpg/500px-Harry_Kane_on_October_10%2C_2023.jpg"
    },
    "match": 67,
    "date": "2026-06-27",
@@ -3066,10 +3066,10 @@
   },
   {
    "motm": {
-    "player": "A. Kramaric",
+    "player": "Andrej Kramari\u0107",
     "team": "Croatia",
-    "confidence": 0.181,
-    "photo": "https://media.api-sports.io/football/players/726.png"
+    "confidence": 0.198,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Andrej_Kramari%C4%87_2018.jpg/500px-Andrej_Kramari%C4%87_2018.jpg"
    },
    "match": 68,
    "date": "2026-06-27",
@@ -3103,10 +3103,10 @@
   },
   {
    "motm": {
-    "player": "M. Arnautovic",
+    "player": "Marko Arnautovi\u0107",
     "team": "Austria",
-    "confidence": 0.097,
-    "photo": "https://media.api-sports.io/football/players/18830.png"
+    "confidence": 0.107,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg/500px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg"
    },
    "match": 69,
    "date": "2026-06-28",
@@ -3140,10 +3140,10 @@
   },
   {
    "motm": {
-    "player": "Lautaro Mart\u00ednez",
+    "player": "Lionel Messi",
     "team": "Argentina",
-    "confidence": 0.173,
-    "photo": "https://media.api-sports.io/football/players/217.png"
+    "confidence": 0.174,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Lionel_Messi_White_House_2026_%283x4_cropped%29.jpg/500px-Lionel_Messi_White_House_2026_%283x4_cropped%29.jpg"
    },
    "match": 70,
    "date": "2026-06-28",
@@ -3177,10 +3177,10 @@
   },
   {
    "motm": {
-    "player": "L. D\u00edaz",
+    "player": "Luis D\u00edaz",
     "team": "Colombia",
     "confidence": 0.091,
-    "photo": "https://media.api-sports.io/football/players/2489.png"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_40_%28Luiz_D%C3%ADaz%29.jpg/500px-FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_40_%28Luiz_D%C3%ADaz%29.jpg"
    },
    "match": 71,
    "date": "2026-06-27",
@@ -3214,10 +3214,10 @@
   },
   {
    "motm": {
-    "player": "A. Fayzullaev",
+    "player": "Abbosbek Fayzullaev",
     "team": "Uzbekistan",
-    "confidence": 0.094,
-    "photo": "https://media.api-sports.io/football/players/263676.png"
+    "confidence": 0.075,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Abbosbek_Fayzullaev_11_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_UECL_20250821_%285%29.jpg/500px-Abbosbek_Fayzullaev_11_%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_FK_UECL_20250821_%285%29.jpg"
    },
    "match": 72,
    "date": "2026-06-27",
@@ -3252,404 +3252,404 @@
  ],
  "top_scorers": [
   {
-   "player": "H. Kane",
+   "player": "Harry Kane",
    "team": "England",
-   "exp_goals": 4.04,
-   "p_top_scorer": 0.2362,
+   "exp_goals": 4.01,
+   "p_top_scorer": 0.2343,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/184.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Harry_Kane_on_October_10%2C_2023.jpg/500px-Harry_Kane_on_October_10%2C_2023.jpg"
   },
   {
    "player": "Kylian Mbapp\u00e9",
    "team": "France",
-   "exp_goals": 3.81,
-   "p_top_scorer": 0.2084,
+   "exp_goals": 3.76,
+   "p_top_scorer": 0.2059,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/278.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Picture_with_Mbapp%C3%A9_%28cropped_and_rotated%29.jpg/500px-Picture_with_Mbapp%C3%A9_%28cropped_and_rotated%29.jpg"
   },
   {
-   "player": "E. Haaland",
+   "player": "Erling Haaland",
    "team": "Norway",
-   "exp_goals": 2.99,
-   "p_top_scorer": 0.1174,
+   "exp_goals": 3.03,
+   "p_top_scorer": 0.1233,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/1100.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/500px-Erling_Haaland_June_2025.jpg"
   },
   {
-   "player": "E. Valencia",
+   "player": "Enner Valencia",
    "team": "Ecuador",
-   "exp_goals": 2.66,
-   "p_top_scorer": 0.0722,
+   "exp_goals": 2.67,
+   "p_top_scorer": 0.0795,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/35533.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Enner_Valencia_CONTINUACI%C3%93N_DE_LA_SESI%C3%93N_N.%C2%BA_056_DEL_PLENO_DE_LA_ASAMBLEA_NACIONAL._ECUADOR%2C_09_DE_DICIEMBRE_DE_2025_%28cropped%29.jpg/500px-Enner_Valencia_CONTINUACI%C3%93N_DE_LA_SESI%C3%93N_N.%C2%BA_056_DEL_PLENO_DE_LA_ASAMBLEA_NACIONAL._ECUADOR%2C_09_DE_DICIEMBRE_DE_2025_%28cropped%29.jpg"
   },
   {
-   "player": "Lautaro Mart\u00ednez",
+   "player": "Lionel Messi",
    "team": "Argentina",
-   "exp_goals": 2.47,
-   "p_top_scorer": 0.0606,
+   "exp_goals": 2.48,
+   "p_top_scorer": 0.0604,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/217.png"
-  },
-  {
-   "player": "L. Messi",
-   "team": "Argentina",
-   "exp_goals": 2.46,
-   "p_top_scorer": 0.0574,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/154.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Lionel_Messi_White_House_2026_%283x4_cropped%29.jpg/500px-Lionel_Messi_White_House_2026_%283x4_cropped%29.jpg"
   },
   {
    "player": "Mikel Oyarzabal",
    "team": "Spain",
    "exp_goals": 2.44,
-   "p_top_scorer": 0.0564,
+   "p_top_scorer": 0.0577,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/47323.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_108_%28cropped%29.jpg/500px-UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_108_%28cropped%29.jpg"
   },
   {
-   "player": "M. Taremi",
-   "team": "Iran",
-   "exp_goals": 2.4,
-   "p_top_scorer": 0.0557,
+   "player": "Lautaro Mart\u00ednez",
+   "team": "Argentina",
+   "exp_goals": 2.45,
+   "p_top_scorer": 0.057,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/42315.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Lautaro_Martinez_ARGENTINA_VS_VENEZUELA_2017.jpg/500px-Lautaro_Martinez_ARGENTINA_VS_VENEZUELA_2017.jpg"
   },
   {
    "player": "Cristiano Ronaldo",
    "team": "Portugal",
-   "exp_goals": 2.27,
-   "p_top_scorer": 0.0506,
+   "exp_goals": 2.24,
+   "p_top_scorer": 0.0461,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/874.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/President_Donald_Trump_meets_with_Cristiano_Ronaldo_in_the_Oval_Office_%2854933344262%29_%28cropped_and_rotated%29.jpg/500px-President_Donald_Trump_meets_with_Cristiano_Ronaldo_in_the_Oval_Office_%2854933344262%29_%28cropped_and_rotated%29.jpg"
   },
   {
-   "player": "L. D\u00edaz",
+   "player": "Luis D\u00edaz",
    "team": "Colombia",
    "exp_goals": 2.1,
-   "p_top_scorer": 0.0387,
+   "p_top_scorer": 0.0421,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/2489.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_40_%28Luiz_D%C3%ADaz%29.jpg/500px-FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_40_%28Luiz_D%C3%ADaz%29.jpg"
   },
   {
    "player": "Raphinha",
    "team": "Brazil",
-   "exp_goals": 2.02,
-   "p_top_scorer": 0.032,
+   "exp_goals": 2.09,
+   "p_top_scorer": 0.0388,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/1496.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Raphael_Dias_Belloli_2023.jpg/500px-Raphael_Dias_Belloli_2023.jpg"
+  },
+  {
+   "player": "Mehdi Taremi",
+   "team": "Iran",
+   "exp_goals": 2.01,
+   "p_top_scorer": 0.0342,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/74/Iran_-_Japan%2C_AFC_Asian_Cup_2019_42_%28cropped%29.jpg"
   },
   {
    "player": "Mikel Merino",
    "team": "Spain",
-   "exp_goals": 1.96,
-   "p_top_scorer": 0.0271,
+   "exp_goals": 1.97,
+   "p_top_scorer": 0.0264,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/47311.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/1_mikel_merino_arsenal_2025_%28cropped%29.jpg/500px-1_mikel_merino_arsenal_2025_%28cropped%29.jpg"
   },
   {
-   "player": "R. Lukaku",
-   "team": "Belgium",
-   "exp_goals": 1.84,
-   "p_top_scorer": 0.0231,
+   "player": "Andrej Kramari\u0107",
+   "team": "Croatia",
+   "exp_goals": 1.87,
+   "p_top_scorer": 0.0253,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/907.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Andrej_Kramari%C4%87_2018.jpg/500px-Andrej_Kramari%C4%87_2018.jpg"
+  },
+  {
+   "player": "Romelu Lukaku",
+   "team": "Belgium",
+   "exp_goals": 1.86,
+   "p_top_scorer": 0.0248,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Romelu_Lukaku_2021.jpg/500px-Romelu_Lukaku_2021.jpg"
   },
   {
    "player": "Mohamed Salah",
    "team": "Egypt",
-   "exp_goals": 1.81,
-   "p_top_scorer": 0.023,
+   "exp_goals": 1.78,
+   "p_top_scorer": 0.0243,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/306.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mohamed_Salah_2018.jpg/500px-Mohamed_Salah_2018.jpg"
   },
   {
-   "player": "A. Ueda",
+   "player": "Ayase Ueda",
    "team": "Japan",
-   "exp_goals": 1.74,
-   "p_top_scorer": 0.0197,
+   "exp_goals": 1.79,
+   "p_top_scorer": 0.0229,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/72155.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg"
   },
   {
-   "player": "A. El Kaabi",
+   "player": "Ayoub El Kaabi",
    "team": "Morocco",
-   "exp_goals": 1.76,
-   "p_top_scorer": 0.0194,
+   "exp_goals": 1.74,
+   "p_top_scorer": 0.0223,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/2722.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ayoub_El_Kaabi_vs_Niger_%28cropped%29.jpg/500px-Ayoub_El_Kaabi_vs_Niger_%28cropped%29.jpg"
   },
   {
-   "player": "V. Gy\u00f6keres",
+   "player": "Viktor Gy\u00f6keres",
    "team": "Sweden",
-   "exp_goals": 1.7,
+   "exp_goals": 1.68,
+   "p_top_scorer": 0.0211,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Viktor_Gy%C3%B6keres_2018.jpg/500px-Viktor_Gy%C3%B6keres_2018.jpg"
+  },
+  {
+   "player": "Cody Gakpo",
+   "team": "Netherlands",
+   "exp_goals": 1.64,
    "p_top_scorer": 0.0178,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/18979.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Cody_Gakpo_06042025_%282%29_%28cropped%29.jpg/500px-Cody_Gakpo_06042025_%282%29_%28cropped%29.jpg"
   },
   {
-   "player": "A. Kramaric",
-   "team": "Croatia",
-   "exp_goals": 1.7,
-   "p_top_scorer": 0.0173,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/726.png"
-  },
-  {
-   "player": "C. Gakpo",
-   "team": "Netherlands",
-   "exp_goals": 1.61,
-   "p_top_scorer": 0.0173,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/247.png"
-  },
-  {
-   "player": "K. Akt\u00fcrkoglu",
-   "team": "Turkey",
-   "exp_goals": 1.62,
-   "p_top_scorer": 0.0164,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/142959.png"
-  },
-  {
-   "player": "J. \u00c1lvarez",
+   "player": "Juli\u00e1n Alvarez",
    "team": "Argentina",
-   "exp_goals": 1.68,
-   "p_top_scorer": 0.0163,
+   "exp_goals": 1.69,
+   "p_top_scorer": 0.017,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/6009.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/03/Argentina_national_football_team_-_2_-_2022_%28Juli%C3%A1n_%C3%81lvarez%29.jpg"
   },
   {
-   "player": "M. Amoura",
+   "player": "Mohamed Amoura",
    "team": "Algeria",
    "exp_goals": 1.49,
-   "p_top_scorer": 0.0154,
+   "p_top_scorer": 0.0149,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/200139.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/29/Mohammed_Amoura_training_against_Mozambique.png"
   },
   {
-   "player": "Son Heung-Min",
-   "team": "South Korea",
-   "exp_goals": 1.53,
-   "p_top_scorer": 0.0142,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/186.png"
-  },
-  {
-   "player": "D. N\u00fa\u00f1ez",
+   "player": "Darwin N\u00fa\u00f1ez",
    "team": "Uruguay",
-   "exp_goals": 1.53,
-   "p_top_scorer": 0.012,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/51617.png"
-  },
-  {
-   "player": "F. Wirtz",
-   "team": "Germany",
    "exp_goals": 1.52,
-   "p_top_scorer": 0.0117,
+   "p_top_scorer": 0.0141,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/203224.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg/500px-Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg"
   },
   {
-   "player": "Vin\u00edcius J\u00fanior",
-   "team": "Brazil",
-   "exp_goals": 1.45,
-   "p_top_scorer": 0.0109,
+   "player": "Son Heung-min",
+   "team": "South Korea",
+   "exp_goals": 1.49,
+   "p_top_scorer": 0.014,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/762.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg/500px-BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg"
   },
   {
    "player": "Brahim D\u00edaz",
    "team": "Morocco",
-   "exp_goals": 1.48,
-   "p_top_scorer": 0.0103,
+   "exp_goals": 1.53,
+   "p_top_scorer": 0.013,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/744.png"
-  },
-  {
-   "player": "Z. Amdouni",
-   "team": "Switzerland",
-   "exp_goals": 1.57,
-   "p_top_scorer": 0.0095,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/123469.png"
-  },
-  {
-   "player": "Ferran Torres",
-   "team": "Spain",
-   "exp_goals": 1.4,
-   "p_top_scorer": 0.0089,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/931.png"
-  },
-  {
-   "player": "J. David",
-   "team": "Canada",
-   "exp_goals": 1.44,
-   "p_top_scorer": 0.0086,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/8489.png"
-  },
-  {
-   "player": "B. Embolo",
-   "team": "Switzerland",
-   "exp_goals": 1.35,
-   "p_top_scorer": 0.0081,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/421.png"
-  },
-  {
-   "player": "M. Mohebi",
-   "team": "Iran",
-   "exp_goals": 1.33,
-   "p_top_scorer": 0.0079,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/134217.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Brahim_Diaz_2_vs_Niger_%28cropped%29_%28cropped%29.jpg/500px-Brahim_Diaz_2_vs_Niger_%28cropped%29_%28cropped%29.jpg"
   },
   {
    "player": "Bruno Fernandes",
    "team": "Portugal",
-   "exp_goals": 1.41,
-   "p_top_scorer": 0.0075,
+   "exp_goals": 1.4,
+   "p_top_scorer": 0.0111,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/1485.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Bruno_Fernandes_USMNT_v_Portugal_Mar_31_2026-27_%28cropped%29.jpg/500px-Bruno_Fernandes_USMNT_v_Portugal_Mar_31_2026-27_%28cropped%29.jpg"
   },
   {
-   "player": "T. Yengi",
-   "team": "Australia",
-   "exp_goals": 1.19,
+   "player": "Zeki Amdouni",
+   "team": "Switzerland",
+   "exp_goals": 1.53,
+   "p_top_scorer": 0.0108,
+   "goals_so_far": 0,
+   "photo": null
+  },
+  {
+   "player": "Vin\u00edcius J\u00fanior",
+   "team": "Brazil",
+   "exp_goals": 1.43,
+   "p_top_scorer": 0.0102,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/2023_05_06_Final_de_la_Copa_del_Rey_-_52879242230_%28cropped%29.jpg/500px-2023_05_06_Final_de_la_Copa_del_Rey_-_52879242230_%28cropped%29.jpg"
+  },
+  {
+   "player": "Ferran Torres",
+   "team": "Spain",
+   "exp_goals": 1.44,
+   "p_top_scorer": 0.0088,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Ferran_Torres_2019.png/500px-Ferran_Torres_2019.png"
+  },
+  {
+   "player": "Florian Wirtz",
+   "team": "Germany",
+   "exp_goals": 1.46,
+   "p_top_scorer": 0.0085,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Florian_Wirtz%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg/500px-Florian_Wirtz%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg"
+  },
+  {
+   "player": "Marko Arnautovi\u0107",
+   "team": "Austria",
+   "exp_goals": 1.26,
+   "p_top_scorer": 0.0081,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg/500px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Marko_Arnautovi%C4%87_850_1633.jpg"
+  },
+  {
+   "player": "Jonathan David",
+   "team": "Canada",
+   "exp_goals": 1.35,
+   "p_top_scorer": 0.0073,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Jonathan_David_asse_losc_2425_%28cropped%29.jpg/500px-Jonathan_David_asse_losc_2425_%28cropped%29.jpg"
+  },
+  {
+   "player": "Kerem Akt\u00fcrko\u011flu",
+   "team": "Turkey",
+   "exp_goals": 1.31,
+   "p_top_scorer": 0.0072,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Muhammed_Kerem_Akt%C3%BCrko%C4%9Flu.png/500px-Muhammed_Kerem_Akt%C3%BCrko%C4%9Flu.png"
+  },
+  {
+   "player": "Breel Embolo",
+   "team": "Switzerland",
+   "exp_goals": 1.34,
    "p_top_scorer": 0.0069,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/296645.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2022128160447_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_1422_-_B70I7533_%28cropped%29.jpg/500px-2022128160447_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_1422_-_B70I7533_%28cropped%29.jpg"
   },
   {
-   "player": "M. Arnautovic",
-   "team": "Austria",
-   "exp_goals": 1.14,
+   "player": "Tete Yengi",
+   "team": "Australia",
+   "exp_goals": 1.16,
+   "p_top_scorer": 0.0068,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Tete_Yengi_-_Kelty_Hearts_-_July_2024.jpg/500px-Tete_Yengi_-_Kelty_Hearts_-_July_2024.jpg"
+  },
+  {
+   "player": "Scott McTominay",
+   "team": "Scotland",
+   "exp_goals": 1.18,
    "p_top_scorer": 0.0067,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/18830.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Manchester_United_v_Liverpool%2C_22_August_2022_%2821%29_%28Scott_McTominay%29.jpg/500px-Manchester_United_v_Liverpool%2C_22_August_2022_%2821%29_%28Scott_McTominay%29.jpg"
   },
   {
-   "player": "S. McTominay",
-   "team": "Scotland",
-   "exp_goals": 1.23,
+   "player": "Jamal Musiala",
+   "team": "Germany",
+   "exp_goals": 1.24,
    "p_top_scorer": 0.0064,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/903.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jamal_Musiala_2022_%28cropped%29.jpg"
   },
   {
-   "player": "J. Enciso",
-   "team": "Paraguay",
-   "exp_goals": 1.15,
-   "p_top_scorer": 0.0062,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/70747.png"
-  },
-  {
-   "player": "M. Depay",
+   "player": "Memphis Depay",
    "team": "Netherlands",
    "exp_goals": 1.26,
-   "p_top_scorer": 0.0062,
+   "p_top_scorer": 0.0064,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/667.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Memphis_Depay_2019.jpg"
   },
   {
-   "player": "R. Jim\u00e9nez",
-   "team": "Mexico",
-   "exp_goals": 1.28,
-   "p_top_scorer": 0.006,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/2887.png"
-  },
-  {
-   "player": "I. D\u00edaz",
+   "player": "Ismael D\u00edaz",
    "team": "Panama",
-   "exp_goals": 1.18,
-   "p_top_scorer": 0.0059,
+   "exp_goals": 1.2,
+   "p_top_scorer": 0.0061,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/96615.png"
+   "photo": null
+  },
+  {
+   "player": "Julio Enciso",
+   "team": "Paraguay",
+   "exp_goals": 1.15,
+   "p_top_scorer": 0.0061,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/40/Enciso_2022.jpg"
+  },
+  {
+   "player": "Ra\u00fal Jim\u00e9nez",
+   "team": "Mexico",
+   "exp_goals": 1.23,
+   "p_top_scorer": 0.0051,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg/500px-Ra%C3%BAl_Jim%C3%A9nez_04032026_%281%29.jpg"
   },
   {
    "player": "Lamine Yamal",
    "team": "Spain",
    "exp_goals": 1.25,
-   "p_top_scorer": 0.0054,
+   "p_top_scorer": 0.005,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/386828.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Lamine_Yamal_in_2025.jpg/500px-Lamine_Yamal_in_2025.jpg"
   },
   {
-   "player": "J. Musiala",
-   "team": "Germany",
-   "exp_goals": 1.27,
-   "p_top_scorer": 0.0054,
+   "player": "Antonio Sanabria",
+   "team": "Paraguay",
+   "exp_goals": 1.14,
+   "p_top_scorer": 0.0048,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/181812.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Antonio_Sanabria%2C_2025_%28cropped%29.jpg/500px-Antonio_Sanabria%2C_2025_%28cropped%29.jpg"
   },
   {
-   "player": "Ali Olwan",
-   "team": "Jordan",
-   "exp_goals": 1.19,
-   "p_top_scorer": 0.0052,
+   "player": "Kevin De Bruyne",
+   "team": "Belgium",
+   "exp_goals": 1.11,
+   "p_top_scorer": 0.0044,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/164026.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
   },
   {
    "player": "Aymen Hussein",
    "team": "Iraq",
-   "exp_goals": 1.06,
-   "p_top_scorer": 0.0044,
+   "exp_goals": 1.01,
+   "p_top_scorer": 0.0042,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/49451.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/78/4822953_AE7I9053_%28cropped2%29.jpg"
   },
   {
-   "player": "A. Sanabria",
-   "team": "Paraguay",
-   "exp_goals": 1.14,
-   "p_top_scorer": 0.0044,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/2522.png"
-  },
-  {
-   "player": "K. De Bruyne",
-   "team": "Belgium",
-   "exp_goals": 1.09,
-   "p_top_scorer": 0.0041,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/629.png"
-  },
-  {
-   "player": "I. Saibari",
-   "team": "Morocco",
-   "exp_goals": 1.06,
-   "p_top_scorer": 0.0039,
-   "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/161897.png"
-  },
-  {
-   "player": "S. Man\u00e9",
+   "player": "Sadio Man\u00e9",
    "team": "Senegal",
-   "exp_goals": 1.03,
-   "p_top_scorer": 0.0037,
+   "exp_goals": 1.04,
+   "p_top_scorer": 0.0042,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/304.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Sadio_Mane_Al-Nassr.jpg/500px-Sadio_Mane_Al-Nassr.jpg"
   },
   {
-   "player": "B. Saka",
-   "team": "England",
-   "exp_goals": 1.08,
+   "player": "C\u00e9sar Montes",
+   "team": "Mexico",
+   "exp_goals": 1.09,
+   "p_top_scorer": 0.0035,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a9/C%C3%A9sar_Montes.png"
+  },
+  {
+   "player": "Jhon C\u00f3rdoba",
+   "team": "Colombia",
+   "exp_goals": 1.0,
    "p_top_scorer": 0.0034,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/1460.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Jhon_C%C3%B3rdoba_2022.jpg"
   },
   {
-   "player": "Nico Williams",
-   "team": "Spain",
-   "exp_goals": 1.07,
-   "p_top_scorer": 0.0033,
+   "player": "Ismael Saibari",
+   "team": "Morocco",
+   "exp_goals": 0.99,
+   "p_top_scorer": 0.0032,
    "goals_so_far": 0,
-   "photo": "https://media.api-sports.io/football/players/183799.png"
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Ismael_Saibari_vs_Niger_%28cropped%29.jpg/500px-Ismael_Saibari_vs_Niger_%28cropped%29.jpg"
+  },
+  {
+   "player": "Luis Su\u00e1rez",
+   "team": "Colombia",
+   "exp_goals": 1.01,
+   "p_top_scorer": 0.0032,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Luis_Javier_Su%C3%A1rez_Charris.jpg/500px-Luis_Javier_Su%C3%A1rez_Charris.jpg"
+  },
+  {
+   "player": "Jackson Irvine",
+   "team": "Australia",
+   "exp_goals": 0.95,
+   "p_top_scorer": 0.0031,
+   "goals_so_far": 0,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/66/4822293_AE7I6590_%28Jackson_Irvine%29.jpg"
   }
  ]
 }

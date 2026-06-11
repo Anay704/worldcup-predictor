@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { useApi } from '../api.js'
 import { Flag, Skeleton, ErrorNote } from '../components/ui.jsx'
-import { Pitch, ShotDots, DangerGrid } from '../components/Pitch.jsx'
+import { Pitch, ShotDots, DangerGrid, FullPitch, HeatZones } from '../components/Pitch.jsx'
 
 const WC_TEAMS_HINT = 'International tournament shots (WC 18/22, Euro 20/24, Copa 24, AFCON 23)'
 
@@ -17,11 +17,15 @@ function StatBlock({ label, value, accent }) {
 export default function XGLab() {
   const teams = useApi('/api/teams')
   const zones = useApi('/api/danger-zones')
-  const finishing = useApi('/api/players/finishing')
   const [team, setTeam] = useState('Spain')
   const [player, setPlayer] = useState('all')
   const [mode, setMode] = useState('shots')
   const shots = useApi(team ? `/api/team/${encodeURIComponent(team)}/shots` : null)
+  const playerHeat = useApi(
+    mode === 'heat' && player !== 'all'
+      ? `/api/players/${encodeURIComponent(player)}/heatmap?team=${encodeURIComponent(team)}`
+      : null,
+  )
 
   const players = useMemo(() => {
     if (!shots.data) return []
@@ -63,7 +67,7 @@ export default function XGLab() {
         </select>
         <div className="seg-control" role="group" aria-label="view mode">
           <button className={mode === 'shots' ? 'on' : ''} onClick={() => setMode('shots')}>Shots</button>
-          <button className={mode === 'heat' ? 'on' : ''} onClick={() => setMode('heat')}>Heat (all teams)</button>
+          <button className={mode === 'heat' ? 'on' : ''} onClick={() => setMode('heat')}>Heatmap</button>
         </div>
       </div>
 
@@ -71,13 +75,25 @@ export default function XGLab() {
         <div className="card fade-in" style={{ gridColumn: 'span 8' }}>
           <div className="card-label" style={{ display: 'flex', justifyContent: 'space-between' }}>
             <span style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
-              {mode === 'shots' ? <><Flag team={team} size={16} /> {team} — {player === 'all' ? 'all players' : player}</> : 'League-wide danger zones'}
+              {mode === 'shots'
+                ? <><Flag team={team} size={16} /> {team} — {player === 'all' ? 'all players' : player}</>
+                : player === 'all'
+                  ? 'League-wide danger zones'
+                  : <><Flag team={team} size={16} /> {player} — action heatmap</>}
             </span>
-            <span style={{ color: 'var(--text-faint)', textTransform: 'none', letterSpacing: 0 }}>{WC_TEAMS_HINT}</span>
+            <span style={{ color: 'var(--text-faint)', textTransform: 'none', letterSpacing: 0 }}>
+              {mode === 'heat' && player !== 'all' && playerHeat.data
+                ? playerHeat.data.source_note
+                : WC_TEAMS_HINT}
+            </span>
           </div>
           {mode === 'shots'
             ? (shots.loading ? <Skeleton h={430} /> : <Pitch>{<ShotDots shots={visible} />}</Pitch>)
-            : (zones.data ? <Pitch><DangerGrid cells={zones.data} /></Pitch> : <Skeleton h={430} />)}
+            : player === 'all'
+              ? (zones.data ? <Pitch><DangerGrid cells={zones.data} /></Pitch> : <Skeleton h={430} />)
+              : (playerHeat.data
+                ? <FullPitch><HeatZones grid={playerHeat.data.grid} /></FullPitch>
+                : <Skeleton h={430} />)}
         </div>
 
         <div style={{ gridColumn: 'span 4', display: 'flex', flexDirection: 'column', gap: 16 }}>
@@ -89,21 +105,10 @@ export default function XGLab() {
               <StatBlock label="expected goals" value={agg.xg.toFixed(1)} />
               <StatBlock label="goals − xG" accent value={`${agg.diff >= 0 ? '+' : ''}${agg.diff.toFixed(1)}`} />
             </div>
-          </div>
-          <div className="card fade-in" style={{ flex: 1, overflow: 'auto', maxHeight: 330 }}>
-            <div className="card-label">Clinical finishers (goals − xG)</div>
-            <table className="data">
-              <tbody>
-                {finishing.data?.players.slice(0, 10).map((p) => (
-                  <tr key={p.player + p.team}>
-                    <td style={{ fontWeight: 550, fontSize: 12.5 }}>{p.player}<br />
-                      <span style={{ color: 'var(--text-faint)', fontWeight: 400, fontSize: 11 }}>{p.team}</span>
-                    </td>
-                    <td className="num" style={{ textAlign: 'right', color: 'var(--accent)' }}>+{p.g_minus_xg.toFixed(1)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+            <p style={{ fontSize: 12, color: 'var(--text-faint)', margin: '14px 0 0' }}>
+              Select a player and switch to Heatmap for their full-pitch
+              action map, or open their profile from the team page.
+            </p>
           </div>
         </div>
       </div>

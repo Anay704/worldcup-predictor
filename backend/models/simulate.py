@@ -267,6 +267,8 @@ def load_scorer_shares():
     gs = gs[(gs.date >= "2023-06-01") & (gs.own_goal != True)]  # noqa: E712
     squads_path = ROOT / "data" / "raw" / "squads.json"
     squads = json.load(open(squads_path)) if squads_path.exists() else {}
+    photos_path = PROC / "player_photos.json"
+    photo_map = json.load(open(photos_path)) if photos_path.exists() else {}
 
     shares, photos, keymaps = {}, {}, {}
     for team in TEAMS:
@@ -296,9 +298,9 @@ def load_scorer_shares():
             names.append(p["name"])
             vals.append(goals[p["name"]]
                         + POSITION_PRIOR.get(p.get("position"), 0.1))
-            if p.get("id"):
-                photos[(p["name"], team)] = (
-                    f"https://media.api-sports.io/football/players/{p['id']}.png")
+            photo = photo_map.get(f"{team}|{p['name']}")
+            if photo:
+                photos[(p["name"], team)] = photo
         vals = np.array(vals)
         shares[team] = (names, vals / vals.sum())
     return shares, photos, keymaps

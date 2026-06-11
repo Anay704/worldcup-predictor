@@ -6,6 +6,7 @@ import Bracket from './pages/Bracket.jsx'
 import XGLab from './pages/XGLab.jsx'
 import Teams from './pages/Teams.jsx'
 import Team from './pages/Team.jsx'
+import PlayerPage from './pages/PlayerPage.jsx'
 import Model from './pages/Model.jsx'
 
 const links = [
@@ -39,6 +40,7 @@ export default function App() {
           <Route path="/xg" element={<XGLab />} />
           <Route path="/teams" element={<Teams />} />
           <Route path="/team/:name" element={<Team />} />
+          <Route path="/player/:name" element={<PlayerPage />} />
           <Route path="/model" element={<Model />} />
         </Routes>
       </main>

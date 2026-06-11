@@ -7,7 +7,9 @@ bookmaker odds) plug in once the key is configured via WC_API_FOOTBALL_KEY.
 """
 
 import json
+import math
 import threading
+import unicodedata
 import xml.etree.ElementTree as ET
 from functools import lru_cache
 from pathlib import Path
@@ -18,6 +20,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from backend.api import live as live_mod
+from backend.data import fbref, wiki_player
 
 ROOT = Path(__file__).resolve().parents[2]
 PROC = ROOT / "data" / "processed"
@@ -64,6 +67,64 @@ def squads():
 @lru_cache(maxsize=1)
 def features_df():
     return pd.read_csv(PROC / "match_features.csv", parse_dates=["date"])
+
+
+@lru_cache(maxsize=1)
+def photos():
+    path = PROC / "player_photos.json"
+    return json.load(open(path)) if path.exists() else {}
+
+
+@lru_cache(maxsize=1)
+def heatmaps():
+    path = PROC / "player_heatmaps.json"
+    return json.load(open(path)) if path.exists() else {}
+
+
+@lru_cache(maxsize=1)
+def goalscorers_df():
+    return pd.read_csv(ROOT / "data" / "raw" / "goalscorers.csv",
+                       parse_dates=["date"])
+
+
+def _norm(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return s.lower().replace("-", " ").replace(".", "").strip()
+
+
+def _tokens(s):
+    return set(_norm(s).split())
+
+
+def _find_squad_player(name, team=None):
+    sq = squads()
+    teams = [team] if team in sq else list(sq)
+    for t in teams:
+        for p in sq[t]["players"]:
+            if p["name"] == name:
+                return t, p
+    n = _norm(name)
+    for t in teams:
+        for p in sq[t]["players"]:
+            if _norm(p["name"]) == n:
+                return t, p
+    return None, None
+
+
+def _fuzzy_lookup(name, candidates):
+    """Squad names are short ('Lionel Messi'); StatsBomb names are long
+    ('Lionel Andrés Messi Cuccittini') — match by token subset, surname."""
+    n = _norm(name)
+    if n in candidates:
+        return candidates[n]
+    want = _tokens(name)
+    subset = [v for k, v in candidates.items() if want <= _tokens(k)]
+    if len(subset) == 1:
+        return subset[0]
+    surname = _norm(name).split()[-1] if _norm(name) else ""
+    by_surname = [v for k, v in candidates.items()
+                  if surname and _norm(k).split()[-1:] == [surname]]
+    return by_surname[0] if len(by_surname) == 1 else None
 
 
 def _clear_caches():
@@ -169,11 +230,115 @@ def team_detail(name: str):
             {
                 "name": p["name"], "position": p.get("position"),
                 "age": p.get("age"), "number": p.get("number"),
-                "photo": f"https://media.api-sports.io/football/players/{p['id']}.png"
-                if p.get("id") else None,
+                "club": p.get("club"), "caps": p.get("caps"),
+                "goals": p.get("goals"),
+                "photo": photos().get(f"{name}|{p['name']}"),
             }
             for p in squad
         ],
+    }
+
+
+# position-template heatmaps for players without StatsBomb event data
+HEAT_TEMPLATES = {
+    "Goalkeeper": [(0.5, 4.0, 1.2, 2.5, 1.0), (2.0, 4.0, 2.0, 3.0, 0.25)],
+    "Defender": [(2.5, 4.0, 2.4, 6.0, 1.0), (5.5, 4.0, 3.0, 6.0, 0.45)],
+    "Midfielder": [(5.5, 4.0, 3.2, 5.5, 1.0), (8.5, 4.0, 2.8, 5.0, 0.7)],
+    "Attacker": [(8.5, 4.0, 2.6, 4.5, 1.0), (10.5, 4.0, 1.8, 3.0, 0.9)],
+}
+
+
+def _synthetic_grid(position):
+    bumps = HEAT_TEMPLATES.get(position, HEAT_TEMPLATES["Midfielder"])
+    grid = []
+    for gx in range(12):
+        for gy in range(8):
+            v = 0.0
+            for mx, my, sx, sy, w in bumps:
+                v += w * math.exp(-(((gx - mx) ** 2) / (2 * sx ** 2)
+                                    + ((gy - my) ** 2) / (2 * sy ** 2)))
+            grid.append(round(v * 100))
+    return grid
+
+
+@app.get("/api/players/{name}/heatmap")
+def player_heatmap(name: str, team: str = None):
+    hm = heatmaps()
+    candidates = {k: k for k in hm}
+    key = _fuzzy_lookup(name, candidates)
+    if key and hm[key]["events"] >= 50:
+        h = hm[key]
+        return {"grid": h["grid"], "events": h["events"],
+                "matches": h["matches"], "source": "statsbomb",
+                "source_note": f"{h['events']} actions across "
+                               f"{h['matches']} tournament matches"}
+    t, p = _find_squad_player(name, team)
+    position = (p or {}).get("position") or "Midfielder"
+    return {"grid": _synthetic_grid(position), "events": 0, "matches": 0,
+            "source": "synthetic", "position": position,
+            "source_note": f"estimated from typical {position.lower()} "
+                           "zones — no tournament event data yet"}
+
+
+@app.get("/api/players/{name}/stats")
+def player_stats(name: str, team: str = None):
+    t, p = _find_squad_player(name, team)
+    if p is None:
+        raise HTTPException(404, f"unknown player: {name}")
+
+    career = wiki_player.get_career(p["wiki"]) if p.get("wiki") else []
+
+    fb = fbref.get_player_stats(p["name"])
+    fb_data = fb.get("data")
+
+    # our own tournament shot/xG numbers (StatsBomb names are long → fuzzy)
+    df = shots_df()
+    mine = df[df.team == t]
+    tournament = None
+    sb_names = {n: n for n in mine.player.unique()}
+    sb_name = _fuzzy_lookup(p["name"], sb_names)
+    if sb_name:
+        rows = mine[mine.player == sb_name]
+        tournament = {
+            "shots": int(len(rows)),
+            "goals": int(rows.goal.sum()),
+            "xg": round(float(rows.xg.sum()), 2),
+        }
+
+    # last 5 national-team matches, flagged if this player scored
+    feats = features_df()
+    recent = feats[(feats.home_team == t) | (feats.away_team == t)]
+    recent = recent.sort_values("date").tail(5)
+    gs = goalscorers_df()
+    form = []
+    for r in recent.itertuples():
+        is_home = r.home_team == t
+        scorers = gs[(gs.date == r.date) & (gs.team == t)]
+        scored = bool(len(scorers)) and _fuzzy_lookup(
+            p["name"], {s: s for s in scorers.scorer.dropna()}) is not None
+        form.append({
+            "date": str(r.date.date()),
+            "opponent": r.away_team if is_home else r.home_team,
+            "score": f"{int(r.home_score)}-{int(r.away_score)}" if is_home
+            else f"{int(r.away_score)}-{int(r.home_score)}",
+            "result": ["W", "D", "L"][r.outcome if is_home else 2 - r.outcome],
+            "scored": bool(scored),
+        })
+
+    return {
+        "name": p["name"], "team": t,
+        "position": p.get("position"), "number": p.get("number"),
+        "age": p.get("age"), "dob": p.get("dob"), "club": p.get("club"),
+        "caps": p.get("caps"), "nt_goals": p.get("goals"),
+        "photo": photos().get(f"{t}|{p['name']}"),
+        "career": career,
+        "tournament": tournament,
+        "recent_team_matches": form,
+        "fbref": fb_data,
+        "sources": {
+            "career": "wikipedia" if career else None,
+            "fbref": bool(fb_data),
+        },
     }
 
 

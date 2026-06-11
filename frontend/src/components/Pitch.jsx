@@ -59,6 +59,61 @@ export function ShotDots({ shots }) {
   )
 }
 
+// Full pitch, horizontal, attacking left -> right (StatsBomb 120x80).
+export function FullPitch({ children, height = 420 }) {
+  return (
+    <svg viewBox="-2 -2 124 84" style={{ width: '100%', height, display: 'block' }}
+      role="img" aria-label="full pitch heatmap">
+      <rect x="0" y="0" width="120" height="80" rx="1.5" fill="rgba(255,255,255,0.015)" stroke={LINE} strokeWidth="0.35" />
+      <line x1="60" y1="0" x2="60" y2="80" stroke={LINE} strokeWidth="0.35" />
+      <circle cx="60" cy="40" r="10" fill="none" stroke={LINE} strokeWidth="0.35" />
+      {/* boxes */}
+      <rect x="0" y="18" width="18" height="44" fill="none" stroke={LINE} strokeWidth="0.35" />
+      <rect x="0" y="30" width="6" height="20" fill="none" stroke={LINE} strokeWidth="0.35" />
+      <rect x="102" y="18" width="18" height="44" fill="none" stroke={LINE} strokeWidth="0.35" />
+      <rect x="114" y="30" width="6" height="20" fill="none" stroke={LINE} strokeWidth="0.35" />
+      {/* goals */}
+      <rect x="-1.5" y="36" width="1.5" height="8" fill="none" stroke="rgba(255,255,255,0.45)" strokeWidth="0.35" />
+      <rect x="120" y="36" width="1.5" height="8" fill="none" stroke="rgba(255,255,255,0.45)" strokeWidth="0.35" />
+      {/* penalty arcs + spots */}
+      <circle cx="12" cy="40" r="0.5" fill={LINE} />
+      <circle cx="108" cy="40" r="0.5" fill={LINE} />
+      <path d="M 18 33.7 A 10 10 0 0 1 18 46.3" fill="none" stroke={LINE} strokeWidth="0.35" />
+      <path d="M 102 33.7 A 10 10 0 0 0 102 46.3" fill="none" stroke={LINE} strokeWidth="0.35" />
+      {children}
+    </svg>
+  )
+}
+
+// dark green -> yellow -> red intensity scale
+function heatColor(t) {
+  const lerp = (a, b, u) => Math.round(a + (b - a) * u)
+  const c = t < 0.5
+    ? [lerp(20, 234, t * 2), lerp(83, 179, t * 2), lerp(45, 8, t * 2)]
+    : [lerp(234, 239, (t - 0.5) * 2), lerp(179, 68, (t - 0.5) * 2), lerp(8, 68, (t - 0.5) * 2)]
+  return `rgb(${c[0]},${c[1]},${c[2]})`
+}
+
+// 12x8 grid, row-major gx*8+gy, StatsBomb orientation
+export function HeatZones({ grid }) {
+  const max = Math.max(...grid, 1)
+  return (
+    <g>
+      {grid.map((v, i) => {
+        const gx = Math.floor(i / 8)
+        const gy = i % 8
+        const t = v / max
+        return (
+          <rect key={i} x={gx * 10} y={gy * 10} width="10" height="10"
+            fill={heatColor(t)} opacity={0.12 + t * 0.78}>
+            <title>{`${v} actions in this zone`}</title>
+          </rect>
+        )
+      })}
+    </g>
+  )
+}
+
 export function DangerGrid({ cells }) {
   const maxXg = Math.max(...cells.map((c) => c.xg))
   return (

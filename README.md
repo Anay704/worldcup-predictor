@@ -32,6 +32,10 @@ custom SVG data-viz
   odds on the site stay current through the whole World Cup.
 - **Team pages** — Elo history charts, recent form, confirmed squads with
   player photos, fixtures with odds, live news and injury-watch feeds.
+- **Player profiles** — every squad member has a page: photo, bio, season
+  comparison, career table, last-5 national-team form, and a real action
+  heatmap built from StatsBomb event data (2,279 players), with honest
+  position-based estimates when no event data exists.
 - **Model transparency** — a dedicated page showing walk-forward backtests,
   calibration curves, and honest caveats. Nothing is evaluated in-sample.
 
@@ -73,7 +77,9 @@ worldcup-predictor/
 │   │   ├── fetch_statsbomb_shots.py   # 48k shots from open event data
 │   │   ├── build_features.py          # Elo + point-in-time match features
 │   │   ├── build_wc2026.py            # tournament structure
-│   │   ├── fetch_squads.py            # 26-man squads (API-Football)
+│   │   ├── fetch_squads_wiki.py       # squads + photos (Wikipedia)
+│   │   ├── fetch_player_heatmaps.py   # per-player action grids
+│   │   ├── wiki_player.py / fbref.py  # career stats (cached, on-demand)
 │   │   └── update_results.py          # results ingestion (live mode)
 │   ├── models/
 │   │   ├── train_outcome.py           # W/D/L + Poisson models, backtests
@@ -95,7 +101,7 @@ worldcup-predictor/
 | [fixturedownload.com](https://fixturedownload.com) | WC 2026 schedule + results feed | – |
 | ESPN public scoreboard | Live scores, clock, in-match stats | – |
 | Google News RSS | Team news + injury watch | – |
-| [API-Football](https://www.api-football.com/) | Confirmed 26-man squads, player photos | free tier |
+| Wikipedia | Confirmed 26-man squads, player photos, career stats | – |
 
 ## Running it
 
@@ -123,14 +129,15 @@ restarts, which is why production mode serves the built bundle instead).
 
 ## Rebuilding data + models from scratch
 
-Only the squads step needs a key (free API-Football account,
-`API_FOOTBALL_KEY=...` in `.env`):
+Fully keyless — squads, photos and career stats come from Wikipedia,
+heatmaps from StatsBomb open data:
 
 ```bash
 .venv/bin/python backend/data/fetch_statsbomb_shots.py   # streams ~10 GB, keeps shots
 .venv/bin/python backend/data/build_features.py
 .venv/bin/python backend/data/build_wc2026.py
-.venv/bin/python backend/data/fetch_squads.py
+.venv/bin/python backend/data/fetch_squads_wiki.py       # squads + photos (Wikipedia)
+.venv/bin/python backend/data/fetch_player_heatmaps.py   # per-player action grids
 .venv/bin/python backend/models/train_outcome.py
 .venv/bin/python backend/models/train_xg.py
 .venv/bin/python backend/models/simulate.py

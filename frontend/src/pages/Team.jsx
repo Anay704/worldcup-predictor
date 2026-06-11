@@ -177,19 +177,22 @@ export default function Team() {
                   </div>
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: 7 }}>
                     {group.map((p) => (
-                      <span key={p.name} title={`age ${p.age}`}
+                      <Link key={p.name}
+                        to={`/player/${encodeURIComponent(p.name)}?team=${encodeURIComponent(name)}`}
+                        title={`${p.club ?? ''} · ${p.caps ?? 0} caps — view profile`}
                         style={{
                           display: 'inline-flex', alignItems: 'center', gap: 7,
                           padding: '4px 11px 4px 5px', borderRadius: 99, fontSize: 12.5,
                           background: 'var(--panel-strong)', border: '1px solid var(--border)',
+                          cursor: 'pointer', transition: 'border-color 0.18s',
                         }}>
                         {p.photo && (
                           <img src={p.photo} alt="" width={22} height={22} loading="lazy"
-                            style={{ borderRadius: '50%', objectFit: 'cover', background: '#1a2230' }} />
+                            style={{ borderRadius: '50%', objectFit: 'cover', objectPosition: 'top', background: '#1a2230' }} />
                         )}
                         <span className="num" style={{ color: 'var(--text-faint)', fontSize: 10.5 }}>{p.number ?? '–'}</span>
                         <span style={{ fontWeight: 550 }}>{p.name}</span>
-                      </span>
+                      </Link>
                     ))}
                   </div>
                 </div>
