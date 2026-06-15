@@ -1,5 +1,102 @@
 {
- "fetched_at": "2026-06-10T07:12:55+00:00",
- "completed": {},
+ "fetched_at": "2026-06-15T04:58:07+00:00",
+ "completed": {
+  "1": {
+   "home": "Mexico",
+   "away": "South Africa",
+   "home_goals": 2,
+   "away_goals": 0,
+   "winner": "Mexico",
+   "group": "A"
+  },
+  "2": {
+   "home": "South Korea",
+   "away": "Czech Republic",
+   "home_goals": 2,
+   "away_goals": 1,
+   "winner": "South Korea",
+   "group": "A"
+  },
+  "3": {
+   "home": "Canada",
+   "away": "Bosnia and Herzegovina",
+   "home_goals": 1,
+   "away_goals": 1,
+   "winner": null,
+   "group": "B"
+  },
+  "4": {
+   "home": "United States",
+   "away": "Paraguay",
+   "home_goals": 4,
+   "away_goals": 1,
+   "winner": "United States",
+   "group": "D"
+  },
+  "8": {
+   "home": "Qatar",
+   "away": "Switzerland",
+   "home_goals": 1,
+   "away_goals": 1,
+   "winner": null,
+   "group": "B"
+  },
+  "7": {
+   "home": "Brazil",
+   "away": "Morocco",
+   "home_goals": 1,
+   "away_goals": 1,
+   "winner": null,
+   "group": "C"
+  },
+  "5": {
+   "home": "Haiti",
+   "away": "Scotland",
+   "home_goals": 0,
+   "away_goals": 1,
+   "winner": "Scotland",
+   "group": "C"
+  },
+  "6": {
+   "home": "Australia",
+   "away": "Turkey",
+   "home_goals": 2,
+   "away_goals": 0,
+   "winner": "Australia",
+   "group": "D"
+  },
+  "10": {
+   "home": "Germany",
+   "away": "Cura\u00e7ao",
+   "home_goals": 7,
+   "away_goals": 1,
+   "winner": "Germany",
+   "group": "E"
+  },
+  "11": {
+   "home": "Netherlands",
+   "away": "Japan",
+   "home_goals": 2,
+   "away_goals": 2,
+   "winner": null,
+   "group": "F"
+  },
+  "9": {
+   "home": "Ivory Coast",
+   "away": "Ecuador",
+   "home_goals": 1,
+   "away_goals": 0,
+   "winner": "Ivory Coast",
+   "group": "E"
+  },
+  "12": {
+   "home": "Sweden",
+   "away": "Tunisia",
+   "home_goals": 5,
+   "away_goals": 1,
+   "winner": "Sweden",
+   "group": "F"
+  }
+ },
  "known_knockout": []
 }

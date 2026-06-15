@@ -1,9 +1,10 @@
 """FastAPI app serving model outputs to the dashboard.
 
 All predictions are batch-computed JSON artifacts in data/processed; this
-layer just shapes them per-route and proxies Google News RSS (no key needed)
-for the follow-your-team feed. API-Football endpoints (squads, injuries,
-bookmaker odds) plug in once the key is configured via WC_API_FOOTBALL_KEY.
+layer just shapes them per-route. Squads, photos and career stats come from
+Wikipedia (see backend/data/fetch_squads_wiki.py and wiki_player.py); live
+scores from ESPN; team news and injury feeds proxy Google News RSS. No data
+source requires an API key.
 """
 
 import json
